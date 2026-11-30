@@ -9,7 +9,6 @@ kind: guide
 category: ovrigt
 illustration: kalender
 offers:
-  - always-gratis-paket-dagbindor
   - srf-valpkalendern-gratis
   - cushion-creator-gratis-tygprover
   - fritidsbanken-lana-sportutrustning-gratis
@@ -41,7 +40,6 @@ I julhandeln och mellandagsrean är inkorgen full av ordet gratis. Men mycket av
 
 Vi tar bara med sådant som du får utan att köpa något, och vi kontrollerar allt på företagets egen sida. Några exempel just nu:
 
-- [Ett paket Always-dagbindor med sms-kupong](/gratis/always-gratis-paket-dagbindor/), som gäller hela priset i matbutiken till och med den 30 november.
 - [Valpkalendern 2027](/gratis/srf-valpkalendern-gratis/) från Synskadades Riksförbund. Kalendern är kostnadsfri, och en gåva är frivillig.
 - [Tygprover från Cushion Creator](/gratis/cushion-creator-gratis-tygprover/), som skickas hem gratis.
 - [Sportutrustning att låna på Fritidsbanken](/gratis/fritidsbanken-lana-sportutrustning-gratis/), gratis i 14 dagar.

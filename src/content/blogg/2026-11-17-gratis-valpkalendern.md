@@ -20,7 +20,7 @@ I beställningsformuläret fyller du i personnummer och adress. Med kalendern ko
 
 ## Fler gratis saker inför julen
 
-Letar du efter mer som är gratis inför julen? På sidan [Gratis till jul](/jul/) har vi samlat julkalendrar, svar från tomten och julpaket till bebisen. Fyller någon år snart finns tips på [Gratis på födelsedagen](/gratis-pa-fodelsedagen/).
+Letar du efter mer som är gratis inför julen? På sidan [Gratis till jul](/jul/) har vi samlat julkalendrar, svar från tomten och ett välkomstpaket till bebisen. Fyller någon år snart finns tips på [Gratis på födelsedagen](/gratis-pa-fodelsedagen/).
 
 ## Tips: beställ i god tid
 

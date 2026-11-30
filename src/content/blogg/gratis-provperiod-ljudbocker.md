@@ -5,7 +5,7 @@ seoTitle: "Ljudböcker gratis – jämför provperioderna"
 illustration: bok
 description: BookBeat, Bokus Play och Nextory har gratis provperioder på ljudböcker. Så länge gäller de, vad som ingår och hur du säger upp i tid.
 published: 2026-10-09
-updated: 2026-11-23
+updated: 2026-11-30
 category: tjanster
 ---
 
@@ -16,7 +16,7 @@ Nästan alla ljudbokstjänster i Sverige låter nya användare lyssna gratis en 
 | Tjänst | Gratis i | Bra att veta |
 | --- | --- | --- |
 | [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) | 30 dagar | 20 timmar ingår, sedan från 99 kr/mån |
-| [Bokus Play](/gratis/bokus-play-30-dagar-gratis/) | 30 dagar, just nu 60 dagar Premium under Black Week | Sedan från 79 kr/mån |
+| [Bokus Play](/gratis/bokus-play-30-dagar-gratis/) | 30 dagar | Sedan från 79 kr/mån |
 | [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) | 30 dagar | 30 timmar ingår, sedan från 89 kr/mån |
 
 Villkoren ändras ofta. Kontrollera alltid hos tjänsten innan du startar.
