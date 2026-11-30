@@ -7,7 +7,7 @@ import Illustration from '../components/Illustration.astro';
 import { getOffers, isActive } from '../lib/offers';
 
 const year = 2026;
-const checked = '12 november 2026';
+const checked = '30 november 2026';
 
 const slugs = [
   'pressbyran-gratis-julmust-julmustens-dag',
@@ -17,6 +17,9 @@ const slugs = [
   'amazon-prime-30-dagar-gratis',
   'trippel-viaplay-storytel-podme-30-dagar',
   'bokus-play-30-dagar-gratis',
+  'spotify-premium-3-manader-gratis',
+  'readly-2-manader-gratis',
+  'vi-bilagare-premium-1-manad-gratis',
 ];
 const all = await getOffers();
 const julmust = all.find((o) => o.id === 'pressbyran-gratis-julmust-julmustens-dag');
@@ -47,8 +50,9 @@ const faqLd = {
 ---
 
 <Base
-  title={`Gratis i jul ${year} – julmust, julkalendrar och prover`}
-  description={`Det här kan du få gratis i jul ${year}: julkalendern på SVT och Sveriges Radio, svar från tomten, julpaket till bebisen, en gratis väggkalender och julfilmer med provperiod.`}
+  title={`Gratis i jul ${year} – julkalendrar, provperioder och julpaket | Kostaringet`}
+  suffix={false}
+  description={`Det här kan du få gratis i jul ${year}: julkalendern på SVT och Sveriges Radio, svar från tomten, välkomstpaket till bebisen, en väggkalender och provperioder på film, musik och tidningar.`}
   jsonLd={faqLd}
 >
   <div class="wrap"><div class="page-head">
@@ -56,7 +60,7 @@ const faqLd = {
     <Breadcrumbs items={[{ label: `Gratis i jul ${year}`, href: '/jul/' }]} />
     <p class="eyebrow">Säsong</p>
     <h1>Gratis i jul {year}.</h1>
-    <p class="lead"> Julkalendrar, brev från tomten, ett julpaket till bebisen och julfilmer utan att betala. Allt på sidan är kontrollerat hos den som erbjuder det. Senast kontrollerad {checked}. </p>
+    <p class="lead"> Julkalendrar, brev från tomten, ett välkomstpaket till bebisen och provperioder på film, musik och tidningar. Allt på sidan är kontrollerat hos den som erbjuder det. Senast kontrollerad {checked}. </p>
   </div></div>
 
   <div class="wrap jul">
@@ -64,7 +68,7 @@ const faqLd = {
       <h2>Julkalendrar att se och lyssna på</h2>
       <p> <strong>SVT:s julkalender {year} heter <em>Den ofrivillige tomten</em></strong> och har premiär den 1 december. Den handlar om advokaten Per som oväntat blir utvald till ny tomte. Den visas på SVT och är gratis att se på <a href="https://www.svtplay.se/kategori/julkalendrar" rel="noopener">SVT Play</a>. </p>
       <p> På SVT Play finns också många gamla julkalendrar. Från den 1 december läggs bland annat <em>Sunes jul</em>, <em>Kurt Olssons julkalender</em> och <em>Julstrul med Staffan och Bengt</em> ut i sin helhet. Klassiker som <em>Mysteriet på Greveholm</em>, <em>Pelle Svanslös</em> och <em>Julens hjältar</em> finns där året runt. För de minsta finns Bolibompa minis julkalender. </p>
-      <p> <strong>Sveriges Radios julkalender {year} heter <em>Djuphavsjul</em></strong> och har premiär den 1 december. Den utspelar sig i en undervattensstad och riktar sig till barn ungefär 9–13 år. Lyssna gratis i <a href="https://sverigesradio.se/julkalendern" rel="noopener">Sveriges Radio Play</a>. </p>
+      <p> <strong>Sveriges Radios julkalender {year} heter <em>Djuphavsjul</em></strong> och har premiär den 1 december. Den utspelar sig i en undervattensstad och passar barn ungefär 7–13 år. Lyssna gratis i Sveriges Radios app, <a href="https://sverigesradio.se/julkalendern" rel="noopener">på sverigesradio.se</a> och i P4. </p>
 
       <h2>Skriv brev till tomten och få svar</h2>
       <p> Tomtens adress är <strong>Tomten, 173 00 Tomteboda</strong>. Det är PostNord som tar hand om breven, och <a href="https://www.postnord.se/privat/jul-och-nyar/brev-till-tomten/" rel="noopener">alla barn som skriver sin adress på brevet får en hälsning tillbaka</a>. Svaret är gratis, men brevet till tomten behöver ett frimärke. Skicka i god tid i december om svaret ska hinna fram före julafton. </p>
@@ -92,6 +96,20 @@ const faqLd = {
 
       <h2>Julfilmer med gratis provperiod</h2>
       <p> Vill du se julfilmer utan att betala kan du starta en gratis provperiod, till exempel Amazon Prime i 30 dagar eller Viaplay via Trippel. Lägg in en påminnelse och säg upp innan provtiden är slut. Läs mer i guiden <a href="/guide/sag-upp-provperiod/">Så säger du upp en gratis provperiod i tid</a>. </p>
+
+      <h2>Musik och tidningar till jullovet</h2>
+      <p>
+        <a href="/gratis/spotify-premium-3-manader-gratis/">Spotify Premium är gratis i tre månader</a> för dig som inte har provat
+        Premium tidigare. Därefter kostar det 149 kr i månaden. Erbjudandet gäller Premium Individual till och med 31 december {year}.
+      </p>
+      <p>
+        <a href="/gratis/readly-2-manader-gratis/">Readly är gratis i två månader</a>, med tusentals magasin och dagstidningar i en
+        app. Därefter kostar det 149 kr i månaden om du inte säger upp i tid.
+      </p>
+      <p>
+        <a href="/gratis/vi-bilagare-premium-1-manad-gratis/">Vi Bilägare Premium är gratis i en månad</a> för nya kunder, med alla
+        artiklar och e-tidningen. Inget kontokort behövs, och prenumerationen förnyas inte automatiskt.
+      </p>
 
       <h2>Ut i vintern</h2>
       <p> På jullovet kan ni låna sport- och friluftsutrustning gratis i 14 dagar på Fritidsbanken. Se vad som finns inne på er närmaste fritidsbank innan ni går dit. </p>

@@ -1,9 +1,10 @@
 ---
-title: Gratis eller bara rabatt? Så genomskådar du erbjudandena under Black Week
+title: Gratis eller bara rabatt? Så genomskådar du erbjudandena i julhandeln och mellandagsrean
 urlSlug: gratis-eller-rabatt
 seoTitle: "Gratis eller rabatt? Så genomskådar du erbjudanden"
-description: "På köpet, cashback, utlottning och provperiod kallas ofta gratis men kostar pengar. Så ser du skillnaden under Black Week, och sådant som faktiskt är gratis."
+description: "På köpet, cashback, utlottning och provperiod kallas ofta gratis men kostar pengar. Så ser du skillnaden i julhandeln och mellandagsrean."
 published: 2026-11-19
+updated: 2026-11-30
 kind: guide
 category: ovrigt
 illustration: kalender
@@ -14,7 +15,7 @@ offers:
   - fritidsbanken-lana-sportutrustning-gratis
 ---
 
-Black Friday infaller den 27 november i år, och redan nu är inkorgen full av ordet gratis. Men mycket av det som kallas gratis kräver att du betalar något först. Här är de vanligaste formerna, hur du känner igen dem och vad som faktiskt kostar noll kronor.
+I julhandeln och mellandagsrean är inkorgen full av ordet gratis. Men mycket av det som kallas gratis kräver att du betalar något först. Här är de vanligaste formerna, hur du känner igen dem och vad som faktiskt kostar noll kronor.
 
 ## Fem sorters "gratis" som kostar pengar
 
