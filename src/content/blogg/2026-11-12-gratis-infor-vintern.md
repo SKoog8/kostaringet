@@ -83,7 +83,7 @@ Det viktigaste är att planera i förväg. Utrustningen är populär när det ha
 
 ## Bra att veta om utrustningen
 
-Kontrollera det du lånar innan du går därifrån. Skridskor ska sitta stadigt runt ankeln, och hjälmen ska passa huvudet utan att glida. Säg till personalen om något är trasigt, så kan det lagas eller tas ur utlåningen. Barn ska alltid ha hjälm på isen och i pulkabacken.
+Kontrollera det du lånar innan du går därifrån. Skridskor ska sitta stadigt runt ankeln, och hjälmen ska passa huvudet utan att glida. Säg till personalen om något är trasigt, så kan det lagas eller tas ur utlåningen. Barn ska alltid ha hjälm på isen och i pulkabacken. Lämna tillbaka utrustningen torr och ren, så håller den längre och fler kan låna den efter dig.
 
 ## Fler gratis vintertips
 
