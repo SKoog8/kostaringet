@@ -21,6 +21,8 @@ Två ljudbokstjänster har gjort sina gratis provperioder längre. Det är bra n
 
 [Bokus Play](/gratis/bokus-play-30-dagar-gratis/) har en Black Week-kampanj där du kan prova Premium gratis i 60 dagar, dubbelt så länge som vanligt. Du startar den via kampanjlänken på Bokus sida för Play. Bokus skriver inte när kampanjen slutar, så räkna med att den kan försvinna efter Black Week.
 
+> Uppdatering 30 november: Kampanjen är slut. Bokus Play har nu 30 dagars gratis provperiod för nya kunder.
+
 ## Glöm inte att säga upp
 
 Båda provperioderna blir betalda abonnemang om du inte säger upp i tid. Skriv upp slutdatumet samma dag som du startar. Läs vår guide om [hur du säger upp en provperiod i tid](/guide/sag-upp-provperiod/), och jämför alla tjänster i guiden om [gratis ljudböcker](/guide/gratis-ljudbocker/).
