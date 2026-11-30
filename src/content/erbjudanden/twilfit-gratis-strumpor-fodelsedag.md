@@ -15,17 +15,35 @@ requirements:
   - Gäller i en vecka
 published: 2026-11-16
 checked: 2026-11-30
+updated: 2026-11-30
 ---
 
-Twilfits medlemsklubb heter Club CHANGE. Som medlem får du en gratis födelsedagspresent: ett par Isabella-strumpor som du hämtar i en av Twilfits butiker.
+Twilfit säljer underkläder, strumpor och loungewear. Medlemsklubben heter Club CHANGE, och som medlem får du en gratis födelsedagspresent: ett par Isabella-strumpor som du hämtar i en av Twilfits butiker.
+
+## Vad ingår
+
+- Ett par Isabella-strumpor, gratis.
+- 30 procent rabatt på ett köp i Twilfits fysiska butiker.
+
+Rabatten är ett extra erbjudande. Du behöver inte handla något för att få strumporna.
+
+## Vem kan få presenten?
+
+Medlemmar i Club CHANGE som har registrerat sitt födelsedatum i profilen och tackat ja till e-post från Twilfit. Presenten kommer som ett mejl, så utan e-postsamtycke får du den inte.
 
 ## Så får du presenten
 
 1. Bli medlem i Club CHANGE.
-2. Fyll i ditt födelsedatum i din profil och tacka ja till e-post från Twilfit. Annars kommer presenten inte.
-3. På födelsedagen får du ett mejl. Visa det i butiken tillsammans med legitimation.
+2. Fyll i ditt födelsedatum i din profil och tacka ja till e-post från Twilfit.
+3. På födelsedagen får du ett mejl. Visa det i butiken tillsammans med giltig legitimation.
 
-## Bra att veta
+## Vad kostar det?
 
-- Presenten gäller i en vecka och kan bara hämtas i Twilfits fysiska butiker, inte på nätet.
-- I samma mejl får du också 30 procent rabatt på ett köp i butik. Den behöver du inte använda för att få strumporna.
+Strumporna är gratis. Du behöver inte använda rabatten eller handla något för att få dem.
+
+## Bra att tänka på
+
+- Presenten gäller i en vecka och kan bara hämtas i Twilfits fysiska butiker, inte på nätet. Kolla att det finns en butik nära dig.
+- Rabatten på 30 procent kan inte kombineras med andra erbjudanden och kan bara användas en gång.
+- Vill du inte ha nyhetsmejl resten av året kan du avregistrera dig efter födelsedagen. Kom ihåg att tacka ja igen före nästa födelsedag.
+- Fler presenter på födelsedagen hittar du på sidan [gratis på födelsedagen](/gratis-pa-fodelsedagen/).
