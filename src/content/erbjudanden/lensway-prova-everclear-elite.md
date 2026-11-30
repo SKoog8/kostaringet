@@ -10,7 +10,7 @@ requirements:
   - Rabattkod TRYELITE i kassan
 shipping: tillkommer
 published: 2026-10-09
-checked: 2026-11-25
+checked: 2026-11-30
 updated: 2026-11-25
 ---
 

@@ -10,7 +10,8 @@ requirements:
   - Max 3 prover per beställning
 shipping: 69
 published: 2026-11-03
-checked: 2026-11-25
+updated: 2026-11-30
+checked: 2026-11-30
 ---
 
 Akustikpaneler i trä är populära både för att dämpa ljud och som inredning. Färgen på träet är svår att bedöma på en skärm, så IndoorWood låter dig beställa upp till tre varuprover hem. Proverna är gratis, och du betalar bara frakten.
@@ -20,6 +21,8 @@ Akustikpaneler i trä är populära både för att dämpa ljud och som inredning
 1. Gå till IndoorWoods sida för varuprover.
 2. Välj upp till tre prover i de träslag och färger du funderar på, till exempel oljad ek eller valnöt.
 3. Slutför beställningen och betala frakten på 69 kr.
+
+Vill du ha fler än tre prover, eller flera av samma variant, kostar varje extra prov 50 kr enligt IndoorWood.
 
 ## Bra att veta
 
