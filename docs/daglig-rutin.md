@@ -32,6 +32,7 @@ Sök brett efter nya gratiserbjudanden i Sverige. Gå igenom de här källorna:
 - **Startpaket och boxar för gravida och föräldrar.**
 - **Metas annonsbibliotek** (facebook.com/ads/library, land Sverige) för kampanjer med gratisprover. Sök på ord som "gratisprov", "gratis prov", "beställ gratis" och "prova gratis".
 - **Andra gratissajter** (gratisguiden.se, gratisprinsessan.se, bastgratis.se med flera), men **bara som tips**. Kontrollera allt på företagets egen sida och kopiera aldrig deras text.
+- **Svep tipssajterna varje körning (från december 2026).** Läs de senaste inläggen på `https://gratisprinsessan.se/category/gratis/` (sida 1–2 går att hämta med curl). Jämför rubrikerna mot våra erbjudanden. För varje tips vi saknar: följ inläggets `/go/`-länk med `curl -sL -o /dev/null -w '%{url_effective}'` till företagets egen sida, och kontrollera erbjudandet där. Länkar till M3 Panel och liknande på tipssajten är deras egna annonslänkar, inte erbjudanden. Kopiera aldrig deras text eller bilder. Tips som kräver köp, är tävlingar eller bara finns som kupong i en annan app räknas inte.
 - Sökningar som "gratisprov", "gratis varuprov", "beställ gratis", "prova gratis", "gratis babybox", "gratis startpaket", "gratis provperiod", "gratis foderprov" och "gratis doftprov".
 
 **Prioritera kategorier med få aktiva erbjudanden.** Räkna aktiva erbjudanden per kategori innan du letar (till exempel med `grep -l "^category: <slug>"` och utan `status: avslutad`), och lägg mest tid på de kategorier som har minst. Sikta på 1–3 nya erbjudanden per körning.
