@@ -9,17 +9,35 @@ url: https://www.lanstrafiken.se/nyheter/nyheter/reflexkampanj/
 requirements:
   - Hämtas på resecentrum i Örebro
 published: 2026-11-05
-checked: 2026-11-27
+checked: 2026-12-01
+updated: 2026-12-01
 ---
 
-Under kampanjen "Syns du inte, finns du inte" vill Länstrafiken Örebro, länets kommuner och Svealandstrafiken få fler att synas i mörkret. Som en del av kampanjen kan du hämta en gratis reflex hos Länstrafikens kundservice.
+Länstrafiken Örebro driver tillsammans med länets kommuner och Svealandstrafiken kampanjen "Syns du inte, finns du inte". Målet är att fler ska synas i trafiken under årets mörka månader. Som en del av kampanjen kan du hämta en gratis reflex hos Länstrafikens kundservice.
+
+## Vad ingår
+
+En gratis reflex. Kampanjen syns också på bussar, hållplatser och i sociala medier.
+
+## Vem kan få en reflex?
+
+Länstrafiken skriver inga särskilda krav. Reflexen hämtas hos kundservice, så den passar dig som bor eller rör dig i Örebro.
 
 ## Så får du den
 
-1. Gå till Länstrafikens kundservice på resecentrum i Örebro. Den har öppet måndag till fredag kl. 7–17.
+1. Gå till Länstrafikens kundservice.
 2. Fråga efter en reflex.
 
-## Bra att veta
+Har du frågor kan du ringa Länstrafikens kundservice på 0771-55 30 00.
 
-- Du kan också kontakta kundservice på telefon 0771-55 30 00 om du har frågor.
-- En reflex gör att du syns på ungefär 125 meters avstånd i stället för 20–30 meter. Den gör störst nytta om den hänger i knähöjd och rör sig när du går.
+## Vad kostar det?
+
+Ingenting. Reflexen är gratis.
+
+## Bra att tänka på
+
+- Häng reflexen i knähöjd, så att den rör sig när du går. Det är rörelsen som gör att en bilist uppfattar dig.
+- Ha gärna en på varje sida, så syns du åt båda hållen.
+- Byt ut gamla och repiga reflexer, de reflekterar sämre.
+- Budskapet "Syns du inte, finns du inte" har tidigare använts av bland andra VL, Malmö stad och Sörmlandstrafiken, så fråga gärna ditt eget trafikbolag eller din kommun om reflexer om du inte bor i Örebro.
+- Fler tips finns i guiderna om [gratis reflexer](/guide/gratis-reflexer/) och [gratis inför vintern](/guide/gratis-infor-vintern/).
