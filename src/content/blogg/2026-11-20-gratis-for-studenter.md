@@ -66,7 +66,7 @@ Vill du inte betala alls efter provperioden måste du säga upp innan de 30 daga
 
 **Byt till studentpris i tid.** Flera tjänster har lägre pris för studenter efter gratisperioden. Gör bytet innan gratisperioden tar slut, annars kan du hamna på ordinarie pris.
 
-**Tänk på helheten.** Fyra tjänster för 70–149 kr i månaden blir snabbt flera hundra kronor. Behåll bara det du faktiskt använder.
+**Tänk på helheten.** Fyra olika tjänster för 70–149 kr i månaden blir snabbt flera hundra kronor. Behåll bara det du faktiskt använder varje vecka.
 
 ## Exempel: en termin med gratisperioder
 
