@@ -23,6 +23,8 @@ Två ljudbokstjänster har gjort sina gratis provperioder längre. Det är bra n
 
 > Uppdatering 30 november: Kampanjen är slut. Bokus Play har nu 30 dagars gratis provperiod för nya kunder.
 
+> Uppdatering 1 december: Black Week är över, och på Bokus sida står det nu 30 dagar gratis. Kampanjen med 60 dagar verkar vara slut.
+
 ## Glöm inte att säga upp
 
 Båda provperioderna blir betalda abonnemang om du inte säger upp i tid. Skriv upp slutdatumet samma dag som du startar. Läs vår guide om [hur du säger upp en provperiod i tid](/guide/sag-upp-provperiod/), och jämför alla tjänster i guiden om [gratis ljudböcker](/guide/gratis-ljudbocker/).
