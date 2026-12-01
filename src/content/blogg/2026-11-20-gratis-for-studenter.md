@@ -78,7 +78,7 @@ Så här kan du sprida ut gratisperioderna över en termin, så att du aldrig ha
 4. **Lov och resor:** prova Readly i två månader, ladda ner tidningar och läs offline på tåget.
 5. **Hela tiden:** låna kurslitteratur på biblioteket och sportgrejer på Fritidsbanken.
 
-Poängen är att du hinner utvärdera varje tjänst ordentligt, och att du har koll på när varje gratisperiod tar slut. Skriv in alla slutdatum i samma kalender.
+Poängen är att du hinner utvärdera varje tjänst ordentligt, och att du har koll på när varje gratisperiod tar slut. Skriv in alla slutdatum i samma kalender. Sätt påminnelsen några dagar före slutdatumet, så hinner du bestämma dig i lugn och ro. Det tar bara en minut att säga upp, men det kostar en hel månadsavgift att glömma det.
 
 ## Tre tips för att inte råka betala
 
