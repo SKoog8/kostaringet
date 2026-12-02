@@ -74,7 +74,7 @@ Läckage behöver inte styra hur du lever. Några enkla vanor gör det lättare 
 - **Drick som vanligt.** Det kan kännas logiskt att dricka mindre, men för lite vätska kan irritera blåsan. Fråga vården om du är osäker på hur mycket du ska dricka.
 - **Förvara diskret.** Skydden får plats i en vanlig låda eller necessär i badrummet, så att de inte syns för gäster.
 
-Provet är ett bra tillfälle att testa hur skyddet fungerar i just dina vardagssituationer, till exempel under en promenad, ett träningspass eller en arbetsdag.
+Provet är ett bra tillfälle att testa hur skyddet fungerar i just dina vardagssituationer, till exempel under en promenad, ett träningspass eller en arbetsdag. Skriv gärna ner hur det kändes efter varje dag, så blir det lättare att välja när du sedan köper en hel förpackning.
 
 ## Tänk på huden
 
