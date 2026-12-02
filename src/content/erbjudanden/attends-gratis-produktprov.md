@@ -37,5 +37,5 @@ Arbetar du inom vården och vill beställa prover till patienter eller boende fi
 ## Bra att veta
 
 - **Fick du skydden utskrivna?** I många regioner kan inkontinensskydd skrivas ut som hjälpmedel efter en bedömning. Det kan vara värt att fråga på vårdcentralen innan du köper själv.
-- **Jämför märken.** Flera tillverkare har gratisprover. Vi har jämfört dem i vår guide om [gratis prover på inkontinensskydd](/guide/gratis-prover-inkontinensskydd/).
+- **Läs mer** om att välja skydd i vår guide om [gratis prover på inkontinensskydd](/guide/gratis-prover-inkontinensskydd/).
 - **Storleken är viktigast.** Ett skydd som sitter rätt läcker mindre än ett tjockare skydd som sitter fel. Mät midjan och höfterna och jämför med storleksangivelsen för varje produkt innan du väljer prover.
