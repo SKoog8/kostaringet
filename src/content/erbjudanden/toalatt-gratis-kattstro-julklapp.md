@@ -12,7 +12,7 @@ requirements:
   - Namn och leveransadress
 shipping: 0
 published: 2026-12-01
-checked: 2026-12-01
+checked: 2026-12-02
 expires: 2026-12-06
 ---
 
