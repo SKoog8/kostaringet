@@ -11,19 +11,35 @@ requirements:
   - Personnummer i beställningen
   - Skickas från mitten av november
 published: 2026-11-17
-checked: 2026-12-01
+checked: 2026-12-02
+updated: 2026-12-02
 ---
 
-Synskadades Riksförbund, SRF, ger varje år ut Valpkalendern. Det är en väggkalender med bilder på valpar som en dag kan bli ledarhundar, och den är kostnadsfri. Nu går det att beställa 2027 års kalender.
+Synskadades Riksförbund (SRF) skickar ut Valpkalendern gratis. Kalendern har bilder på valpar som en dag kan bli ledarhundar för personer med synnedsättning. Nu går det att beställa 2027 års upplaga.
+
+## Vad ingår
+
+- En väggkalender för 2027 med bilder på blivande ledarhundar.
+- Ett inbetalningskort, om du vill ge en gåva till SRF. Gåvan är frivillig.
+
+## Vem kan beställa?
+
+Alla kan beställa. I formuläret kan du välja mellan en och fem kalendrar, så du kan också beställa några att ge bort i julklapp.
 
 ## Så beställer du
 
 1. Gå till SRF:s sida för Valpkalendern.
-2. Fyll i formuläret med personnummer, adress och mejladress.
-3. Kalendern skickas hem till dig. Utskicken börjar i mitten av november.
+2. Välj hur många kalendrar du vill ha, upp till fem.
+3. Fyll i namn, personnummer och adress i formuläret.
+4. Vill du swisha en gåva direkt anger du ditt mobilnummer. Annars betalar du med inbetalningskortet om du vill, eller låter bli.
 
-## Bra att veta
+## Vad kostar det?
 
-- Kalendern är gratis. Med den kommer ett inbetalningskort, men en gåva till SRF är frivillig.
-- Vill du ge en gåva direkt kan du swisha när du beställer. Då behöver du också fylla i ditt mobilnummer.
-- SRF arbetar för personer med synnedsättning, och ledarhundar är en del av det arbetet.
+Kalendern är kostnadsfri. SRF skriver att ditt stöd är viktigt och skickar med ett inbetalningskort, men du behöver inte betala något för att få kalendern.
+
+## Bra att tänka på
+
+- Formuläret frågar efter personnummer. Tänk på det innan du beställer.
+- Har du frågor kan du mejla givarservice@srf.nu eller ringa 08-39 93 99.
+- Har du blivit uppringd av SRF och är osäker på om samtalet är äkta, har SRF en egen sida om det på sin webbplats.
+- Fler gratissaker inför jul finns på sidan [gratis i jul](/jul/), och för hundägare i guiden [gratis till valpen](/guide/gratis-till-hund/).
