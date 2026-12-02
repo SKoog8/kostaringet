@@ -1,0 +1,300 @@
+---
+// Gratis-adventskalendern: en ny lucka med ett kontrollerat gratistips varje dag 1–24 december.
+// Innehållet ligger i src/data/adventskalender.ts och fylls på av morgonkörningen.
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Illustration from '../components/Illustration.astro';
+import SubscribeBox from '../components/SubscribeBox.astro';
+import { getOffers, isActive } from '../lib/offers';
+import { luckor, year } from '../data/adventskalender';
+
+const all = await getOffers();
+const days = Array.from({ length: 24 }, (_, i) => i + 1).map((day) => {
+  const lucka = luckor.find((l) => l.day === day);
+  const offer = lucka?.offer ? all.find((o) => o.id === lucka.offer) : undefined;
+  return { day, lucka, ended: Boolean(offer && !isActive(offer)) };
+});
+const filled = luckor.length;
+
+const faq = [
+  {
+    q: 'Hur fungerar adventskalendern?',
+    a: 'Varje dag från 1 till 24 december öppnar vi en ny lucka med något du kan få gratis. Bakom luckan finns ett erbjudande eller ett tips som vi har kontrollerat hos företaget samma dag.',
+  },
+  {
+    q: 'Kan jag öppna gamla luckor?',
+    a: 'Ja. Luckor som redan har öppnats går att öppna igen. Har ett erbjudande gått ut står det i luckan.',
+  },
+  {
+    q: 'Kostar det något?',
+    a: 'Nej. Kalendern är gratis, och alla tips bakom luckorna är gratis eller har en gratis provperiod. Står det att något kostar, till exempel frakt, skriver vi det.',
+  },
+];
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+
+<Base
+  title={`Gratis adventskalender ${year} – ett gratistips varje dag`}
+  description={`Kostaringets gratis adventskalender ${year}: varje dag 1–24 december öppnar vi en lucka med något du kan få gratis, kontrollerat hos företaget samma dag.`}
+  jsonLd={faqLd}
+>
+  <div class="wrap head">
+    <div class="head__text">
+      <Breadcrumbs items={[{ label: `Gratis i jul ${year}`, href: '/jul/' }, { label: 'Adventskalender', href: '/adventskalender/' }]} />
+      <p class="eyebrow">1–24 december</p>
+      <h1>Gratis adventskalender {year}.</h1>
+      <p class="lead">
+        Varje dag fram till julafton öppnar vi en ny lucka med något du kan få gratis. Allt bakom luckorna är kontrollerat hos
+        företaget samma dag. Kom tillbaka i morgon för nästa lucka.
+      </p>
+    </div>
+    <Illustration name="jul" size="clamp(110px, 18vw, 170px)" />
+  </div>
+
+  <div class="wrap">
+    <ol class="kalender" data-year={year}>
+      {
+        days.map(({ day, lucka, ended }) =>
+          lucka ? (
+            <li class="lucka" data-day={day} id={`lucka-${day}`}>
+              <details>
+                <summary>
+                  <span class="lucka__nr">{day}</span>
+                  <span class="lucka__hint"><span class="when-closed">Öppna</span><span class="when-open">Stäng</span></span>
+                </summary>
+                <div class="lucka__inner">
+                  <h2>{lucka.title}</h2>
+                  <p>{lucka.text}</p>
+                  {ended && <p class="lucka__ended">Erbjudandet har gått ut.</p>}
+                  <a href={lucka.href}>{lucka.linkText} →</a>
+                </div>
+              </details>
+              <p class="lucka__locked" hidden>
+                <span class="lucka__nr">{day}</span>
+                <span class="lucka__hint">Öppnas {day} dec</span>
+              </p>
+            </li>
+          ) : (
+            <li class="lucka lucka--empty" data-day={day}>
+              <p class="lucka__locked">
+                <span class="lucka__nr">{day}</span>
+                <span class="lucka__hint">Öppnas {day} dec</span>
+              </p>
+            </li>
+          ),
+        )
+      }
+    </ol>
+    <p class="count">{filled} av 24 luckor öppnade.</p>
+
+    <div class="subscribe">
+      <SubscribeBox />
+    </div>
+
+    <section class="prose more">
+      <h2>Mer gratis inför jul</h2>
+      <p>
+        Fler gratissaker inför julen, som julkalendrar på tv och radio, brev från tomten och provperioder att mysa med under
+        ledigheten, finns på sidan <a href="/jul/">gratis i jul</a>. Alla aktuella erbjudanden hittar du bland
+        <a href="/gratis/">gratis saker</a>.
+      </p>
+    </section>
+
+    <section class="faq prose">
+      <h2>Vanliga frågor.</h2>
+      <dl>
+        {
+          faq.map((f) => (
+            <div>
+              <dt>{f.q}</dt>
+              <dd>{f.a}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </section>
+  </div>
+</Base>
+
+<script>
+  // Låser luckor för dagar som inte har kommit än (svensk tid) och markerar dagens lucka.
+  const list = document.querySelector<HTMLElement>('.kalender');
+  if (list) {
+    const year = Number(list.dataset.year);
+    const parts = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Stockholm', year: 'numeric', month: 'numeric', day: 'numeric' })
+      .formatToParts(new Date())
+      .reduce<Record<string, string>>((acc, p) => ((acc[p.type] = p.value), acc), {});
+    const y = Number(parts.year);
+    const m = Number(parts.month);
+    const d = Number(parts.day);
+    const today = y > year ? 25 : y === year && m === 12 ? d : 0;
+    list.querySelectorAll<HTMLElement>('.lucka').forEach((el) => {
+      const day = Number(el.dataset.day);
+      if (day === today) el.classList.add('lucka--today');
+      const details = el.querySelector('details');
+      const locked = el.querySelector<HTMLElement>('.lucka__locked');
+      if (details && day > today) {
+        details.hidden = true;
+        if (locked) locked.hidden = false;
+      }
+    });
+    const hash = location.hash.match(/^#lucka-(\d+)$/);
+    const open = hash ? Number(hash[1]) : today;
+    const target = list.querySelector<HTMLDetailsElement>(`#lucka-${open} details:not([hidden])`);
+    if (target && hash) target.open = true;
+  }
+</script>
+
+<style>
+  .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 48px;
+    padding-block: clamp(32px, 6vw, 72px) 32px;
+  }
+  .head__text {
+    display: grid;
+    gap: 18px;
+    max-width: 46rem;
+  }
+  @media (max-width: 640px) {
+    .head {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+    }
+  }
+  .kalender {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
+  .lucka {
+    min-height: 130px;
+    border-radius: var(--radius);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .lucka:has(details[open]) {
+    grid-column: 1 / -1;
+    background: var(--accent-soft);
+    border-color: var(--accent);
+  }
+  .lucka summary,
+  .lucka__locked {
+    list-style: none;
+    margin: 0;
+    min-height: 130px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+  .lucka summary::-webkit-details-marker {
+    display: none;
+  }
+  .lucka summary {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .lucka summary:hover,
+  .lucka summary:focus-visible {
+    background: var(--ink);
+  }
+  .lucka details[open] summary {
+    min-height: 0;
+    height: auto;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .when-open {
+    display: none;
+  }
+  details[open] .when-open {
+    display: inline;
+  }
+  details[open] .when-closed {
+    display: none;
+  }
+  .lucka__locked {
+    cursor: default;
+    color: var(--muted);
+  }
+  .lucka__locked[hidden] {
+    display: none;
+  }
+  .lucka--today {
+    outline: 3px solid var(--mark);
+    outline-offset: 2px;
+  }
+  .lucka__nr {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1;
+  }
+  .lucka__hint {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .lucka__inner {
+    padding: 16px 20px 22px;
+    display: grid;
+    gap: 8px;
+    max-width: 46rem;
+  }
+  .lucka__inner h2 {
+    margin: 0;
+    font-size: 1.3rem;
+  }
+  .lucka__inner p {
+    margin: 0;
+  }
+  .lucka__ended {
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .lucka__inner a {
+    font-weight: 700;
+  }
+  .count {
+    color: var(--muted);
+    margin-top: 12px;
+  }
+  .subscribe {
+    margin-top: 40px;
+  }
+  .more {
+    margin-top: 48px;
+    max-width: 46rem;
+  }
+  .faq {
+    margin-top: 48px;
+    max-width: 46rem;
+  }
+  dl {
+    margin: 0;
+    border-top: 1px solid var(--line);
+  }
+  dl > div {
+    padding-block: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  dt {
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  dd {
+    margin: 0;
+    color: var(--ink-2);
+  }
+</style>

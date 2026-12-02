@@ -1,0 +1,38 @@
+// Gratis-adventskalendern på /adventskalender/.
+// Morgonkörningen lägger till dagens lucka varje dag 1–24 december (se docs/daglig-rutin.md, steg 5e).
+// Varje lucka ska peka på något som är kontrollerat på företagets egen sida samma dag, precis som erbjudandena.
+// Luckor för kommande dagar visas låsta på sidan, även om de redan finns här.
+
+export const year = 2026;
+
+export type Lucka = {
+  day: number;
+  /** Kort rubrik, gärna med det gratis först. */
+  title: string;
+  /** En–tre meningar med egen text. Kopiera aldrig från andra sajter. */
+  text: string;
+  /** Länk till ett erbjudande, en guide eller en temasida på sajten. */
+  href: string;
+  linkText: string;
+  /** Erbjudandets id, om luckan gäller ett erbjudande. Då visas en notis om erbjudandet har gått ut. */
+  offer?: string;
+};
+
+export const luckor: Lucka[] = [
+  {
+    day: 1,
+    title: 'Gratis kattströ och spade från ToaLätt',
+    text: 'Julklapp till katten: ToaLätt skickar 10 liter kattströ och en kattlådespade utan kostnad. Du fyller bara i namn och adress, men erbjudandet gäller bara till 6 december.',
+    href: '/gratis/toalatt-gratis-kattstro-julklapp/',
+    linkText: 'Så beställer du',
+    offer: 'toalatt-gratis-kattstro-julklapp',
+  },
+  {
+    day: 2,
+    title: 'Spotify Premium gratis i tre månader',
+    text: 'Har du aldrig haft Spotify Premium kan du få tre månader för 0 kr, så räcker det över hela jul och nyår. Erbjudandet gäller till 31 december.',
+    href: '/gratis/spotify-premium-3-manader-gratis/',
+    linkText: 'Läs villkoren',
+    offer: 'spotify-premium-3-manader-gratis',
+  },
+];

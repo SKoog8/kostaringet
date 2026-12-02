@@ -166,6 +166,10 @@ Många äldre erbjudandesidor har under 200 ord. Ta de tre aktiva erbjudanden so
 
 Guider (`kind: guide`) ska ha minst 1 000 ord egen text, gärna med en jämförelsetabell, vanliga frågor och länkar till erbjudandena. Kvällskörningen som skriver en guide väljer hellre att bygga ut en befintlig guide under 800 ord än att skriva en ny kort.
 
+## 5e. Adventskalendern (1–24 december, morgonkörningen)
+
+Varje morgon 1–24 december lägger morgonkörningen till dagens lucka i `src/data/adventskalender.ts` (`day` = dagens datum). Luckan ska peka på något som är kontrollerat på företagets egen sida samma dag: helst ett nytt erbjudande, annars ett aktivt erbjudande som passar årstiden eller en guide. Skriv egen text, en till tre meningar, och sätt `offer` till erbjudandets id när luckan gäller ett erbjudande. Använd inte samma erbjudande två gånger. Hittar morgonkörningen inget, fyller lunchkörningen luckan. Lägg aldrig in luckor för kommande dagar i förväg. Kör `npm run indexnow -- /adventskalender/` efter pushen.
+
 ## 6. Städa bland gamla erbjudanden (bara morgonkörningen)
 
 1. **Kör `npm run check`.** Skriptet läser varje aktivt erbjudandes egen sida (utan Firecrawl) och flaggar sidor som inte finns längre, som skickas vidare till startsidan eller till en annan sajt, och sidor där det står att kampanjen är slut. Sidor som byggs med JavaScript eller blockerar skript flaggas också, eftersom de måste läsas med Firecrawl.
