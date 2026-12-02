@@ -4,6 +4,7 @@ import OfferGrid from '../components/OfferGrid.astro';
 import CategoryList from '../components/CategoryList.astro';
 import Illustration from '../components/Illustration.astro';
 import SubscribeBox from '../components/SubscribeBox.astro';
+import AdventBanner from '../components/AdventBanner.astro';
 import { getOffers, isActive, offerPath, formatDate, formatShort, latest } from '../lib/offers';
 import { getPosts, kindLabel, postIllustration, postPath } from '../lib/posts';
 import { offerTypes, site } from '../site.config';
@@ -50,7 +51,7 @@ const websiteLd = {
       <p class="intro__lead">
         <strong class="intro__tag">Saker som kostar ingenting.</strong>
         Varje dag letar vi upp gratisprover, startpaket och provperioder i Sverige – och skriver tydligt vad som krävs.
-        Just nu <a href="/gratis/">{active.length} aktiva erbjudanden</a>. Inför julen: se allt som är
+        Just nu <a href="/gratis/">{active.length} aktiva erbjudanden</a>. Inför julen: se allt som är{' '}
         <a href="/jul/">gratis i jul {new Date().getFullYear()}</a> och öppna dagens lucka i vår <a href="/adventskalender/">gratis adventskalender</a>.
       </p>
       </div>
@@ -59,6 +60,7 @@ const websiteLd = {
   </section>
 
   <div class="wrap">
+    <AdventBanner />
     {
       lead && (
         <article class="lead">

@@ -1,0 +1,160 @@
+---
+// Stor banderoll för gratis-adventskalendern på startsidan. Visas bara 1–24 december.
+import Illustration from './Illustration.astro';
+import { luckor, year } from '../data/adventskalender';
+
+const latestLucka = [...luckor].sort((a, b) => b.day - a.day)[0];
+const now = new Date();
+const inSeason = now.getFullYear() === year && now.getMonth() === 11 && now.getDate() <= 24;
+const opened = new Set(luckor.map((l) => l.day));
+---
+
+{
+  inSeason && latestLucka && (
+    <section class="advent" data-year={year} aria-labelledby="advent-title">
+      <div class="advent__inner">
+        <div class="advent__text">
+          <p class="advent__eyebrow">Ny lucka varje dag · 1–24 december</p>
+          <h2 id="advent-title">Gratis adventskalender {year}</h2>
+          <p class="advent__lead">
+            Bakom varje lucka finns något du kan få gratis, kontrollerat hos företaget samma dag.
+          </p>
+          <p class="advent__today">
+            <span>Lucka {latestLucka.day}:</span> {latestLucka.title}
+          </p>
+          <a class="advent__btn" href={`/adventskalender/#lucka-${latestLucka.day}`}>Öppna dagens lucka</a>
+        </div>
+        <div class="advent__art" aria-hidden="true">
+          <Illustration name="jul" size="clamp(96px, 14vw, 150px)" />
+          <ol class="advent__doors">
+            {Array.from({ length: 24 }, (_, i) => i + 1).map((d) => (
+              <li class:list={[opened.has(d) && 'is-open', d === latestLucka.day && 'is-today']}>{d}</li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<script>
+  // Gömmer banderollen efter julafton, även om sidan inte har byggts om.
+  const el = document.querySelector<HTMLElement>('.advent');
+  if (el) {
+    const year = Number(el.dataset.year);
+    const p = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Stockholm', year: 'numeric', month: 'numeric', day: 'numeric' })
+      .formatToParts(new Date())
+      .reduce<Record<string, string>>((acc, x) => ((acc[x.type] = x.value), acc), {});
+    if (Number(p.year) !== year || Number(p.month) !== 12 || Number(p.day) > 24) el.hidden = true;
+  }
+</script>
+
+<style>
+  .advent[hidden] {
+    display: none;
+  }
+  .advent {
+    margin-block: 28px 40px;
+    border-radius: var(--radius);
+    background: var(--accent);
+    color: var(--accent-ink);
+    overflow: hidden;
+  }
+  .advent__inner {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 24px 40px;
+    align-items: center;
+    padding: clamp(24px, 4vw, 44px);
+  }
+  @media (max-width: 760px) {
+    .advent__inner {
+      grid-template-columns: 1fr;
+    }
+    .advent__art {
+      order: -1;
+    }
+  }
+  .advent__text {
+    display: grid;
+    gap: 12px;
+    justify-items: start;
+  }
+  .advent__eyebrow {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--mark);
+  }
+  .advent h2 {
+    margin: 0;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    line-height: 1.05;
+    color: var(--accent-ink);
+  }
+  .advent__lead {
+    margin: 0;
+    font-size: 1.08rem;
+    opacity: 0.92;
+  }
+  .advent__today {
+    margin: 4px 0 0;
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.12);
+    font-weight: 600;
+  }
+  .advent__today span {
+    color: var(--mark);
+  }
+  .advent__btn {
+    margin-top: 6px;
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 999px;
+    background: var(--mark);
+    color: var(--ink);
+    font-weight: 800;
+    text-decoration: none;
+  }
+  .advent__btn:hover,
+  .advent__btn:focus-visible {
+    background: var(--accent-ink);
+  }
+  .advent__art {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .advent__doors {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+  }
+  .advent__doors li {
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    font-weight: 800;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .advent__doors li.is-open {
+    background: var(--accent-ink);
+    color: var(--accent);
+    border-color: var(--accent-ink);
+  }
+  .advent__doors li.is-today {
+    background: var(--mark);
+    color: var(--ink);
+    border-color: var(--mark);
+  }
+</style>
