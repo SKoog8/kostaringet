@@ -35,4 +35,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'spotify-premium-3-manader-gratis',
   },
+  {
+    day: 3,
+    title: 'Fem gratis prover på Garniers C-vitaminkräm',
+    text: 'Garnier skickar fem prover på sin lätta C-vitaminkräm hem i brevlådan, helt utan kostnad. Totalt finns 40 000 prover, så det gäller så länge lagret räcker.',
+    href: '/gratis/garnier-gratis-varuprover-vitamin-c/',
+    linkText: 'Så beställer du',
+    offer: 'garnier-gratis-varuprover-vitamin-c',
+  },
 ];
