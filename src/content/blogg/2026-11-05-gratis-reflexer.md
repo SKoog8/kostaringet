@@ -7,7 +7,7 @@ published: 2026-11-05
 updated: 2026-12-04
 kind: guide
 category: ovrigt
-offers:
+offers: []
 ---
 
 I november är det mörkt både när vi går hemifrån och när vi kommer hem. Utan reflex syns du på 20–30 meters avstånd i en bils halvljus. Med reflex syns du på ungefär 125 meter. Det ger bilisten flera sekunder extra att upptäcka dig.
