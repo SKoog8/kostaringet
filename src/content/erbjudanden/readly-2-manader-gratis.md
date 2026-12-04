@@ -9,7 +9,7 @@ url: https://se.readly.com/
 requirements:
   - Säg upp innan två månader om du inte vill betala
 published: 2026-11-25
-checked: 2026-11-30
+checked: 2026-12-04
 ---
 
 Readly är en app där du läser tusentals magasin och dagstidningar för en fast månadskostnad. Just nu kan du prova gratis i två månader. Det passar dig som köper en och annan tidning i butiken, eller som vill ha något att läsa under julledigheten.

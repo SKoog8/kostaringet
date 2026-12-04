@@ -4,10 +4,10 @@ urlSlug: gratis-reflexer
 illustration: vinter
 description: Kommuner, kollektivtrafik och försäkringsbolag delar ut gratis reflexer varje höst. Här är var du kan hitta dem och hur du använder reflexen så att den syns.
 published: 2026-11-05
+updated: 2026-12-04
 kind: guide
 category: ovrigt
 offers:
-  - lanstrafiken-orebro-gratis-reflex
 ---
 
 I november är det mörkt både när vi går hemifrån och när vi kommer hem. Utan reflex syns du på 20–30 meters avstånd i en bils halvljus. Med reflex syns du på ungefär 125 meter. Det ger bilisten flera sekunder extra att upptäcka dig.
@@ -16,7 +16,7 @@ En reflex kostar inte mycket, men varje höst delas många ut gratis. Här är v
 
 ## Kollektivtrafiken
 
-Flera trafikbolag har reflexkampanjer på hösten. Just nu kan du till exempel [hämta en gratis reflex hos Länstrafiken Örebro](/gratis/lanstrafiken-orebro-gratis-reflex/) på resecentrum. Fråga i kundcentret hos ditt eget trafikbolag. Även om det inte står på hemsidan har de ofta reflexer att dela ut.
+Flera trafikbolag har reflexkampanjer på hösten. Länstrafiken Örebro delade till exempel ut gratis reflexer hösten 2026, men den kampanjen är nu slut. Fråga i kundcentret hos ditt eget trafikbolag. Även om det inte står på hemsidan har de ofta reflexer att dela ut.
 
 ## Kommunen
 

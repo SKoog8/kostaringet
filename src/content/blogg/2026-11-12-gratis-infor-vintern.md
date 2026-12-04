@@ -5,12 +5,11 @@ seoTitle: "Gratis inför vintern – låna, syns och mys"
 illustration: vinter
 description: "Du behöver inte köpa ny utrustning för att testa en vintersport. Låna gratis på Fritidsbanken, hämta en reflex och fyll de mörka kvällarna med gratis provperioder."
 published: 2026-11-12
-updated: 2026-11-30
+updated: 2026-12-04
 kind: guide
 category: ovrigt
 offers:
   - fritidsbanken-lana-sportutrustning-gratis
-  - lanstrafiken-orebro-gratis-reflex
   - spotify-premium-3-manader-gratis
   - readly-2-manader-gratis
   - nextory-ljudbocker-30-dagar-gratis
@@ -23,7 +22,7 @@ När vintern kommer vill många ut på isen eller i skidspåret, men det blir sn
 | Vad | Var | Kostnad |
 | --- | --- | --- |
 | Låna skidor, skridskor, pulkor med mera | [Fritidsbanken](/gratis/fritidsbanken-lana-sportutrustning-gratis/) | Gratis i 14 dagar |
-| Reflex | [Länstrafiken Örebro](/gratis/lanstrafiken-orebro-gratis-reflex/) | Gratis, hämtas hos kundservice |
+| Reflex | Kommuner, bibliotek och trafikbolag | Ofta gratis under hösten |
 | Musik utan reklam | [Spotify Premium](/gratis/spotify-premium-3-manader-gratis/) | 3 månader gratis för nya |
 | Tidningar och magasin | [Readly](/gratis/readly-2-manader-gratis/) | 2 månader gratis |
 | Ljudböcker och e-böcker | [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) | 30 dagar gratis |
@@ -49,7 +48,7 @@ Har du skridskor, pjäxor eller en pulka som barnen har vuxit ur kan du skänka 
 
 Med vintern kommer mörkret, och då är en reflex det enklaste sättet att synas i trafiken. Flera kommuner och trafikbolag delar ut gratis reflexer under hösten och vintern.
 
-I Örebro län kan du hämta en [gratis reflex hos Länstrafiken](/gratis/lanstrafiken-orebro-gratis-reflex/). Den är en del av kampanjen "Syns du inte, finns du inte" och hämtas hos Länstrafikens kundservice.
+Länstrafiken Örebro delade ut gratis reflexer under hösten 2026 i kampanjen "Syns du inte, finns du inte", men den kampanjen är nu slut.
 
 Bor du någon annanstans: fråga hos din kommun, på biblioteket eller hos ditt trafikbolag. Vi har samlat fler tips i guiden om [gratis reflexer](/guide/gratis-reflexer/).
 
@@ -100,7 +99,7 @@ Nej. Fritidsbanken skriver själva att alla får låna och att allt är gratis. 
 Det finns inte en i varje kommun. Kolla kartan på Fritidsbankens webbplats.
 
 **Var får jag en gratis reflex?**
-I Örebro län hos Länstrafikens kundservice. På andra orter delar kommuner och trafikbolag ibland ut reflexer, särskilt under hösten.
+Fråga hos din kommun, på biblioteket eller hos ditt trafikbolag. De delar ibland ut reflexer, särskilt under hösten.
 
 **Vilka provperioder passar bäst över jul?**
 Det beror på vad du gillar. Spotify passar för musik, Readly för tidningar och Nextory för ljudböcker. Starta bara en i taget så att du hinner säga upp i tid.

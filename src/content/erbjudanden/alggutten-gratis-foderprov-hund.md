@@ -11,7 +11,7 @@ requirements:
   - Beställs i webbutiken
 shipping: tillkommer
 published: 2026-11-14
-checked: 2026-12-01
+checked: 2026-12-04
 updated: 2026-11-26
 ---
 

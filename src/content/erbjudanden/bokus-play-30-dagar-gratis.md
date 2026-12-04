@@ -10,7 +10,7 @@ requirements:
   - Gäller nya användare
   - Säg upp innan 30 dagar om du inte vill betala
 published: 2026-10-09
-checked: 2026-12-03
+checked: 2026-12-04
 updated: 2026-12-01
 ---
 

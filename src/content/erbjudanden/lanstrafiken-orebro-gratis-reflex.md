@@ -10,7 +10,8 @@ requirements:
   - Hämtas på resecentrum i Örebro
 published: 2026-11-05
 checked: 2026-12-01
-updated: 2026-12-01
+status: avslutad
+updated: 2026-12-04
 ---
 
 Länstrafiken Örebro driver tillsammans med länets kommuner och Svealandstrafiken kampanjen "Syns du inte, finns du inte". Målet är att fler ska synas i trafiken under årets mörka månader. Som en del av kampanjen kan du hämta en gratis reflex hos Länstrafikens kundservice.

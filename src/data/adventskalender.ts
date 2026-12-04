@@ -43,4 +43,12 @@ export const luckor: Lucka[] = [
     linkText: 'Så beställer du',
     offer: 'garnier-gratis-varuprover-vitamin-c',
   },
+  {
+    day: 4,
+    title: 'En tidning som är gratis på riktigt',
+    text: 'Forskningsrådet Forte skickar Forte Magasin hem i brevlådan två gånger om året, med reportage om hälsa, arbetsliv och välfärd. Prenumerationen är kostnadsfri och blir aldrig betald.',
+    href: '/gratis/forte-magasin-gratis-prenumeration/',
+    linkText: 'Så prenumererar du',
+    offer: 'forte-magasin-gratis-prenumeration',
+  },
 ];
