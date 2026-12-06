@@ -11,7 +11,7 @@ requirements:
   - Gratis medlemskap i Klubb BabySam
   - Hämtas i butik inom 3 månader
 published: 2026-10-09
-checked: 2026-12-02
+checked: 2026-12-07
 featured: true
 updated: 2026-11-24
 ---

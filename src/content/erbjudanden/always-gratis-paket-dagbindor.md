@@ -12,6 +12,8 @@ requirements:
   - Kupongen gäller i 15 dagar
 shipping: 0
 published: 2026-11-08
+status: avslutad
+updated: 2026-12-07
 checked: 2026-11-30
 expires: 2026-11-30
 ---

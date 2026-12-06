@@ -12,7 +12,7 @@ requirements:
 shipping: 79
 published: 2026-10-09
 updated: 2026-11-29
-checked: 2026-12-02
+checked: 2026-12-07
 ---
 
 Goboken är en bokklubb för barn från 0 till 6 år, som drivs av förlaget Sandviks. Som start får bebisen ett gratis välkomstpaket med böcker och en leksak som passar de allra minsta. Själva paketet kostar ingenting, men du betalar 79 kr i frakt.

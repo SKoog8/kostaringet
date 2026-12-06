@@ -51,4 +51,28 @@ export const luckor: Lucka[] = [
     linkText: 'Så prenumererar du',
     offer: 'forte-magasin-gratis-prenumeration',
   },
+  {
+    day: 5,
+    title: 'Låna skidor och skridskor gratis i vinter',
+    text: 'På Fritidsbanken lånar du sport- och friluftsutrustning helt gratis i 14 dagar. Perfekt när snön kommer och barnen vill prova skridskor eller längdskidor. Kolla lagret på webben innan du går dit.',
+    href: '/gratis/fritidsbanken-lana-sportutrustning-gratis/',
+    linkText: 'Så lånar du',
+    offer: 'fritidsbanken-lana-sportutrustning-gratis',
+  },
+  {
+    day: 6,
+    title: 'Amazon Prime gratis i 30 dagar',
+    text: 'Ska julklapparna beställas på nätet? Amazon Prime går att prova gratis i 30 dagar, med fri frakt på Prime-varor och Prime Video. Säg upp innan provperioden är slut om du inte vill fortsätta.',
+    href: '/gratis/amazon-prime-30-dagar-gratis/',
+    linkText: 'Läs villkoren',
+    offer: 'amazon-prime-30-dagar-gratis',
+  },
+  {
+    day: 7,
+    title: 'Gratis välkomstgåva till blivande föräldrar',
+    text: 'Väntar du barn? Medlemskapet i Liberoklubben är helt gratis, och som ny medlem får du en välkomstgåva. Du får också tips genom graviditeten och kan samla poäng på blöjor.',
+    href: '/gratis/liberoklubben-valkomstgava/',
+    linkText: 'Så går du med',
+    offer: 'liberoklubben-valkomstgava',
+  },
 ];

@@ -13,7 +13,7 @@ requirements:
   - Gratis medlemskap i Kompisklubben
   - Registrera dina djur
 published: 2026-11-16
-checked: 2026-12-02
+checked: 2026-12-07
 updated: 2026-11-25
 ---
 
