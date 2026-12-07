@@ -5,7 +5,7 @@ seoTitle: "Så säger du upp en gratis provperiod i tid"
 illustration: kalender
 description: "Gratis provperioder på streaming och ljudböcker blir betalda om du glömmer att säga upp dem. Så håller du koll, och vilka provperioder som finns just nu."
 published: 2026-11-11
-updated: 2026-11-30
+updated: 2026-12-07
 kind: guide
 category: tjanster
 offers:
@@ -24,7 +24,7 @@ En gratis provperiod är ett bra sätt att testa en tjänst. Men nästan alla fo
 - **[Trippel](/gratis/trippel-viaplay-storytel-podme-30-dagar/), 30 dagar.** Viaplay, Storytel och Podme i ett paket.
 - **[BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/), 30 dagar.** 20 timmar ljudböcker och e-böcker. Därefter från 99 kr i månaden.
 - **[Bokus Play](/gratis/bokus-play-30-dagar-gratis/), 30 dagar.** 30 timmar lyssning och läsning. Därefter från 79 kr i månaden.
-- **[Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/), 30 dagar.** 30 timmar läsning och lyssning. Därefter från 89 kr i månaden.
+- **[Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/), 14 dagar.** 30 timmar läsning och lyssning. Därefter från 89 kr i månaden.
 
 Alla gäller för nya kunder. Villkoren ändras ofta, så läs alltid på tjänstens egen sida innan du startar.
 

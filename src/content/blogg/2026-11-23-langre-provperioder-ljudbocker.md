@@ -17,6 +17,8 @@ Två ljudbokstjänster har gjort sina gratis provperioder längre. Det är bra n
 
 [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) har förlängt sin gratis provperiod från 14 till 30 dagar. Under provperioden ingår 30 timmars läsning och lyssning, och det gäller alla abonnemang. Efter provperioden kostar Nextory från 89 kr i månaden.
 
+*Uppdatering 7 december: Nextorys provperiod är nu tillbaka på 14 dagar, fortfarande med 30 timmars läsning och lyssning.*
+
 ## Bokus Play: 60 dagar Premium under Black Week
 
 [Bokus Play](/gratis/bokus-play-30-dagar-gratis/) har en Black Week-kampanj där du kan prova Premium gratis i 60 dagar, dubbelt så länge som vanligt. Du startar den via kampanjlänken på Bokus sida för Play. Bokus skriver inte när kampanjen slutar, så räkna med att den kan försvinna efter Black Week.

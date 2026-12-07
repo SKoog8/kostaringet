@@ -5,7 +5,7 @@ seoTitle: "Gratis inför vintern – låna, syns och mys"
 illustration: vinter
 description: "Du behöver inte köpa ny utrustning för att testa en vintersport. Låna gratis på Fritidsbanken, hämta en reflex och fyll de mörka kvällarna med gratis provperioder."
 published: 2026-11-12
-updated: 2026-12-04
+updated: 2026-12-07
 kind: guide
 category: ovrigt
 offers:
@@ -25,7 +25,7 @@ När vintern kommer vill många ut på isen eller i skidspåret, men det blir sn
 | Reflex | Kommuner, bibliotek och trafikbolag | Ofta gratis under hösten |
 | Musik utan reklam | [Spotify Premium](/gratis/spotify-premium-3-manader-gratis/) | 3 månader gratis för nya |
 | Tidningar och magasin | [Readly](/gratis/readly-2-manader-gratis/) | 2 månader gratis |
-| Ljudböcker och e-böcker | [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) | 30 dagar gratis |
+| Ljudböcker och e-böcker | [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) | 14 dagar gratis |
 
 ## Låna på Fritidsbanken
 
@@ -64,7 +64,7 @@ Alla vinterkvällar går inte att tillbringa ute. Flera tjänster har gratis pro
 
 - **Musik:** [Spotify Premium](/gratis/spotify-premium-3-manader-gratis/) är gratis i tre månader för dig som inte har provat Premium tidigare. Erbjudandet gäller till 31 december 2026, och därefter kostar det 149 kr i månaden.
 - **Tidningar:** [Readly](/gratis/readly-2-manader-gratis/) har två månader gratis med tusentals magasin och dagstidningar. Därefter 149 kr i månaden.
-- **Ljudböcker:** [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) har 30 dagar gratis med 30 timmars läsning och lyssning. Fler alternativ finns i guiden om [gratis ljudböcker](/guide/gratis-ljudbocker/).
+- **Ljudböcker:** [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) har 14 dagar gratis med 30 timmars läsning och lyssning. Fler alternativ finns i guiden om [gratis ljudböcker](/guide/gratis-ljudbocker/).
 
 Glöm inte att provperioderna blir betalda om du inte säger upp dem. Starta en i taget och skriv upp slutdatumet direkt. Läs mer i guiden om att [säga upp en provperiod i tid](/guide/sag-upp-provperiod/).
 

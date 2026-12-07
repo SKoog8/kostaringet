@@ -1,21 +1,21 @@
 ---
-title: Prova Nextory gratis i 30 dagar
-seoTitle: "Nextory: ljudböcker gratis i 30 dagar"
+title: Prova Nextory gratis i 14 dagar
+seoTitle: "Nextory: ljudböcker gratis i 14 dagar"
 illustration: ljudbok
-description: Nextory har 30 dagars gratis provperiod med 30 timmars läsning och lyssning för nya användare. Därefter från 89 kr i månaden om du inte säger upp.
+description: Nextory har 14 dagars gratis provperiod med 30 timmars läsning och lyssning för nya användare. Därefter från 89 kr i månaden om du inte säger upp.
 brand: Nextory
 category: tjanster
 type: provperiod
 url: https://nextory.com/se
 requirements:
   - Gäller nya användare
-  - Säg upp innan 30 dagar om du inte vill betala
+  - Säg upp innan 14 dagar om du inte vill betala
 published: 2026-10-09
-checked: 2026-12-03
-updated: 2026-11-30
+checked: 2026-12-07
+updated: 2026-12-07
 ---
 
-Nextory är en app för ljudböcker och e-böcker med över en miljon titlar. Nya användare kan prova gratis i 30 dagar, med 30 timmars läsning och lyssning under provperioden. Det gäller oavsett vilket abonnemang du väljer.
+Nextory är en app för ljudböcker och e-böcker med över en miljon titlar. Nya användare kan prova gratis i 14 dagar, med 30 timmars läsning och lyssning under provperioden. Det gäller oavsett vilket abonnemang du väljer.
 
 ## Vad ingår
 
@@ -39,15 +39,15 @@ Provperioden är till för nya användare. Har du redan haft Nextory gäller den
 1. Gå till nextory.com/se och välj ett abonnemang.
 2. Skapa ett konto och lägg till ett betalsätt.
 3. Ladda ner appen och börja lyssna.
-4. Skriv upp datumet då de 30 dagarna tar slut.
+4. Skriv upp datumet då de 14 dagarna tar slut.
 
 ## Vad kostar det?
 
-Provperioden är gratis. **Abonnemanget blir betalt automatiskt** när de 30 dagarna har gått, från 89 kr i månaden beroende på vilket du valt. Du kan avsluta när du vill, och gör du det innan provperioden är slut betalar du ingenting.
+Provperioden är gratis. **Abonnemanget blir betalt automatiskt** när de 14 dagarna har gått, från 89 kr i månaden beroende på vilket du valt. Du kan avsluta när du vill, och gör du det innan provperioden är slut betalar du ingenting.
 
 ## Bra att tänka på
 
 - Välj Mini om du bara vill prova. Provperioden är densamma, och skulle du glömma att säga upp blir det billigast.
 - 30 timmar räcker till ungefär tre eller fyra vanliga ljudböcker.
-- Provperioden förlängdes i november 2026 från 14 till 30 dagar.
+- Provperioden var 30 dagar under en kampanj i november 2026, men är sedan december tillbaka på 14 dagar. Timmarna är fortfarande 30, så lyssnar du mycket kan de räcka hela provperioden.
 - Jämför med [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) och [Bokus Play](/gratis/bokus-play-30-dagar-gratis/) i guiden om [gratis ljudböcker](/guide/gratis-ljudbocker/), och läs hur du [säger upp en provperiod i tid](/guide/sag-upp-provperiod/).
