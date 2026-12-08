@@ -14,7 +14,7 @@ requirements:
   - Kupongen finns i OKQ8-appen
 published: 2026-11-16
 updated: 2026-12-07
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
 OKQ8 bjuder sina medlemmar på kaffe och fikabröd när de fyller år. Kupongen dyker upp i OKQ8-appen, och du löser in den genom att skanna den i kassan på en OKQ8-station. Det finns 773 stationer i Sverige som drivs under OKQ8:s namn.

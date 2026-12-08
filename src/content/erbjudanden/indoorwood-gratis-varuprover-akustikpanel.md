@@ -11,7 +11,7 @@ requirements:
 shipping: 69
 published: 2026-11-03
 updated: 2026-11-30
-checked: 2026-12-07
+checked: 2026-12-08
 ---
 
 Akustikpaneler i trä är populära både för att dämpa ljud och som inredning. Färgen på träet är svår att bedöma på en skärm, så IndoorWood låter dig beställa upp till tre varuprover hem. Proverna är gratis, och du betalar bara frakten.

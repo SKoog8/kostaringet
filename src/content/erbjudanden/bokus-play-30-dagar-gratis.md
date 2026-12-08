@@ -10,8 +10,8 @@ requirements:
   - Gäller nya användare
   - Säg upp innan 30 dagar om du inte vill betala
 published: 2026-10-09
-checked: 2026-12-07
-updated: 2026-12-01
+checked: 2026-12-08
+updated: 2026-12-08
 ---
 
 Bokus Play är bokhandeln Bokus egen tjänst för ljudböcker och e-böcker. Nya användare kan prova gratis i 30 dagar, med 30 timmars lyssning och läsning. Det finns ingen bindningstid, så du kan avsluta när du vill.
@@ -20,11 +20,11 @@ Bokus Play är bokhandeln Bokus egen tjänst för ljudböcker och e-böcker. Nya
 
 Under provperioden får du lyssna och läsa i upp till 30 timmar. Efter provperioden fortsätter det abonnemang du valt, enligt Bokus egen sida:
 
-| Abonnemang | Pris | Användare | Innehåll |
+| Abonnemang | Pris | Enheter | Innehåll |
 | --- | --- | --- | --- |
-| Bas | 79 kr/mån | En | En valfri bok i månaden |
-| Premium | 149 kr/mån | En | Upp till 100 timmar |
-| Premium Plus | 249 kr/mån | Tre | Upp till 200 timmar |
+| Bas | 79 kr/mån | Upp till 3 | En valfri bok i månaden |
+| Premium | 149 kr/mån | Upp till 4 | Upp till 100 timmar |
+| Premium Plus | 299 kr/mån | Upp till 6 | Upp till 250 timmar |
 
 ## Vem kan få provperioden?
 
@@ -44,6 +44,6 @@ Provperioden är gratis. Efter 30 dagar fortsätter prenumerationen automatiskt,
 ## Bra att tänka på
 
 - Bas ger en valfri bok i månaden. Lyssnar du mycket passar Premium bättre, men det kostar dubbelt så mycket.
-- Premium Plus är för familjer med flera som lyssnar, eftersom den har tre användare.
+- Premium Plus är för familjer med flera som lyssnar, eftersom den fungerar på upp till sex enheter och har 250 timmar i månaden. Bokus höjde priset för Premium Plus från 249 till 299 kr i december 2026.
 - Under Black Week i november 2026 fanns en kampanj med 60 dagar gratis. Den är slut nu, och provperioden är återigen 30 dagar.
 - Jämför med [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) och [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) i guiden om [gratis ljudböcker](/guide/gratis-ljudbocker/), och läs hur du [säger upp en provperiod i tid](/guide/sag-upp-provperiod/).

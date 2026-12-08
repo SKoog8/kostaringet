@@ -75,4 +75,12 @@ export const luckor: Lucka[] = [
     linkText: 'Så går du med',
     offer: 'liberoklubben-valkomstgava',
   },
+  {
+    day: 8,
+    title: 'En väggkalender för 2027 med valpar',
+    text: 'Synskadades Riksförbund skickar Valpkalendern 2027 kostnadsfritt, med bilder på valpar som en dag kan bli ledarhundar. Ett inbetalningskort följer med, men att ge en gåva är frivilligt.',
+    href: '/gratis/srf-valpkalendern-gratis/',
+    linkText: 'Så beställer du',
+    offer: 'srf-valpkalendern-gratis',
+  },
 ];

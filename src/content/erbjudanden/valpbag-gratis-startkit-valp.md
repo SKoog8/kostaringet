@@ -11,7 +11,7 @@ requirements:
   - En per hushåll
 shipping: 59
 published: 2026-10-09
-checked: 2026-12-02
+checked: 2026-12-08
 featured: true
 updated: 2026-11-24
 ---

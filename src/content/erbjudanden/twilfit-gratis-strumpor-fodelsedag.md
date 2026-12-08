@@ -14,7 +14,7 @@ requirements:
   - Hämtas i fysisk butik
   - Gäller i en vecka
 published: 2026-11-16
-checked: 2026-12-07
+checked: 2026-12-08
 updated: 2026-11-30
 ---
 
