@@ -80,4 +80,40 @@ const blogg = defineCollection({
   }),
 });
 
-export const collections = { erbjudanden, blogg };
+/**
+ * Klubbfynd: medlemsrabatter, födelsedagserbjudanden och gåvor vid köp. De kräver ett köp och hålls därför
+ * helt åtskilda från gratiserbjudandena (egen samling, egna sidor under /fynd/).
+ */
+const fyndKinds = ['valkomstrabatt', 'medlemsrabatt', 'fodelsedag', 'gava-vid-kop'] as const;
+
+const fynd = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/fynd' }),
+  schema: z.object({
+    title: z.string(),
+    seoTitle: z.string().optional(),
+    illustration: z.enum(illustrationNames).optional(),
+    description: z.string(),
+    brand: z.string(),
+    category: z.enum(categorySlugs),
+    kind: z.enum(fyndKinds),
+    /** The value in a few words, e.g. "20 % på valfri produkt". Shown on the card. */
+    value: z.string(),
+    /** What you have to buy, e.g. "Köp av en produkt" or "Köp för minst 300 kr". */
+    purchase: z.string(),
+    /** The club you join, e.g. "KICKS Club (gratis)". */
+    club: z.string().optional(),
+    url: z.string().url(),
+    /** Added by hand; the daily routine never sets or changes it. */
+    affiliate: z.string().url().optional(),
+    requirements: z.array(z.string()).default([]),
+    published: z.coerce.date(),
+    updated: z.coerce.date().optional(),
+    checked: z.coerce.date().optional(),
+    expires: z.coerce.date().optional(),
+    status: z.enum(['aktiv', 'avslutad']).default('aktiv'),
+    draft: z.boolean().default(false),
+    source: z.string().optional(),
+  }),
+});
+
+export const collections = { erbjudanden, blogg, fynd };

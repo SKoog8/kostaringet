@@ -127,6 +127,14 @@ export const offerTypes = {
 } as const;
 export type OfferType = keyof typeof offerTypes;
 
+/** Labels for klubbfynd (src/content/fynd). These always require a purchase. */
+export const fyndKinds = {
+  valkomstrabatt: 'Välkomstrabatt',
+  medlemsrabatt: 'Medlemsrabatt',
+  fodelsedag: 'Födelsedagserbjudande',
+  'gava-vid-kop': 'Gåva vid köp',
+} as const;
+
 /**
  * Gratisbevakaren (nyhetsbrevet via MailerLite). Sätt enabled till true när MailerLite är klart och
  * MAILERLITE_API_KEY och MAILERLITE_GROUP_ID finns i Vercel (se docs/gratisbevakaren.md). Tills dess visas inga anmälningsrutor.
@@ -141,6 +149,7 @@ export const nav = [
   { href: '/gratis/', label: 'Alla erbjudanden' },
   { href: '/nyblivna-foraldrar/', label: 'Babyboxar' },
   { href: '/kategori/tjanster/', label: 'Prova på' },
+  { href: '/fynd/', label: 'Klubbfynd' },
   { href: '/guide/', label: 'Guider' },
   { href: '/jul/', label: 'Jul' },
   { href: '/om/', label: 'Om' },

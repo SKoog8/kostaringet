@@ -52,6 +52,42 @@ Skriv alltid ut frakt, krav på medlemskap, att provperioder blir betalda och sl
 
 **Ta inte med:** tävlingar och utlottningar, rabatter och "köp 2 betala för 1", "köp och få pengarna tillbaka", gratis frakt, sådant som kräver ett köp, erbjudanden till företag, erbjudanden utanför Sverige, och sådant du bara har sett på en annan gratissajt eller i sociala medier.
 
+Erbjudanden som kräver köp kan i stället bli **klubbfynd** (steg 3b), men aldrig gratiserbjudanden.
+
+### 3b. Klubbfynd (kräver köp)
+
+Klubbfynd ligger i en egen samling, `src/content/fynd/*.md`, och visas bara på `/fynd/` och `/fynd/<slug>/`. De blandas aldrig in i gratislistorna, kategorierna, temasidorna, adventskalendern eller gratisguiderna, och de läggs aldrig i `offers:` i ett blogginlägg (det fältet är bara för gratiserbjudanden).
+
+Ett klubbfynd får publiceras om allt detta stämmer:
+
+- Kundklubben är **gratis att gå med i** (kontrollera i medlemsvillkoren). Klubbar med medlemsavgift tas inte med.
+- Värdet är konkret: en välkomstrabatt eller medlemsrabatt på ungefär 20 % eller mer, en gåva vid köp, eller ett födelsedagserbjudande.
+- Det är kontrollerat på företagets egen sida **samma dag** (`maxAge: 0`), med samma regler som gratiserbjudandena. Tipssajter, annonser och andras inlägg räknas inte.
+- Köpet skrivs ut i `purchase:` (med minsta belopp när det finns), och villkor som tidsgräns och undantagna märken i `requirements`.
+
+Ta fortfarande inte med: tävlingar, cashback, rabattkoder från andra sajter, värvningskoder, vanlig rea som gäller alla kunder, eller "fri frakt".
+
+```markdown
+---
+title: "Klubb: värdet i några ord"          # högst 60 tecken
+seoTitle: "Klubb: värdet"                    # högst 55 tecken, varumärket först
+description: "120–160 tecken. Säg att det kräver köp."
+brand: KICKS
+category: skonhet
+kind: valkomstrabatt   # valkomstrabatt | medlemsrabatt | fodelsedag | gava-vid-kop
+value: 20 % på en valfri produkt
+purchase: Köp av en valfri produkt till rabatterat pris
+club: KICKS Club, kostnadsfritt
+url: https://företagets-egen-sida
+requirements:
+  - Gäller i 28 dagar
+published: ÅÅÅÅ-MM-DD
+checked: ÅÅÅÅ-MM-DD
+---
+```
+
+Texten (200–400 ord) börjar med att det **inte är gratis**, och tar sedan upp villkoren, övriga förmåner i klubben och hur man går med. Kontrollera klubbfynden igen på samma sätt som gratiserbjudandena (steg 6), och sätt `status: avslutad` när de är slut. Fältet `affiliate` sätts aldrig av rutinen.
+
 Hittar du inget kontrollerat erbjudande: ändra ingenting i den här körningen (se steg 0). Bara kvällskörningen skriver en guide, och bara om dagen inte redan har ett inlägg.
 
 ## 4. Skriv erbjudandena
@@ -127,6 +163,7 @@ Innehåll, 400–700 ord:
 - En kort inledning om vad som är nytt i dag.
 - Ett stycke per erbjudande (`##`-rubrik per erbjudande) med vad man får, vad det kostar och vad man ska tänka på. Länka till erbjudandets sida på sajten, `/gratis/<slug>/`.
 - Avsluta gärna med ett praktiskt tips som hör ihop med dagens fynd.
+- **Klubbfynd i dagens inlägg:** gratis kommer alltid först. Finns det inget nytt gratis, eller bara lite, får inlägget ta med 1–2 nya klubbfynd under en egen rubrik, till exempel `## Klubbfynd: kräver köp`, med länk till `/fynd/<slug>/`. Skriv tydligt att de kräver köp, och lägg dem inte i `offers:`. Ett inlägg med bara klubbfynd ska ha en rubrik som inte säger gratis.
 
 Har dagen inte fått något inlägg när kvällskörningen är klar: skriv eller uppdatera en guide (`kind: guide`).
 
@@ -201,4 +238,4 @@ Varje morgon 1–24 december lägger morgonkörningen till dagens lucka i `src/d
 
 ## 8. Rapportera
 
-Avsluta med en kort sammanfattning på svenska som börjar med vilken körning det var (morgon, lunch eller kväll). Ta med inläggets rubrik, vilka erbjudanden som lades till, vilka som markerades som avslutade och vilka tips du valde bort och varför. Ändrades ingenting, säg det och förklara kort varför.
+Avsluta med en kort sammanfattning på svenska som börjar med vilken körning det var (morgon, lunch eller kväll). Ta med inläggets rubrik, vilka erbjudanden och klubbfynd som lades till, vilka som markerades som avslutade och vilka tips du valde bort och varför. Ändrades ingenting, säg det och förklara kort varför.

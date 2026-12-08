@@ -4,7 +4,7 @@ urlSlug: gratis-eller-rabatt
 seoTitle: "Gratis eller rabatt? Så genomskådar du erbjudanden"
 description: "På köpet, cashback, utlottning och provperiod kallas ofta gratis men kostar pengar. Så ser du skillnaden i julhandeln och mellandagsrean."
 published: 2026-11-19
-updated: 2026-11-30
+updated: 2026-12-08
 kind: guide
 category: ovrigt
 illustration: kalender
@@ -49,5 +49,11 @@ Fler finns bland [alla erbjudanden](/gratis/), och på [Gratis på födelsedagen
 ## Vad vi menar med gratis
 
 På kostaringet.se betyder gratis att du inte behöver köpa något. Kostar ett erbjudande frakt, kräver medlemskap eller blir en betald prenumeration skriver vi det tydligt överst på sidan, under Villkor i korthet. Läs mer om [hur vi kontrollerar erbjudandena](/sa-kontrollerar-vi/).
+
+## Klubbfynd: när rabatten faktiskt är värd något
+
+Alla rabatter är inte dåliga. Har du ändå tänkt köpa något kan en kundklubb som är gratis att gå med i ge ett bra pris. Därför samlar vi sådana erbjudanden under [klubbfynd](/fynd/), helt skilt från gratiserbjudandena. Där tar vi bara med klubbar utan medlemsavgift och erbjudanden med ett tydligt värde, till exempel en välkomstrabatt, en medlemsrabatt eller ett födelsedagserbjudande. Varje klubbfynd är märkt med att det kräver köp, och vad du måste köpa står överst på sidan.
+
+Ett exempel är [KICKS Club](/fynd/kicks-club-20-procent-valfri-produkt/), där nya medlemmar får 20 % rabatt på en valfri produkt. Det är ett bra fynd om du ändå ska köpa en skönhetsprodukt, men det är inte gratis.
 
 Letar du efter rabatter snarare än saker som är helt gratis? På vår syskonsajt Kostar mindre finns [rabattkoder som är kontrollerade mot butikens villkor](https://kostarmindre.se/rabattkoder), med slutdatum och källa för varje kod.

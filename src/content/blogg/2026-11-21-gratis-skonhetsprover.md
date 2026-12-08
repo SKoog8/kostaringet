@@ -42,7 +42,7 @@ Liknande kampanjer brukar komma tillbaka, ofta i samband med att ett märke lans
 
 I nätbutikerna för skönhet står det ofta "gratis prover" eller "gåva" i kassan. Oftast får du dem bara om du handlar för ett visst belopp. Det är en del av köpet, inte ett gratisprov. Vi tar inte med sådana erbjudanden, eftersom du måste betala för att få dem.
 
-Samma sak gäller kundklubbarna. Att gå med i en skönhetsklubb är ofta gratis, men förmånerna är för det mesta rabatter och poäng. KICKS Club ger till exempel guld- och silvermedlemmar ett födelsedagserbjudande, men det är ett erbjudande när du handlar, inte en gratis present. Läs mer i guiden om [skillnaden mellan gratis och rabatt](/guide/gratis-eller-rabatt/).
+Samma sak gäller kundklubbarna. Att gå med i en skönhetsklubb är ofta gratis, men förmånerna är för det mesta rabatter och poäng. KICKS Club ger till exempel guld- och silvermedlemmar ett födelsedagserbjudande, men det är ett erbjudande när du handlar, inte en gratis present. Nya medlemmar får 20 % rabatt på en valfri produkt, och det har vi lagt bland våra [klubbfynd](/fynd/kicks-club-20-procent-valfri-produkt/), där allt som kräver köp samlas. Läs mer i guiden om [skillnaden mellan gratis och rabatt](/guide/gratis-eller-rabatt/).
 
 Så känner du igen prov på köpet:
 

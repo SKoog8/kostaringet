@@ -1,0 +1,227 @@
+---
+// One klubbfynd. No Product price-0 markup: these always require a purchase.
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import FyndCard from '../../components/FyndCard.astro';
+import { getFynd, isFyndActive, fyndLatest, fyndOutbound, type Fynd } from '../../lib/fynd';
+import { formatDate } from '../../lib/offers';
+import { categoryBySlug, fyndKinds } from '../../site.config';
+
+export async function getStaticPaths() {
+  const all = await getFynd();
+  return all.map((fynd) => ({ params: { slug: fynd.id }, props: { fynd } }));
+}
+
+const { fynd } = Astro.props as { fynd: Fynd };
+const { data } = fynd;
+const { Content } = await render(fynd);
+const active = isFyndActive(fynd);
+const link = fyndOutbound(fynd);
+const checkedOn = data.checked ?? fyndLatest(fynd);
+const others = (await getFynd()).filter((f) => f.id !== fynd.id && isFyndActive(f)).slice(0, 3);
+
+const terms = [
+  `Kräver köp: ${data.purchase}.`.replace(/\.\.$/, '.'),
+  ...(data.club ? [`Medlemskap: ${data.club}.`.replace(/\.\.$/, '.')] : []),
+  ...data.requirements.map((r) => (/[.!?]$/.test(r) ? r : `${r}.`)),
+  data.expires ? `Gäller till och med ${formatDate(data.expires)}.` : 'Inget slutdatum angivet.',
+];
+const facts: [string, string][] = [
+  ['Typ', fyndKinds[data.kind]],
+  ['Värde', data.value],
+  ['Kräver köp', data.purchase],
+  ...(data.club ? ([['Klubb', data.club]] as [string, string][]) : []),
+  ['Giltigt till', data.expires ? formatDate(data.expires) : 'Tills vidare'],
+  ['Senast kontrollerad', formatDate(checkedOn)],
+];
+---
+
+<Base
+  noindex={!active}
+  title={data.seoTitle ?? data.title}
+  description={data.description}
+  type="article"
+  published={data.published}
+  modified={fyndLatest(fynd)}
+>
+  <div class="wrap">
+    <div class="head">
+      <Breadcrumbs items={[{ label: 'Klubbfynd', href: '/fynd/' }, { label: data.brand, href: `/fynd/${fynd.id}/` }]} />
+    </div>
+
+    <div class="layout">
+      <article class="main">
+        <p class="eyebrow">{data.brand} · {categoryBySlug[data.category].name} · Klubbfynd</p>
+        <h1>{data.title}</h1>
+        <p class="buy" role="note"><strong>Det här är inte gratis.</strong> Det är ett klubbfynd som kräver ett köp: {data.purchase.charAt(0).toLowerCase() + data.purchase.slice(1)}.</p>
+        <p class="lead">{data.description}</p>
+        <p class="checked">
+          Kontrollerat på företagets egen sida <time datetime={checkedOn.toISOString()}>{formatDate(checkedOn)}</time>.{' '}
+          <a href="/sa-kontrollerar-vi/">Så kontrollerar vi</a>
+        </p>
+        {
+          !active && (
+            <div class="notice" role="status">
+              <p><strong>Klubbfyndet är slut.</strong> Se <a href="/fynd/">aktuella klubbfynd</a> eller <a href="/gratis/">allt som är gratis</a>.</p>
+            </div>
+          )
+        }
+        <section class="terms" aria-labelledby="villkor">
+          <h2 id="villkor">Villkor i korthet</h2>
+          <ul>
+            {terms.map((t) => <li>{t}</li>)}
+          </ul>
+        </section>
+        <div class="prose">
+          <Content />
+        </div>
+        <p class="byline">
+          Publicerad <time datetime={data.published.toISOString()}>{formatDate(data.published)}</time>
+          {data.updated && <> · uppdaterad <time datetime={data.updated.toISOString()}>{formatDate(data.updated)}</time></>}
+        </p>
+      </article>
+
+      <aside class="side">
+        <div class="facts">
+          <dl>
+            {facts.map(([k, v]) => (
+              <div>
+                <dt>{k}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+          </dl>
+          {
+            active ? (
+              <a class="btn facts__cta" href={link.href} rel={link.rel} target="_blank">
+                Till {data.brand} <span aria-hidden="true">↗</span>
+              </a>
+            ) : (
+              <span class="facts__ended">Avslutat</span>
+            )
+          }
+          <p class="facts__small">
+            {link.sponsored && <><strong>Annonslänk.</strong> Vi kan få ersättning om du handlar via länken. </>}
+            Du går med och handlar direkt hos {data.brand}. Köp bara det du ändå behöver.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    {
+      others.length > 0 && (
+        <section class="related">
+          <h2>Fler klubbfynd.</h2>
+          <div class="grid">{others.map((f) => <FyndCard fynd={f} />)}</div>
+        </section>
+      )
+    }
+  </div>
+</Base>
+
+<style>
+  .head {
+    padding-top: 28px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: clamp(32px, 5vw, 72px);
+    padding-top: 28px;
+    align-items: start;
+  }
+  .main {
+    display: grid;
+    gap: 20px;
+    min-width: 0;
+  }
+  .main h1 {
+    font-size: clamp(2rem, 4.6vw, 3.25rem);
+  }
+  .buy {
+    padding: 12px 16px;
+    border: 1px solid var(--ink);
+    border-radius: var(--radius-sm);
+  }
+  .checked,
+  .byline {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .notice,
+  .terms,
+  .facts {
+    padding: 18px 20px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .terms h2 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+  .terms ul {
+    margin: 0;
+    padding-left: 1.1em;
+    display: grid;
+    gap: 4px;
+    color: var(--ink-2);
+  }
+  .side {
+    position: sticky;
+    top: 92px;
+  }
+  .facts {
+    display: grid;
+    gap: 18px;
+  }
+  dl {
+    margin: 0;
+    display: grid;
+  }
+  dl > div {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 12px;
+    padding-block: 10px;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.94rem;
+  }
+  dt {
+    color: var(--muted);
+  }
+  dd {
+    margin: 0;
+    font-weight: 600;
+  }
+  .facts__cta {
+    justify-content: center;
+    text-align: center;
+  }
+  .facts__ended {
+    text-align: center;
+    padding: 14px;
+    border-radius: 999px;
+    border: 1px dashed var(--line-strong);
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .facts__small {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .related {
+    margin-top: 80px;
+    display: grid;
+    gap: 16px;
+  }
+  @media (max-width: 900px) {
+    .layout {
+      grid-template-columns: 1fr;
+    }
+    .side {
+      position: static;
+    }
+  }
+</style>

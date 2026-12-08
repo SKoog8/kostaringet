@@ -1,0 +1,118 @@
+---
+// Klubbfynd: offers that need a purchase. Kept apart from the free listings on purpose.
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Illustration from '../../components/Illustration.astro';
+import FyndCard from '../../components/FyndCard.astro';
+import { getFynd, isFyndActive } from '../../lib/fynd';
+
+const all = await getFynd();
+const active = all.filter((f) => isFyndActive(f));
+const ended = all.filter((f) => !isFyndActive(f));
+---
+
+<Base
+  title="Klubbfynd: medlemsrabatter och födelsedagserbjudanden"
+  description="Kontrollerade klubbfynd: välkomstrabatter, medlemsrabatter och födelsedagserbjudanden från gratis kundklubbar. Alla kräver ett köp, och det står tydligt."
+>
+  <div class="wrap page-head">
+    <div class="page-head__text">
+      <Breadcrumbs items={[{ label: 'Klubbfynd', href: '/fynd/' }]} />
+      <h1>Klubbfynd.</h1>
+      <p class="lead">
+        Rabatter och gåvor från kundklubbar som är gratis att gå med i. Här krävs ett köp, så det här är inte gratis.
+        Vill du bara ha sådant som kostar 0 kr hittar du det under <a href="/gratis/">alla gratiserbjudanden</a>.
+      </p>
+      <p class="count">{active.length} {active.length === 1 ? 'aktivt' : 'aktiva'} klubbfynd</p>
+    </div>
+    <Illustration name="hero" size="clamp(150px, 22vw, 240px)" />
+  </div>
+
+  <div class="wrap">
+    <div class="rules">
+      <h2>Så väljer vi klubbfynd</h2>
+      <ul>
+        <li><strong>Klubben är gratis att gå med i.</strong> Vi tar inte med klubbar som har en medlemsavgift.</li>
+        <li><strong>Värdet är tydligt.</strong> Minst runt 20 % rabatt, en gåva vid köp eller ett födelsedagserbjudande.</li>
+        <li><strong>Kontrollerat på företagets egen sida</strong> samma dag som vi publicerar, precis som gratiserbjudandena.</li>
+        <li><strong>Köpet står alltid utskrivet</strong> på kortet och överst på sidan, med minsta belopp när det finns.</li>
+      </ul>
+    </div>
+
+    {
+      active.length > 0 ? (
+        <div class="grid">
+          {active.map((f) => (
+            <FyndCard fynd={f} headingLevel="h2" />
+          ))}
+        </div>
+      ) : (
+        <p>Just nu finns inga aktiva klubbfynd. Titta in igen snart.</p>
+      )
+    }
+
+    {
+      ended.length > 0 && (
+        <section class="ended">
+          <h2>Avslutade klubbfynd</h2>
+          <div class="grid">
+            {ended.map((f) => (
+              <FyndCard fynd={f} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </div>
+</Base>
+
+<style>
+  .page-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 48px;
+    padding-block: clamp(32px, 6vw, 72px) 32px;
+  }
+  .page-head__text {
+    display: grid;
+    gap: 18px;
+    max-width: 48rem;
+  }
+  @media (max-width: 640px) {
+    .page-head {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+    }
+  }
+  .count {
+    font-weight: 600;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .rules {
+    margin-bottom: 32px;
+    padding: 18px 20px;
+    max-width: 46rem;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .rules h2 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+  .rules ul {
+    margin: 0;
+    padding-left: 1.1em;
+    display: grid;
+    gap: 4px;
+    color: var(--ink-2);
+  }
+  .ended {
+    margin-top: 64px;
+  }
+  .ended h2 {
+    margin-bottom: 16px;
+  }
+</style>
