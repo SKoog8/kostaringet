@@ -83,4 +83,12 @@ export const luckor: Lucka[] = [
     linkText: 'Så beställer du',
     offer: 'srf-valpkalendern-gratis',
   },
+  {
+    day: 9,
+    title: 'Tidningar till julledigheten',
+    text: 'Readly går att prova gratis i två månader, med tusentals magasin och dagstidningar i en app. Därefter kostar det 149 kr i månaden utan bindningstid, så skriv upp datumet när provperioden tar slut.',
+    href: '/gratis/readly-2-manader-gratis/',
+    linkText: 'Läs villkoren',
+    offer: 'readly-2-manader-gratis',
+  },
 ];

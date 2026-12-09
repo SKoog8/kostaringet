@@ -11,7 +11,7 @@ requirements:
   - Endast Premium Individual
   - Säg upp innan 3 månader om du inte vill betala
 published: 2026-11-25
-checked: 2026-12-04
+checked: 2026-12-09
 expires: 2026-12-31
 ---
 
