@@ -2,6 +2,9 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { illustrationNames } from './lib/illustrations';
 
+/** Var erbjudandet kontrollerades: företagets sajt, företagets app eller företagets eget inlägg i sociala medier. */
+const checkedVia = ['sajt', 'app', 'socialt'] as const;
+
 const categorySlugs = [
   'foraldrar',
   'skonhet',
@@ -44,6 +47,8 @@ const erbjudanden = defineCollection({
     updated: z.coerce.date().optional(),
     /** Last date someone (or the bot) confirmed the offer still works. */
     checked: z.coerce.date().optional(),
+    /** Where it was verified: the company's own site (default), its app, or its own social media post. */
+    checkedVia: z.enum(checkedVia).default('sajt'),
     expires: z.coerce.date().optional(),
     status: z.enum(['aktiv', 'avslutad']).default('aktiv'),
     featured: z.boolean().default(false),
@@ -84,7 +89,7 @@ const blogg = defineCollection({
  * Klubbfynd: medlemsrabatter, födelsedagserbjudanden och gåvor vid köp. De kräver ett köp och hålls därför
  * helt åtskilda från gratiserbjudandena (egen samling, egna sidor under /fynd/).
  */
-const fyndKinds = ['valkomstrabatt', 'medlemsrabatt', 'fodelsedag', 'gava-vid-kop'] as const;
+const fyndKinds = ['valkomstrabatt', 'medlemsrabatt', 'fodelsedag', 'gava-vid-kop', 'cashback', 'kupong'] as const;
 
 const fynd = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/fynd' }),
@@ -109,6 +114,8 @@ const fynd = defineCollection({
     published: z.coerce.date(),
     updated: z.coerce.date().optional(),
     checked: z.coerce.date().optional(),
+    /** Where it was verified: the company's own site (default), its app, or its own social media post. */
+    checkedVia: z.enum(checkedVia).default('sajt'),
     expires: z.coerce.date().optional(),
     status: z.enum(['aktiv', 'avslutad']).default('aktiv'),
     draft: z.boolean().default(false),

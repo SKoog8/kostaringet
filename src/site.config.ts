@@ -133,6 +133,15 @@ export const fyndKinds = {
   medlemsrabatt: 'Medlemsrabatt',
   fodelsedag: 'Födelsedagserbjudande',
   'gava-vid-kop': 'Gåva vid köp',
+  cashback: 'Köp och få tillbaka',
+  kupong: 'Kupong vid köp',
+} as const;
+
+/** Hur ett erbjudande eller klubbfynd kontrollerades (fältet checkedVia). */
+export const checkedViaText = {
+  sajt: 'Kontrollerat på företagets egen sida',
+  app: 'Kontrollerat i företagets egen app',
+  socialt: 'Kontrollerat i företagets eget inlägg i sociala medier',
 } as const;
 
 /**

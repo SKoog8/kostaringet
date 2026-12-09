@@ -54,6 +54,13 @@ Skriv alltid ut frakt, krav på medlemskap, att provperioder blir betalda och sl
 
 Erbjudanden som kräver köp kan i stället bli **klubbfynd** (steg 3b), men aldrig gratiserbjudanden.
 
+**Erbjudanden som bara finns i en app eller i kassan** (till exempel en belöning i företagets app eller ett prov som läggs till i kassan) räknas som kontrollerade om något av detta gäller:
+
+- Företagets **eget** konto i sociala medier har publicerat erbjudandet (kontrollera att kontot verkligen är företagets, och att inlägget är aktuellt). Sätt `checkedVia: socialt` och lägg inläggets länk i `source`.
+- Sajtägaren har skickat en skärmbild från företagets app eller kassa samma dag. Sätt `checkedVia: app`. Skriv bara det som syns på skärmbilden.
+
+Annonser, influerares inlägg, tipssajter och andras inlägg räknas fortfarande aldrig. Utan `checkedVia` gäller `sajt`, alltså företagets egen sida.
+
 ### 3b. Klubbfynd (kräver köp)
 
 Klubbfynd ligger i en egen samling, `src/content/fynd/*.md`, och visas bara på `/fynd/` och `/fynd/<slug>/`. De blandas aldrig in i gratislistorna, kategorierna, temasidorna, adventskalendern eller gratisguiderna, och de läggs aldrig i `offers:` i ett blogginlägg (det fältet är bara för gratiserbjudanden).
@@ -61,11 +68,11 @@ Klubbfynd ligger i en egen samling, `src/content/fynd/*.md`, och visas bara på 
 Ett klubbfynd får publiceras om allt detta stämmer:
 
 - Kundklubben är **gratis att gå med i** (kontrollera i medlemsvillkoren). Klubbar med medlemsavgift tas inte med.
-- Värdet är konkret: en välkomstrabatt eller medlemsrabatt på ungefär 20 % eller mer, en gåva vid köp, eller ett födelsedagserbjudande.
-- Det är kontrollerat på företagets egen sida **samma dag** (`maxAge: 0`), med samma regler som gratiserbjudandena. Tipssajter, annonser och andras inlägg räknas inte.
+- Värdet är konkret: en välkomstrabatt eller medlemsrabatt på ungefär 20 % eller mer, en gåva vid köp, ett födelsedagserbjudande, eller **pengar tillbaka (`cashback`) eller en kupong (`kupong`) där beloppet står i kronor** (till exempel "15 kr tillbaka" eller "5 kr rabatt"). Skriv beloppet i `value` och hur man får pengarna (app, kvitto) i `requirements`.
+- Det är kontrollerat **samma dag** (`maxAge: 0`), med samma regler som gratiserbjudandena: företagets egen sida, eller för cashback den egna sidan hos appen som betalar ut (till exempel rabble.se), eller app/eget inlägg enligt regeln ovan. Tipssajter, annonser och andras inlägg räknas inte.
 - Köpet skrivs ut i `purchase:` (med minsta belopp när det finns), och villkor som tidsgräns och undantagna märken i `requirements`.
 
-Ta fortfarande inte med: tävlingar, cashback, rabattkoder från andra sajter, värvningskoder, vanlig rea som gäller alla kunder, eller "fri frakt".
+Ta fortfarande inte med: tävlingar, cashback i procent utan fast belopp, cashback-appar som kostar något, rabattkoder från andra sajter, värvningskoder, vanlig rea som gäller alla kunder, eller "fri frakt".
 
 ```markdown
 ---
@@ -74,7 +81,7 @@ seoTitle: "Klubb: värdet"                    # högst 55 tecken, varumärket f�
 description: "120–160 tecken. Säg att det kräver köp."
 brand: KICKS
 category: skonhet
-kind: valkomstrabatt   # valkomstrabatt | medlemsrabatt | fodelsedag | gava-vid-kop
+kind: valkomstrabatt   # valkomstrabatt | medlemsrabatt | fodelsedag | gava-vid-kop | cashback | kupong
 value: 20 % på en valfri produkt
 purchase: Köp av en valfri produkt till rabatterat pris
 club: KICKS Club, kostnadsfritt
@@ -83,6 +90,7 @@ requirements:
   - Gäller i 28 dagar
 published: ÅÅÅÅ-MM-DD
 checked: ÅÅÅÅ-MM-DD
+checkedVia: sajt      # sajt | app | socialt
 ---
 ```
 

@@ -7,7 +7,7 @@ import OfferGrid from '../../components/OfferGrid.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import SubscribeBox from '../../components/SubscribeBox.astro';
 import { getOffers, isActive, formatDate, latest, offerPath, outbound, type Offer } from '../../lib/offers';
-import { categoryBySlug, offerTypes, site } from '../../site.config';
+import { categoryBySlug, offerTypes, site, checkedViaText } from '../../site.config';
 
 export async function getStaticPaths() {
   const offers = await getOffers();
@@ -110,7 +110,7 @@ const ogImage = existsSync(`public/og/${offer.id}.png`) ? `/og/${offer.id}.png` 
         <h1>{data.title}</h1>
         <p class="lead">{data.description}</p>
         <p class="checked">
-          Kontrollerat på företagets egen sida <time datetime={checkedOn.toISOString()}>{formatDate(checkedOn)}</time>.{' '}
+          {checkedViaText[data.checkedVia]} <time datetime={checkedOn.toISOString()}>{formatDate(checkedOn)}</time>.{' '}
           <a href="/sa-kontrollerar-vi/">Så kontrollerar vi</a>
         </p>
         {

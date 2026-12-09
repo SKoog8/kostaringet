@@ -6,7 +6,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import FyndCard from '../../components/FyndCard.astro';
 import { getFynd, isFyndActive, fyndLatest, fyndOutbound, type Fynd } from '../../lib/fynd';
 import { formatDate } from '../../lib/offers';
-import { categoryBySlug, fyndKinds } from '../../site.config';
+import { categoryBySlug, fyndKinds, checkedViaText } from '../../site.config';
 
 export async function getStaticPaths() {
   const all = await getFynd();
@@ -57,7 +57,7 @@ const facts: [string, string][] = [
         <p class="buy" role="note"><strong>Det här är inte gratis.</strong> Det är ett klubbfynd som kräver ett köp: {data.purchase.charAt(0).toLowerCase() + data.purchase.slice(1)}.</p>
         <p class="lead">{data.description}</p>
         <p class="checked">
-          Kontrollerat på företagets egen sida <time datetime={checkedOn.toISOString()}>{formatDate(checkedOn)}</time>.{' '}
+          {checkedViaText[data.checkedVia]} <time datetime={checkedOn.toISOString()}>{formatDate(checkedOn)}</time>.{' '}
           <a href="/sa-kontrollerar-vi/">Så kontrollerar vi</a>
         </p>
         {
