@@ -3,6 +3,20 @@ import Logo from './Logo.astro';
 import { categories, site, publisher, social } from '../site.config';
 
 const year = new Date().getFullYear();
+
+// Syskonsajterna, samma som i sidfoten på kostarmindre.se och cashbacka.se.
+const siblings = [
+  {
+    name: 'Cashbacka',
+    url: 'https://www.cashbacka.se',
+    text: 'Jämför cashback hos Refunder, MyBonus, Rabble och de andra – butik för butik.',
+  },
+  {
+    name: 'Kostar mindre',
+    url: 'https://kostarmindre.se',
+    text: 'Rabattkoder och kampanjer från svenska nätbutiker, kontrollerade mot butikens egna villkor.',
+  },
+];
 ---
 
 <footer class="footer">
@@ -42,7 +56,19 @@ const year = new Date().getFullYear();
         <li><a href="/kontakt/">Kontakt</a></li>
         <li><a href="/integritetspolicy/">Integritet &amp; cookies</a></li>
         <li><a href="/rss.xml">RSS-flöde</a></li>
-        <li><a href="https://kostarmindre.se/">Rabattkoder som är kontrollerade mot butikens villkor</a></li>
+      </ul>
+    </div>
+    <div class="footer__more">
+      <h2 class="footer__h">Fler sätt att spara</h2>
+      <ul class="footer__siblings">
+        {
+          siblings.map((s) => (
+            <li>
+              <a href={s.url} class="footer__sibling">{s.name} →</a>
+              <p>{s.text}</p>
+            </li>
+          ))
+        }
       </ul>
     </div>
   </div>
@@ -79,7 +105,7 @@ const year = new Date().getFullYear();
   }
   .footer__grid {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
     gap: 40px;
   }
   .footer__brand {
@@ -115,6 +141,18 @@ const year = new Date().getFullYear();
   }
   a:hover {
     text-decoration: underline;
+  }
+  .footer__siblings {
+    gap: 16px;
+  }
+  .footer__siblings p {
+    margin: 2px 0 0;
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  .footer__sibling {
+    font-weight: 600;
+    color: var(--ink);
   }
   .footer__bottom {
     display: flex;
@@ -161,7 +199,8 @@ const year = new Date().getFullYear();
     .footer__grid {
       grid-template-columns: 1fr 1fr;
     }
-    .footer__brand {
+    .footer__brand,
+    .footer__more {
       grid-column: 1 / -1;
     }
   }
