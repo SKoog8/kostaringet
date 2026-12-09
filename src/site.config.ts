@@ -150,8 +150,12 @@ export const checkedViaText = {
  */
 export const newsletter = { enabled: true };
 
-/** Links to our own social media accounts (Facebook, Instagram …). Shown in structured data as sameAs. */
-export const socialLinks: string[] = [];
+/** Våra konton i sociala medier. Visas med logga i sidfoten (och som sameAs i strukturerad data) när de är ifyllda. */
+export const social = {
+  facebook: 'https://www.facebook.com/share/1d1LYzbQoL/',
+  instagram: '',
+};
+export const socialLinks: string[] = Object.values(social).filter(Boolean);
 
 export const nav = [
   { href: '/', label: 'Hem' },
