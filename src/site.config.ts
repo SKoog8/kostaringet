@@ -136,7 +136,7 @@ export const newsletter = { enabled: false };
 /** Våra konton i sociala medier. Visas med logga i sidfoten (och som sameAs i strukturerad data) när de är ifyllda. */
 export const social = {
   facebook: 'https://www.facebook.com/share/1d1LYzbQoL/',
-  instagram: '',
+  instagram: 'https://www.instagram.com/kostaringet.se/',
 };
 export const socialLinks: string[] = Object.values(social).filter(Boolean);
 
