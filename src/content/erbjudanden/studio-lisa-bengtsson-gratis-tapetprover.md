@@ -10,7 +10,7 @@ requirements:
   - Max 10 tapetprover per order
 shipping: tillkommer
 published: 2026-10-09
-checked: 2026-12-07
+checked: 2026-12-10
 updated: 2026-11-25
 ---
 

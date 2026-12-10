@@ -7,7 +7,7 @@ category: halsa
 type: gratisprov
 url: https://www.attends.se/kostnadsfria-varuprover
 published: 2026-10-09
-checked: 2026-12-07
+checked: 2026-12-10
 updated: 2026-11-24
 ---
 

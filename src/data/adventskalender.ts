@@ -91,4 +91,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'readly-2-manader-gratis',
   },
+  {
+    day: 10,
+    title: 'Ljudböcker till julresan',
+    text: 'Bokus Play går att prova gratis i 30 dagar, med 30 timmars lyssning och läsning. Därefter kostar det från 79 kr i månaden utan bindningstid, så lägg in en påminnelse innan provperioden tar slut.',
+    href: '/gratis/bokus-play-30-dagar-gratis/',
+    linkText: 'Läs villkoren',
+    offer: 'bokus-play-30-dagar-gratis',
+  },
 ];

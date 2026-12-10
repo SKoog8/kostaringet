@@ -11,7 +11,7 @@ requirements:
 shipping: 0
 published: 2026-11-08
 updated: 2026-12-07
-checked: 2026-12-07
+checked: 2026-12-10
 ---
 
 Cushion Creator är en verkstad som syr dynor, kuddar och överdrag på mått. Innan du beställer kan du få tygprover hemskickade utan kostnad. Företaget skriver själv att det är klokt att beställa prover först, eftersom färgerna ser olika ut på olika skärmar.
