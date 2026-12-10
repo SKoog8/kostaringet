@@ -50,9 +50,9 @@ Skriv alltid ut frakt, krav på medlemskap, att provperioder blir betalda och sl
 
 **Annonslänkar:** fältet `affiliate` läggs in för hand av sajtägaren. Sätt det aldrig själv, ändra det aldrig och ta aldrig bort det. Lägg aldrig in spårnings- eller affiliatelänkar i texten eller i `url`, som alltid ska vara företagets vanliga sida.
 
-**Ta inte med:** tävlingar och utlottningar, rabatter och "köp 2 betala för 1", "köp och få pengarna tillbaka", gratis frakt, sådant som kräver ett köp, erbjudanden till företag, erbjudanden utanför Sverige, och sådant du bara har sett på en annan gratissajt eller i sociala medier.
+**Ta inte med som gratiserbjudande:** tävlingar och utlottningar (de kan bli tävlingar, steg 3c), rabatter och "köp 2 betala för 1", "köp och få pengarna tillbaka", gratis frakt, sådant som kräver ett köp, erbjudanden till företag, erbjudanden utanför Sverige, och sådant du bara har sett på en annan gratissajt eller i sociala medier.
 
-Erbjudanden som kräver köp kan i stället bli **klubbfynd** (steg 3b), men aldrig gratiserbjudanden.
+Erbjudanden som kräver köp kan i stället bli **klubbfynd** (steg 3b), och tävlingar kan bli **tävlingar** (steg 3c), men aldrig gratiserbjudanden.
 
 **Erbjudanden som bara finns i en app eller i kassan** (till exempel en belöning i företagets app eller ett prov som läggs till i kassan) räknas som kontrollerade om något av detta gäller:
 
@@ -95,6 +95,41 @@ checkedVia: sajt      # sajt | app | socialt
 ```
 
 Texten (200–400 ord) börjar med att det **inte är gratis**, och tar sedan upp villkoren, övriga förmåner i klubben och hur man går med. Kontrollera klubbfynden igen på samma sätt som gratiserbjudandena (steg 6), och sätt `status: avslutad` när de är slut. Fältet `affiliate` sätts aldrig av rutinen.
+
+### 3c. Tävlingar (chans att vinna)
+
+Tävlingar ligger i en egen samling, `src/content/tavlingar/*.md`, och visas bara på `/tavlingar/` och `/tavlingar/<slug>/`. De blandas aldrig in i gratislistorna, klubbfynden, temasidorna, adventskalendern eller gratisguiderna, och läggs aldrig i `offers:`.
+
+En tävling får publiceras om allt detta stämmer:
+
+- **Gratis att delta.** Ta aldrig med lotter, spel om pengar, betting, krypto eller tävlingar som kostar en avgift. Kräver tävlingen ett köp (till exempel kvitto på en vara), skriv det i `purchase:`.
+- **Företaget står bakom den** och den är kontrollerad samma dag: på företagets egen sida, i dess app eller i ett inlägg från företagets eget konto i sociala medier (`checkedVia`). Tipssajter, annonser, influerares och andras inlägg räknas aldrig.
+- **Priset och sista dagen står utskrivna.** `ends:` är obligatoriskt. Utan slutdatum publiceras tävlingen inte. Skriv antal vinnare i `winners:` när det står.
+- Tävlingen gäller i Sverige och för privatpersoner.
+- Tävlingar som ber om kortuppgifter, en avgift för att få ut vinsten eller som ser ut som bluff tas aldrig med.
+
+```markdown
+---
+title: "Företag: vinn …"                      # högst 60 tecken
+seoTitle: "Företag: vinn …"                   # högst 55 tecken, varumärket först
+description: "120–160 tecken: vad man kan vinna och till när."
+brand: Lowcaly
+category: mat-dryck
+prize: Presentkort på 10 000 kr
+winners: En vinnare            # valfritt
+entry: spel                    # formular | sociala-medier | kvitto | app | spel
+purchase: Köp av …             # bara om köp krävs
+url: https://företagets-egen-tävlingssida
+rules: https://villkoren       # valfritt
+requirements:
+  - Över 18 år och bosatt i Sverige
+published: ÅÅÅÅ-MM-DD
+checked: ÅÅÅÅ-MM-DD
+ends: ÅÅÅÅ-MM-DD
+---
+```
+
+Texten (150–300 ord) säger tidigt att det är en tävling och att man bara får något om man vinner. Ta upp hur man deltar, när och hur vinnaren meddelas och arrangören. Tävlingen försvinner från listan automatiskt efter `ends`, så den behöver inte städas, men sätt `status: avslutad` om den avbryts i förtid. Tävlingar får nämnas i dagens inlägg under en egen rubrik, `## Tävlingar: chans att vinna`, men gratis kommer alltid först.
 
 Hittar du inget kontrollerat erbjudande: ändra ingenting i den här körningen (se steg 0). Bara kvällskörningen skriver en guide, och bara om dagen inte redan har ett inlägg.
 

@@ -40,7 +40,15 @@ const fynd = read('./src/content/fynd').map(({ id, src }) => ({
   lastmod: newest(field(src, 'published'), field(src, 'updated'), field(src, 'checked')),
 }));
 
+const tavlingar = read('./src/content/tavlingar').map(({ id, src }) => ({
+  id,
+  active: field(src, 'status') !== 'avslutad' && new Date(field(src, 'ends')) >= today,
+  lastmod: newest(field(src, 'published'), field(src, 'updated'), field(src, 'checked')),
+}));
+
 const lastmod = new Map();
+for (const t of tavlingar) lastmod.set(`/tavlingar/${t.id}/`, t.lastmod);
+lastmod.set('/tavlingar/', newest(...tavlingar.map((t) => t.lastmod)));
 for (const f of fynd) lastmod.set(`/fynd/${f.id}/`, f.lastmod);
 lastmod.set('/fynd/', newest(...fynd.map((f) => f.lastmod)));
 for (const o of offers) lastmod.set(`/gratis/${o.id}/`, o.lastmod);
@@ -97,6 +105,7 @@ export default defineConfig({
         // Ended offers are noindex (thin pages with nothing to claim), so they stay out of the sitemap.
         if (offers.some((o) => !o.active && path === `/gratis/${o.id}/`)) return false;
         if (fynd.some((f) => !f.active && path === `/fynd/${f.id}/`)) return false;
+        if (tavlingar.some((t) => !t.active && path === `/tavlingar/${t.id}/`)) return false;
         // Empty categories are noindex until they have active offers again.
         return !emptyCategories.some((c) => path === `/kategori/${c}/`);
       },

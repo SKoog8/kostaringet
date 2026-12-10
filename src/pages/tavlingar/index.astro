@@ -1,0 +1,118 @@
+---
+// Tävlingar: free to enter, but you only get something if you win. Kept apart from the free listings on purpose.
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Illustration from '../../components/Illustration.astro';
+import TavlingCard from '../../components/TavlingCard.astro';
+import { getTavlingar, isTavlingActive } from '../../lib/tavlingar';
+
+const all = await getTavlingar();
+const active = all.filter((t) => isTavlingActive(t));
+const ended = all.filter((t) => !isTavlingActive(t)).slice(0, 12);
+---
+
+<Base
+  title="Tävlingar: vinn priser gratis just nu"
+  description="Kontrollerade tävlingar som är gratis att delta i: vinn presentkort, produkter och upplevelser. Med pris, antal vinnare och sista dag på varje tävling."
+>
+  <div class="wrap page-head">
+    <div class="page-head__text">
+      <Breadcrumbs items={[{ label: 'Tävlingar', href: '/tavlingar/' }]} />
+      <h1>Tävlingar.</h1>
+      <p class="lead">
+        Tävlingar som är gratis att delta i. Här får du bara något om du vinner, så det är en chans och inget löfte.
+        Vill du ha sådant som du säkert får hittar du det under <a href="/gratis/">alla gratiserbjudanden</a>.
+      </p>
+      <p class="count">{active.length} {active.length === 1 ? 'öppen tävling' : 'öppna tävlingar'}</p>
+    </div>
+    <Illustration name="hero" size="clamp(150px, 22vw, 240px)" />
+  </div>
+
+  <div class="wrap">
+    <div class="rules">
+      <h2>Så väljer vi tävlingar</h2>
+      <ul>
+        <li><strong>Gratis att delta.</strong> Lotter, spel om pengar och tävlingar där du måste betala för att vara med tar vi inte med. Kräver en tävling ett köp står det tydligt.</li>
+        <li><strong>Företaget står bakom.</strong> Tävlingen ska finnas på företagets egen sida, i dess app eller i dess eget konto i sociala medier, och vi kontrollerar den där samma dag. Tipssajter, annonser och andras inlägg räknas aldrig.</li>
+        <li><strong>Pris och sista dag står utskrivet.</strong> Utan slutdatum publicerar vi inte, och tävlingen försvinner från listan när sista dagen har passerat.</li>
+        <li><strong>Se upp för falska tävlingar.</strong> Ett riktigt företag ber aldrig om kortuppgifter eller en avgift för att du ska få ut en vinst.</li>
+      </ul>
+    </div>
+
+    {
+      active.length > 0 ? (
+        <div class="grid">
+          {active.map((t) => (
+            <TavlingCard tavling={t} headingLevel="h2" />
+          ))}
+        </div>
+      ) : (
+        <p>Just nu finns inga öppna tävlingar. Titta in igen snart.</p>
+      )
+    }
+
+    {
+      ended.length > 0 && (
+        <section class="ended">
+          <h2>Avslutade tävlingar</h2>
+          <div class="grid">
+            {ended.map((t) => (
+              <TavlingCard tavling={t} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </div>
+</Base>
+
+<style>
+  .page-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 48px;
+    padding-block: clamp(32px, 6vw, 72px) 32px;
+  }
+  .page-head__text {
+    display: grid;
+    gap: 18px;
+    max-width: 48rem;
+  }
+  @media (max-width: 640px) {
+    .page-head {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+    }
+  }
+  .count {
+    font-weight: 600;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .rules {
+    margin-bottom: 32px;
+    padding: 18px 20px;
+    max-width: 46rem;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .rules h2 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+  .rules ul {
+    margin: 0;
+    padding-left: 1.1em;
+    display: grid;
+    gap: 4px;
+    color: var(--ink-2);
+  }
+  .ended {
+    margin-top: 64px;
+  }
+  .ended h2 {
+    margin-bottom: 16px;
+  }
+</style>

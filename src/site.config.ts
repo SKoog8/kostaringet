@@ -137,6 +137,15 @@ export const fyndKinds = {
   kupong: 'Kupong vid köp',
 } as const;
 
+/** Hur man deltar i en tävling (src/content/tavlingar). */
+export const tavlingEntries = {
+  formular: 'Fyll i ett formulär',
+  'sociala-medier': 'Kommentera eller dela i sociala medier',
+  kvitto: 'Ladda upp kvitto',
+  app: 'Delta i appen',
+  spel: 'Snurra hjulet eller spela',
+} as const;
+
 /** Hur ett erbjudande eller klubbfynd kontrollerades (fältet checkedVia). */
 export const checkedViaText = {
   sajt: 'Kontrollerat på företagets egen sida',
@@ -163,6 +172,7 @@ export const nav = [
   { href: '/nyblivna-foraldrar/', label: 'Babyboxar' },
   { href: '/kategori/tjanster/', label: 'Prova på' },
   { href: '/fynd/', label: 'Klubbfynd' },
+  { href: '/tavlingar/', label: 'Tävlingar' },
   { href: '/guide/', label: 'Guider' },
   { href: '/jul/', label: 'Jul' },
   { href: '/om/', label: 'Om' },

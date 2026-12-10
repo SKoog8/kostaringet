@@ -123,4 +123,44 @@ const fynd = defineCollection({
   }),
 });
 
-export const collections = { erbjudanden, blogg, fynd };
+/**
+ * Tävlingar: gratis att delta i, men du får bara något om du vinner. Egen samling och egna sidor under
+ * /tavlingar/, blandas aldrig in bland gratiserbjudandena. Lotterier som kostar pengar tas inte med.
+ */
+const tavlingEntries = ['formular', 'sociala-medier', 'kvitto', 'app', 'spel'] as const;
+
+const tavlingar = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/tavlingar' }),
+  schema: z.object({
+    title: z.string(),
+    seoTitle: z.string().optional(),
+    illustration: z.enum(illustrationNames).optional(),
+    description: z.string(),
+    brand: z.string(),
+    category: z.enum(categorySlugs),
+    /** The prize in a few words, e.g. "Ett presentkort på 5 000 kr". Shown on the card. */
+    prize: z.string(),
+    /** How many win, e.g. "10 vinnare" or "En vinnare per vecka". */
+    winners: z.string().optional(),
+    entry: z.enum(tavlingEntries),
+    /** What you have to buy, if anything. Most contests should not need it. */
+    purchase: z.string().optional(),
+    url: z.string().url(),
+    /** The full rules (villkor), when the company publishes them separately. */
+    rules: z.string().url().optional(),
+    /** Added by hand; the daily routine never sets or changes it. */
+    affiliate: z.string().url().optional(),
+    requirements: z.array(z.string()).default([]),
+    published: z.coerce.date(),
+    updated: z.coerce.date().optional(),
+    checked: z.coerce.date().optional(),
+    checkedVia: z.enum(checkedVia).default('sajt'),
+    /** Last day to enter. Required: a contest without an end date is not published. */
+    ends: z.coerce.date(),
+    status: z.enum(['aktiv', 'avslutad']).default('aktiv'),
+    draft: z.boolean().default(false),
+    source: z.string().optional(),
+  }),
+});
+
+export const collections = { erbjudanden, blogg, fynd, tavlingar };

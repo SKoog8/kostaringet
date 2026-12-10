@@ -1,0 +1,121 @@
+---
+// Card for a contest. Labelled "Tävling" so it is never mistaken for something you are sure to get.
+import Illustration from './Illustration.astro';
+import { illustrationFor } from '../lib/illustrations';
+import { isTavlingActive, tavlingPath, type Tavling } from '../lib/tavlingar';
+import { formatShort } from '../lib/offers';
+
+interface Props {
+  tavling: Tavling;
+  headingLevel?: 'h2' | 'h3';
+}
+
+const { tavling, headingLevel: H = 'h3' } = Astro.props;
+const { data } = tavling;
+const active = isTavlingActive(tavling);
+---
+
+<article class:list={['card', { 'card--ended': !active }]}>
+  <div class="card__top">
+    <Illustration name={data.illustration ?? illustrationFor(data.category)} cat={data.category} size={44} class="card__il" />
+    <span class="card__brand">{data.brand}</span>
+    {active ? <span class="tag tag--buy">{data.purchase ? 'Tävling, kräver köp' : 'Tävling'}</span> : <span class="tag tag--muted">Avslutat</span>}
+  </div>
+  <H class="card__title">
+    <a href={tavlingPath(tavling)}>{data.title}</a>
+  </H>
+  <p class="card__value">Vinst: {data.prize}</p>
+  <p class="card__desc">{data.description}</p>
+  <div class="card__meta">
+    <span class="card__note">{data.winners ?? 'Gratis att delta'}</span>
+    <span class="card__date">
+      {active ? 'Sista dag' : 'Slutade'} <time datetime={data.ends.toISOString()}>{formatShort(data.ends)}</time>
+    </span>
+  </div>
+</article>
+
+<style>
+  .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .card:hover {
+    border-color: var(--ink);
+  }
+  .card__top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .card__brand {
+    font-weight: 650;
+    font-size: 0.92rem;
+    color: var(--ink-2);
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .tag--buy {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--ink);
+  }
+  .card__title {
+    font-size: 1.18rem;
+    line-height: 1.22;
+  }
+  .card__title a {
+    text-decoration: none;
+  }
+  .card__title a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+  }
+  .card__value {
+    font-weight: 650;
+    font-size: 0.95rem;
+  }
+  .card__desc {
+    color: var(--ink-2);
+    font-size: 0.95rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .card__meta {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px dashed var(--line);
+    display: flex;
+    gap: 12px;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .card__note {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .card--ended {
+    background: transparent;
+  }
+  .card--ended .card__title,
+  .card--ended .card__desc,
+  .card--ended .card__value {
+    color: var(--ended);
+  }
+</style>

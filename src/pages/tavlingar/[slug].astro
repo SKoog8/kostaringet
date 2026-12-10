@@ -1,0 +1,230 @@
+---
+// One contest. No Product price-0 markup: you only get something if you win.
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import TavlingCard from '../../components/TavlingCard.astro';
+import { getTavlingar, isTavlingActive, tavlingLatest, tavlingOutbound, type Tavling } from '../../lib/tavlingar';
+import { formatDate } from '../../lib/offers';
+import { categoryBySlug, tavlingEntries, checkedViaText } from '../../site.config';
+
+export async function getStaticPaths() {
+  const all = await getTavlingar();
+  return all.map((tavling) => ({ params: { slug: tavling.id }, props: { tavling } }));
+}
+
+const { tavling } = Astro.props as { tavling: Tavling };
+const { data } = tavling;
+const { Content } = await render(tavling);
+const active = isTavlingActive(tavling);
+const link = tavlingOutbound(tavling);
+const checkedOn = data.checked ?? tavlingLatest(tavling);
+const others = (await getTavlingar()).filter((t) => t.id !== tavling.id && isTavlingActive(t)).slice(0, 3);
+const dot = (s: string) => (/[.!?]$/.test(s) ? s : `${s}.`);
+
+const terms = [
+  `Så deltar du: ${tavlingEntries[data.entry].toLowerCase()}.`,
+  data.purchase ? dot(`Kräver köp: ${data.purchase}`) : 'Gratis att delta.',
+  ...(data.winners ? [dot(`Antal vinnare: ${data.winners}`)] : []),
+  ...data.requirements.map(dot),
+  `Sista dag att delta: ${formatDate(data.ends)}.`,
+];
+const facts: [string, string][] = [
+  ['Vinst', data.prize],
+  ...(data.winners ? ([['Vinnare', data.winners]] as [string, string][]) : []),
+  ['Så deltar du', tavlingEntries[data.entry]],
+  ['Kostar', data.purchase ? `Kräver köp: ${data.purchase}` : 'Gratis att delta'],
+  ['Sista dag', formatDate(data.ends)],
+  ['Senast kontrollerad', formatDate(checkedOn)],
+];
+---
+
+<Base
+  noindex={!active}
+  title={data.seoTitle ?? data.title}
+  description={data.description}
+  type="article"
+  published={data.published}
+  modified={tavlingLatest(tavling)}
+>
+  <div class="wrap">
+    <div class="head">
+      <Breadcrumbs items={[{ label: 'Tävlingar', href: '/tavlingar/' }, { label: data.brand, href: `/tavlingar/${tavling.id}/` }]} />
+    </div>
+
+    <div class="layout">
+      <article class="main">
+        <p class="eyebrow">{data.brand} · {categoryBySlug[data.category].name} · Tävling</p>
+        <h1>{data.title}</h1>
+        <p class="buy" role="note"><strong>Det här är en tävling.</strong> Du får bara något om du vinner.{data.purchase ? ` För att delta krävs ett köp: ${data.purchase.charAt(0).toLowerCase() + data.purchase.slice(1)}.` : ' Det är gratis att delta.'} Sista dag: {formatDate(data.ends)}.</p>
+        <p class="lead">{data.description}</p>
+        <p class="checked">
+          {checkedViaText[data.checkedVia]} <time datetime={checkedOn.toISOString()}>{formatDate(checkedOn)}</time>.{' '}
+          <a href="/sa-kontrollerar-vi/">Så kontrollerar vi</a>
+        </p>
+        {
+          !active && (
+            <div class="notice" role="status">
+              <p><strong>Tävlingen är slut.</strong> Se <a href="/tavlingar/">öppna tävlingar</a> eller <a href="/gratis/">allt som är gratis</a>.</p>
+            </div>
+          )
+        }
+        <section class="terms" aria-labelledby="villkor">
+          <h2 id="villkor">Villkor i korthet</h2>
+          <ul>
+            {terms.map((t) => <li>{t}</li>)}
+          </ul>
+        </section>
+        <div class="prose">
+          <Content />
+        </div>
+        <p class="byline">
+          Publicerad <time datetime={data.published.toISOString()}>{formatDate(data.published)}</time>
+          {data.updated && <> · uppdaterad <time datetime={data.updated.toISOString()}>{formatDate(data.updated)}</time></>}
+        </p>
+      </article>
+
+      <aside class="side">
+        <div class="facts">
+          <dl>
+            {facts.map(([k, v]) => (
+              <div>
+                <dt>{k}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+          </dl>
+          {
+            active ? (
+              <a class="btn facts__cta" href={link.href} rel={link.rel} target="_blank">
+                Till tävlingen <span aria-hidden="true">↗</span>
+              </a>
+            ) : (
+              <span class="facts__ended">Avslutat</span>
+            )
+          }
+          <p class="facts__small">
+            {link.sponsored && <><strong>Annonslänk.</strong> Vi kan få ersättning om du handlar via länken. </>}
+            Du deltar direkt hos {data.brand}. Läs villkoren där{data.rules && <>: <a href={data.rules} rel="nofollow noopener" target="_blank">fullständiga villkor</a></>}. Ge aldrig ut kortuppgifter för att få ut en vinst.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    {
+      others.length > 0 && (
+        <section class="related">
+          <h2>Fler tävlingar.</h2>
+          <div class="grid">{others.map((t) => <TavlingCard tavling={t} />)}</div>
+        </section>
+      )
+    }
+  </div>
+</Base>
+
+<style>
+  .head {
+    padding-top: 28px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: clamp(32px, 5vw, 72px);
+    padding-top: 28px;
+    align-items: start;
+  }
+  .main {
+    display: grid;
+    gap: 20px;
+    min-width: 0;
+  }
+  .main h1 {
+    font-size: clamp(2rem, 4.6vw, 3.25rem);
+  }
+  .buy {
+    padding: 12px 16px;
+    border: 1px solid var(--ink);
+    border-radius: var(--radius-sm);
+  }
+  .checked,
+  .byline {
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .notice,
+  .terms,
+  .facts {
+    padding: 18px 20px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .terms h2 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+  .terms ul {
+    margin: 0;
+    padding-left: 1.1em;
+    display: grid;
+    gap: 4px;
+    color: var(--ink-2);
+  }
+  .side {
+    position: sticky;
+    top: 92px;
+  }
+  .facts {
+    display: grid;
+    gap: 18px;
+  }
+  dl {
+    margin: 0;
+    display: grid;
+  }
+  dl > div {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 12px;
+    padding-block: 10px;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.94rem;
+  }
+  dt {
+    color: var(--muted);
+  }
+  dd {
+    margin: 0;
+    font-weight: 600;
+  }
+  .facts__cta {
+    justify-content: center;
+    text-align: center;
+  }
+  .facts__ended {
+    text-align: center;
+    padding: 14px;
+    border-radius: 999px;
+    border: 1px dashed var(--line-strong);
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .facts__small {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .related {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  @media (max-width: 900px) {
+    .layout {
+      grid-template-columns: 1fr;
+    }
+    .side {
+      position: static;
+    }
+  }
+</style>
