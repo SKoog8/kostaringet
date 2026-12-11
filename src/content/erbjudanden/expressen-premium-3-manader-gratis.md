@@ -11,10 +11,11 @@ requirements:
   - Gäller endast nya prenumeranter
   - Säg upp innan 3 månader om du inte vill betala
 published: 2026-12-01
-checked: 2026-12-10
+updated: 2026-12-11
+checked: 2026-12-11
 ---
 
-Expressen låter nya prenumeranter läsa Expressen Premium gratis i tre månader. Det passar dig som läser Expressen ibland och vill komma åt allt innehåll under vintern, utan att betala direkt.
+Expressen låter nya prenumeranter läsa Expressen Premium gratis i tre månader. Det passar dig som läser Expressen ibland och vill komma åt allt innehåll under vintern, utan att betala direkt. Expressen ges ut av Bonnier News.
 
 ## Vad ingår
 
@@ -33,12 +34,21 @@ Erbjudandet gäller endast nya prenumeranter. Har du redan Expressen Premium gä
 
 1. Gå till Expressens sida för erbjudandet.
 2. Välj betalsätt, Klarna eller kort.
-3. Klicka på "Starta Premium" och godkänn villkoren.
+3. Klicka på "Starta Premium". Då godkänner du Bonnier News prenumerationsvillkor för Expressen Premium.
 4. Skriv upp datumet då de tre månaderna tar slut.
 
 ## Vad kostar det?
 
-De första tre månaderna kostar 0 kr. Därefter fortsätter prenumerationen för ordinarie pris, 99 kr i månaden, tills vidare. Det finns ingen bindningstid, så du kan säga upp när du vill. Expressen skriver att ett belopp på 10 kr av tekniska skäl kan reserveras på ditt konto, men att det betalas tillbaka.
+De första tre månaderna kostar 0 kr. Därefter fortsätter prenumerationen för ordinarie pris, 99 kr i månaden, tills vidare. Det finns ingen bindningstid, så du kan säga upp när du vill. Expressen skriver att ett belopp på 10 kr av tekniska skäl kan reserveras på ditt konto, men att det betalas tillbaka inom kort.
+
+| Period | Pris |
+| --- | --- |
+| Månad 1–3 | 0 kr |
+| Från månad 4 | 99 kr/månad, tills vidare |
+
+## Hantera prenumerationen
+
+Prenumerationen hanteras på Mitt konto hos Bonnier News. Där kan du se dina prenumerationer och betalningar, ändra dina uppgifter och kontakta kundservice.
 
 ## Bra att tänka på
 
