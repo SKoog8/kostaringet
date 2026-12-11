@@ -99,4 +99,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'bokus-play-30-dagar-gratis',
   },
+  {
+    day: 11,
+    title: 'Varuprov till klasskassan',
+    text: 'Ska klassen eller laget samla pengar till våren? Ravelli skickar ett gratis och icke-bindande varupaket med några produkter och en katalog, så att ni kan känna på kvaliteten innan ni bestämmer er.',
+    href: '/gratis/ravelli-gratis-varuprov-klass-lag/',
+    linkText: 'Så beställer du',
+    offer: 'ravelli-gratis-varuprov-klass-lag',
+  },
 ];

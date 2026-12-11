@@ -9,7 +9,7 @@ url: https://soferia.se/tyger-och-gratisprover/bestall-prover/
 requirements:
   - Max 5 prover med gratis leverans
 published: 2026-11-02
-checked: 2026-12-07
+checked: 2026-12-11
 updated: 2026-12-02
 ---
 

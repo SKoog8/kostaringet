@@ -13,7 +13,7 @@ requirements:
   - Välj ingen bindningstid om du vill kunna säga upp efter 30 dagar
 published: 2026-11-04
 updated: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-11
 ---
 
 Trippel är ett samarbete mellan Viaplay, Storytel och Podme. Du får filmer och serier, ljudböcker och poddar i ett och samma paket, och den första månaden kostar 0 kr. Erbjudandet gäller alla som bor i Sverige, men bara en gång per kund.

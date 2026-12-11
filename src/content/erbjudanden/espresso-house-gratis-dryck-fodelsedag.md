@@ -12,7 +12,7 @@ url: https://espressohouse.com/fika-club
 requirements:
   - Medlem i Fika Club (Espresso House-appen)
 published: 2026-11-16
-checked: 2026-12-08
+checked: 2026-12-11
 updated: 2026-11-30
 ---
 

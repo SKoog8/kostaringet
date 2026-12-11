@@ -11,7 +11,7 @@ requirements:
   - Personnummer i beställningen
   - Skickas från mitten av november
 published: 2026-11-17
-checked: 2026-12-08
+checked: 2026-12-11
 updated: 2026-12-02
 ---
 

@@ -11,7 +11,7 @@ requirements:
   - Bara varor som finns i lager
 published: 2026-11-16
 updated: 2026-12-08
-checked: 2026-12-08
+checked: 2026-12-11
 ---
 
 Golvpoolen säljer golv, kakel, klinker och badrum. På de flesta golv och plattor finns en knapp för gratis varuprov, och du kan beställa upp till fem prover åt gången. Proverna skickas hem utan fraktkostnad, så det kostar ingenting alls.
