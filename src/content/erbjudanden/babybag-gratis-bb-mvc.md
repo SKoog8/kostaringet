@@ -10,7 +10,7 @@ url: https://www.babybag.se/
 requirements:
   - Delas ut av din vårdenhet
 published: 2026-10-09
-checked: 2026-12-09
+checked: 2026-12-12
 updated: 2026-11-26
 ---
 

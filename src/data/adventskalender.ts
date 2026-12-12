@@ -107,4 +107,12 @@ export const luckor: Lucka[] = [
     linkText: 'Så beställer du',
     offer: 'ravelli-gratis-varuprov-klass-lag',
   },
+  {
+    day: 12,
+    title: 'Ett år med tidningar',
+    text: 'Är du mellan 18 och 25 år kan du läsa Expressen +Allt gratis i 12 månader, med DN.se och lokala nyhetssajter. Prenumerationen avslutas automatiskt, så det finns inget att säga upp.',
+    href: '/gratis/expressen-allt-18-25-ar-12-manader-gratis/',
+    linkText: 'Så gör du',
+    offer: 'expressen-allt-18-25-ar-12-manader-gratis',
+  },
 ];

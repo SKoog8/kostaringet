@@ -10,7 +10,7 @@ requirements:
   - Säg upp innan 30 dagar om du inte vill betala
 published: 2026-11-11
 updated: 2026-12-07
-checked: 2026-12-11
+checked: 2026-12-12
 ---
 
 Amazon har en gratis provperiod på Prime i 30 dagar för nya medlemmar i Sverige. Efter provperioden kostar Prime 69 kr i månaden eller 649 kr om året. Du väljer plan redan när du startar, och du kan avsluta när som helst.

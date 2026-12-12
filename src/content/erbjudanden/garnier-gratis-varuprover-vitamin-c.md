@@ -11,7 +11,7 @@ requirements:
   - Så länge lagret räcker
 published: 2026-11-22
 updated: 2026-12-08
-checked: 2026-12-11
+checked: 2026-12-12
 ---
 
 Garnier delar ut fem varuprover på sin ansiktskräm Vitamin C Fresh & Bright Hydrating Sorbet Cream. Proverna räcker till en rutin på fem dagar och skickas hem i brevlådan utan kostnad. Det finns totalt 40 000 prover, så kampanjen pågår så länge lagret räcker.

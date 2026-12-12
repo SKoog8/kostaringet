@@ -11,7 +11,7 @@ requirements:
 shipping: 69
 published: 2026-11-03
 updated: 2026-12-09
-checked: 2026-12-10
+checked: 2026-12-12
 ---
 
 Akustikpaneler i trä dämpar ljud och används också som inredning, till exempel bakom sängen eller i hallen. Färgen och känslan i träet är svår att bedöma på en skärm, så IndoorWood låter dig beställa upp till tre varuprover hem. Proverna kostar 0 kr, och du betalar bara frakten på 69 kr.
