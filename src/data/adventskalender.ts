@@ -115,4 +115,20 @@ export const luckor: Lucka[] = [
     linkText: 'Så gör du',
     offer: 'expressen-allt-18-25-ar-12-manader-gratis',
   },
+  {
+    day: 13,
+    title: 'Biltidning för vintervägarna',
+    text: 'Vi Bilägare låter nya kunder läsa Premium gratis i en månad, med alla artiklar och e-tidningen. Inget kontokort behövs och prenumerationen förnyas inte automatiskt.',
+    href: '/gratis/vi-bilagare-premium-1-manad-gratis/',
+    linkText: 'Läs mer',
+    offer: 'vi-bilagare-premium-1-manad-gratis',
+  },
+  {
+    day: 14,
+    title: 'Startpaket till den som väntar barn',
+    text: 'BabyBox är ett gratis startpaket med produkter och varuprover för gravida. Den hämtas gratis i en Lekia- eller Babya-butik, eller skickas hem för 69 kr. En låda per hushåll.',
+    href: '/gratis/babybox-gratis-startpaket/',
+    linkText: 'Så beställer du',
+    offer: 'babybox-gratis-startpaket',
+  },
 ];
