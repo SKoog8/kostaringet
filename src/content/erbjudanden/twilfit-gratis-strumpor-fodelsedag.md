@@ -14,11 +14,11 @@ requirements:
   - Hämtas i fysisk butik
   - Gäller i en vecka
 published: 2026-11-16
-checked: 2026-12-12
-updated: 2026-11-30
+checked: 2026-12-14
+updated: 2026-12-14
 ---
 
-Twilfit säljer underkläder, strumpor och loungewear. Medlemsklubben heter Club CHANGE, och som medlem får du en gratis födelsedagspresent: ett par Isabella-strumpor som du hämtar i en av Twilfits butiker.
+Twilfit säljer underkläder, strumpor, strumpbyxor, pyjamas och loungewear. Medlemsklubben heter Club CHANGE, och som medlem får du en gratis födelsedagspresent: ett par Isabella-strumpor som du hämtar i en av Twilfits butiker. Villkoren står i Twilfits kundtjänst under Club CHANGE.
 
 ## Vad ingår
 
@@ -29,17 +29,21 @@ Rabatten är ett extra erbjudande. Du behöver inte handla något för att få s
 
 ## Vem kan få presenten?
 
-Medlemmar i Club CHANGE som har registrerat sitt födelsedatum i profilen och tackat ja till e-post från Twilfit. Presenten kommer som ett mejl, så utan e-postsamtycke får du den inte.
+Medlemmar i Club CHANGE som har registrerat sitt födelsedatum i profilen och tackat ja till e-post från Twilfit. Presenten kommer som ett mejl, så utan e-postsamtycke får du den inte. Det räcker alltså inte att vara medlem, båda inställningarna måste vara gjorda innan födelsedagen.
 
 ## Så får du presenten
 
-1. Bli medlem i Club CHANGE.
+1. Bli medlem i Club CHANGE. Twilfits kundtjänst har en egen fråga om hur du blir medlem.
 2. Fyll i ditt födelsedatum i din profil och tacka ja till e-post från Twilfit.
 3. På födelsedagen får du ett mejl. Visa det i butiken tillsammans med giltig legitimation.
 
 ## Vad kostar det?
 
-Strumporna är gratis. Du behöver inte använda rabatten eller handla något för att få dem.
+Strumporna är gratis. Du behöver inte använda rabatten eller handla något för att få dem. Medlemskapet i sig har ingen avgift som nämns i villkoren för presenten.
+
+## Vad säger du ja till?
+
+För att få presenten måste du ta emot e-post från Twilfit, alltså nyhetsbrev och kampanjer. Det är priset för strumporna. Twilfit förklarar i kundtjänsten hur man avregistrerar sig från nyhetsmejl och sms, och hur man avslutar sitt Club CHANGE-konto om man inte vill vara kvar.
 
 ## Bra att tänka på
 
