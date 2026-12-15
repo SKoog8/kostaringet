@@ -10,7 +10,7 @@ requirements:
   - M Care ringer upp innan proverna skickas
 published: 2026-11-16
 updated: 2026-12-11
-checked: 2026-12-11
+checked: 2026-12-15
 ---
 
 M Care säljer stomipåsar och tillbehör, framför allt från Salts och Eakin. Du kan beställa varuprover kostnadsfritt och prova hemma i lugn och ro vilka produkter som passar dig.

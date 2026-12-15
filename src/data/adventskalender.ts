@@ -131,4 +131,12 @@ export const luckor: Lucka[] = [
     linkText: 'Så beställer du',
     offer: 'babybox-gratis-startpaket',
   },
+  {
+    day: 15,
+    title: 'Ljudböcker till jullovet',
+    text: 'Nextory går att prova gratis i 14 dagar, med 30 timmars läsning och lyssning. Efter provperioden kostar det från 89 kr i månaden, så avsluta i tid om du bara vill prova.',
+    href: '/gratis/nextory-ljudbocker-30-dagar-gratis/',
+    linkText: 'Läs villkoren',
+    offer: 'nextory-ljudbocker-30-dagar-gratis',
+  },
 ];

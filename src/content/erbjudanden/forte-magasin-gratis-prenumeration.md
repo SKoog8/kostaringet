@@ -13,7 +13,7 @@ requirements:
 shipping: 0
 published: 2026-12-03
 updated: 2026-12-11
-checked: 2026-12-11
+checked: 2026-12-15
 ---
 
 Forte är ett statligt forskningsråd som finansierar forskning om hälsa, arbetsliv och välfärd. Två gånger om året ger de ut Forte Magasin, en populärvetenskaplig tidning om forskningen de finansierar och om aktuella samhällsfrågor. Prenumerationen är kostnadsfri.

@@ -11,7 +11,7 @@ requirements:
   - Uppge namnet på klassen, laget eller föreningen
   - Inte bindande, inget krav på att börja sälja
 published: 2026-12-11
-checked: 2026-12-11
+checked: 2026-12-15
 source: tipsflöde (sökning), kontrollerat på ravelli.se
 ---
 
