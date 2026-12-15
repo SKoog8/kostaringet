@@ -10,7 +10,7 @@ requirements:
   - Max 5 prover med gratis leverans
 published: 2026-11-02
 checked: 2026-12-15
-updated: 2026-12-02
+updated: 2026-12-15
 ---
 
 Soferia syr överdrag på mått till IKEA-soffor, fåtöljer, stolar och utemöbler. Innan du bestämmer dig kan du beställa upp till fem tygprover hem gratis och se hur färgen och materialet ser ut i ditt eget rum.
@@ -19,6 +19,8 @@ Soferia syr överdrag på mått till IKEA-soffor, fåtöljer, stolar och utemöb
 
 - Upp till fem tygprover med gratis standardleverans.
 - Fritt val bland Soferias tyger. För varje tyg anger Soferia bland annat tygtyp, materialsammansättning, ytvikt, nötningstålighet och tvättråd, så att du kan jämföra.
+
+Två exempel från kollektionen: Kaya är ett stickat tyg i 100 procent polyester med ytvikten 350 g/m², och Majestic Velvet är en stickad velvet med ytvikten 310 g/m² som klarar över 60 000 varv i Martindale-testet, ett mått på hur tåligt tyget är mot nötning. Soferias Softi-tyger är vattenavvisande, så spill stannar kvar på ytan och kan torkas upp med hushållspapper.
 
 ## Vem kan beställa?
 
@@ -38,8 +40,11 @@ Alla som funderar på nya överdrag, eller som bara vill matcha färger. Soferia
 | Standard | Gratis | Max 5 | Cirka 6–9 arbetsdagar |
 | Premium | 130 kr | Upp till 10 | 3–5 arbetsdagar, med spårning via DPD |
 
+Premiumleveransen skickas nästa dag med DPD och kan spåras. Den lönar sig bara om du vill ha fler än fem prover eller har bråttom.
+
 ## Bra att tänka på
 
+- Ta med provet till soffan och lägg det bredvid andra textilier i rummet. Ett litet prov ser ofta ljusare eller mörkare ut än en hel soffa.
 - Välj standard om du inte har bråttom. Det räcker gott för att jämföra fem tyger.
 - Titta på proverna både i dagsljus och lampljus innan du bestämmer dig.
 - Tygproverna är också bra för att matcha kuddar, gardiner eller väggfärg, även om du inte köper överdrag.
