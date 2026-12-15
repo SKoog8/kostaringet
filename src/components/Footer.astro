@@ -47,7 +47,7 @@ const year = new Date().getFullYear();
     </div>
   </div>
   <div class="wrap footer__bottom">
-    <span>© {year} {site.domain} · Drivs av <a href={publisher.url}>{publisher.name}</a></span>
+    <span>© {year} {site.domain} · Drivs av <a href={publisher.url}>{publisher.name}</a>, org.nr {publisher.orgNr}, säte {publisher.city}</span>
     {
       (social.facebook || social.instagram) && (
         <span class="footer__social">

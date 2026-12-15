@@ -12,14 +12,15 @@ export const site = {
   email: 'hej@kostaringet.se',
 };
 
-// Bolaget bakom sajten. Byt namn till "Kvittra Media AB" och fyll i orgNr när bolaget är registrerat –
-// då ändras sidfoten, Om-sidan och den strukturerade datan på en gång.
+// Bolaget bakom sajten. Namn, organisationsnummer och säte ska finnas på webbplatsen enligt
+// aktiebolagslagen. Används i sidfoten, på Om-sidan och i den strukturerade datan.
 export const publisher = {
-  name: 'Kvittra Media',
+  name: 'Kvittra Media AB',
   url: 'https://www.kvittramedia.se',
   // Samma @id som kvittramedia.se använder, så att Google ser att det är samma bolag bakom sajterna.
   id: 'https://www.kvittramedia.se/#organisation',
-  orgNr: '',
+  orgNr: '559620-1847',
+  city: 'Nykvarn',
 };
 
 export type CategorySlug =
