@@ -4,11 +4,10 @@ urlSlug: gratis-skonhetsprover
 seoTitle: "Gratis skönhetsprover: parfym, hudvård och hygien"
 description: "Så får du gratis hudvårdsprover och doftprover utan att köpa något, vilka prover som skickas hem just nu, och hur du känner igen prov på köpet."
 published: 2026-11-21
-updated: 2026-12-08
+updated: 2026-12-16
 kind: guide
 category: skonhet
 offers:
-  - garnier-gratis-varuprover-vitamin-c
   - attends-gratis-produktprov
 ---
 
@@ -20,10 +19,7 @@ Vi kontrollerar varje prov hos företaget självt innan vi tipsar om det. Det h�
 
 | Prov | Vad du får | Villkor |
 | --- | --- | --- |
-| [Garnier Vitamin C Sorbet Cream](/gratis/garnier-gratis-varuprover-vitamin-c/) | Fem prover på en lätt ansiktskräm | Från 16 år, så länge lagret räcker |
 | [Attends](/gratis/attends-gratis-produktprov/) | Prover på skydd vid urinläckage | Skickas diskret hem |
-
-**Ansiktskräm från Garnier.** Garnier skickar fem varuprover på Vitamin C Fresh & Bright Hydrating Sorbet Cream hem i brevlådan. Det finns totalt 40 000 prover, och kampanjen har pågått sedan slutet av oktober. Du svarar på två frågor om din hud, fyller i adressen och får proverna utan kostnad. Läs samtycket i formuläret innan du skickar, eftersom det gäller utskick från L'Oréal och riktade annonser.
 
 **Diskreta prover från Attends.** [Attends](/gratis/attends-gratis-produktprov/) skickar kostnadsfria prover på skydd vid urinläckage till privatpersoner. Läs mer i guiden om [gratis prover på inkontinensskydd](/guide/gratis-prover-inkontinensskydd/).
 
@@ -33,6 +29,7 @@ Alla aktuella skönhetsprover samlar vi i kategorin [skönhet och hygien](/kateg
 
 Vi låter avslutade erbjudanden ligga kvar, så att du ser vad som brukar dyka upp:
 
+- **Garniers fem prover** på Vitamin C Sorbet Cream tog slut, och formuläret var stängt den 16 december 2026.
 - **Doftprov från Lancôme** på La vie est belle L'Elixir gick inte längre att beställa den 24 november 2026.
 - **Always dagbindor** med sms-kupong i matbutiken gällde till och med 30 november 2026.
 

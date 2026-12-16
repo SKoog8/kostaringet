@@ -139,4 +139,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'nextory-ljudbocker-30-dagar-gratis',
   },
+  {
+    day: 16,
+    title: 'Film, ljudböcker och poddar i jul',
+    text: 'Med Trippel provar du Viaplay, Storytel och Podme gratis den första månaden. Välj fliken utan bindningstid om du vill kunna säga upp efter 30 dagar, annars binder du dig i ett år.',
+    href: '/gratis/trippel-viaplay-storytel-podme-30-dagar/',
+    linkText: 'Läs villkoren',
+    offer: 'trippel-viaplay-storytel-podme-30-dagar',
+  },
 ];
