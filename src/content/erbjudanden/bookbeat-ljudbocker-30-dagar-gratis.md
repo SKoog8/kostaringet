@@ -12,7 +12,7 @@ requirements:
   - Säg upp innan 30 dagar om du inte vill betala
 published: 2026-10-09
 checked: 2026-12-16
-updated: 2026-12-04
+updated: 2026-12-16
 ---
 
 BookBeat är en svensk tjänst för ljudböcker och e-böcker med över en miljon titlar, på svenska, engelska och andra språk. Som ny användare kan du prova gratis i 30 dagar. Det finns ingen bindningstid.
@@ -22,6 +22,8 @@ BookBeat är en svensk tjänst för ljudböcker och e-böcker med över en miljo
 - 20 timmars lyssning och läsning under provperioden.
 - Tillgång till hela biblioteket i appen, med romaner, deckare, barnböcker, biografier och mycket mer.
 - Möjlighet att lägga till familjemedlemmar på samma konto.
+
+20 timmars gratis lyssning ingår oavsett vilket paket du väljer när du startar provperioden.
 
 ## Vem kan få provperioden?
 
@@ -37,6 +39,18 @@ Nya användare. Enligt BookBeat gäller erbjudandet också dig som har haft Book
 ## Vad kostar det?
 
 Provperioden är gratis. **Prenumerationen fortsätter automatiskt** efter 30 dagar och kostar då från 99 kr i månaden. Hos BookBeat betalar du efter hur många timmar du vill lyssna. Du kan avsluta när som helst.
+
+| Paket | Timmar per månad | Pris efter provperioden | Extraprofil |
+| --- | --- | --- | --- |
+| Basic | 20 | 99 kr/mån | 49 kr/mån (20 timmar) |
+| Standard | 50 | 149 kr/mån | 69 kr/mån (50 timmar) |
+| Premium | 150 | 199 kr/mån | 69 kr/mån (50 timmar) |
+
+Du kan byta paket när du vill. Tänk efter hur mycket du brukar lyssna innan provperioden tar slut, så väljer du rätt nivå.
+
+## Familjekonto
+
+Du kan lägga till upp till fyra familjemedlemmar, från 49 kr i månaden per person. Varje familjemedlem får en egen profil och egna timmar, så barnens lyssning äter inte upp dina timmar. BookBeat har barnböcker för olika åldrar.
 
 ## Bra att tänka på
 

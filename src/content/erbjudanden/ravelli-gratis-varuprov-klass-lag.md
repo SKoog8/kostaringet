@@ -11,7 +11,8 @@ requirements:
   - Uppge namnet på klassen, laget eller föreningen
   - Inte bindande, inget krav på att börja sälja
 published: 2026-12-11
-checked: 2026-12-15
+checked: 2026-12-16
+updated: 2026-12-16
 source: tipsflöde (sökning), kontrollerat på ravelli.se
 ---
 
@@ -34,6 +35,16 @@ Provet är till för den som ska samla pengar till en klass, ett lag eller en f�
 ## Vad kostar det?
 
 Varuprovet är gratis och inte bindande. Ni lovar alltså inte att starta en försäljning genom att beställa. Väljer ni att sälja finns det enligt Ravelli inga säljkrav. Förtjänsten är 28 till 50 procent beroende på produkt, och leveransen till gruppen är fraktfri.
+
+## Om ni bestämmer er för att sälja
+
+Ravelli listar några villkor för grupper som säljer:
+
+- **Bonus just nu:** 10 kr extra per sålt paket från första paketet, om ni registrerar försäljningen senast 31 januari 2027.
+- **Extra provision:** alltid 10 kr extra per sålt paket från 200 sålda paket.
+- **Sorterad leverans:** från 70 sålda paket sorteras leveransen per säljare och grupp. Väljer köparen direktleverans skickas paketet direkt till köparen i stället.
+- **Egen webbshop:** varje säljare kan få en personlig webbshop med leverans direkt till kunden.
+- **Garanti och byten:** ett års garanti och fria byten.
 
 ## Bra att tänka på
 
