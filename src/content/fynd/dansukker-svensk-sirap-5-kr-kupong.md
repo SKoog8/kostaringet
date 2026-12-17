@@ -13,7 +13,7 @@ requirements:
   - Max en kupong per person och mobilnummer
   - Begränsat antal kuponger per dag
 published: 2026-12-10
-checked: 2026-12-10
+checked: 2026-12-17
 ---
 
 Dansukker har en julkampanj för Svensk Sirap. Fyller du i ditt mobilnummer på Dansukkers kupongsida får du en sms-kupong som ger 5 kr rabatt när du köper en valfri Dansukker Svensk Sirap. Kupongsidan drivs av ClearOn åt Nordic Sugar, som står bakom Dansukker.

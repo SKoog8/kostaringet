@@ -11,7 +11,7 @@ requirements:
   - Du måste bli utvald till en kampanj
 published: 2026-10-09
 updated: 2026-12-10
-checked: 2026-12-14
+checked: 2026-12-17
 ---
 
 Buzzador är en testpanel som samarbetar med varumärken som vill att vanliga konsumenter ska prova deras produkter och tjänster. Som medlem söker du till de kampanjer som intresserar dig. Blir du utvald får du produkten gratis, mot att du delar vad du tycker.

@@ -147,4 +147,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'trippel-viaplay-storytel-podme-30-dagar',
   },
+  {
+    day: 17,
+    title: 'Testa tapeten innan nyår',
+    text: 'Funderar du på att tapetsera om i mellandagarna? Studio Lisa Bengtsson skickar gratis tapetprover, upp till tio per beställning, så att du kan se färg och mönster på väggen innan du bestämmer dig.',
+    href: '/gratis/studio-lisa-bengtsson-gratis-tapetprover/',
+    linkText: 'Läs villkoren',
+    offer: 'studio-lisa-bengtsson-gratis-tapetprover',
+  },
 ];

@@ -13,7 +13,7 @@ requirements:
   - Biobiljetten skickas till din e-post när köpet har godkänts
   - Kampanjen pågår 9 november 2026 till 10 januari 2027
 published: 2026-12-10
-checked: 2026-12-10
+checked: 2026-12-17
 expires: 2027-01-10
 ---
 

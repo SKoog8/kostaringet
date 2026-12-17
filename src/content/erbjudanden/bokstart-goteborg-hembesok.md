@@ -10,7 +10,7 @@ requirements:
   - Förstagångsföräldrar i utvalda stadsdelar
   - Erbjudandet kommer via BVC
 published: 2026-11-06
-checked: 2026-12-14
+checked: 2026-12-17
 updated: 2026-12-09
 ---
 
