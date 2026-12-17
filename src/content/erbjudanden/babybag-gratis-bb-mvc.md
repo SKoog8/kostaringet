@@ -10,11 +10,11 @@ url: https://www.babybag.se/
 requirements:
   - Delas ut av din vårdenhet
 published: 2026-10-09
-checked: 2026-12-16
-updated: 2026-11-26
+checked: 2026-12-17
+updated: 2026-12-17
 ---
 
-BabyBag är en gratis påse till blivande och nyblivna föräldrar. Den delas ut på många sjukhus, barnmorskemottagningar och barnavårdscentraler i Sverige, och har funnits sedan 1992. Enligt BabyBag har den delats ut till över två miljoner familjer.
+BabyBag är en gratis påse till blivande och nyblivna föräldrar. Den delas ut på många sjukhus, barnmorskemottagningar och barnavårdscentraler i Sverige, och har funnits sedan 1992. Enligt BabyBag har den delats ut till över två miljoner familjer. BabyBag Sverige är en del av Nordic Family Group.
 
 ## Vad ingår
 
@@ -29,7 +29,9 @@ BabyBag är till för dig som väntar barn eller nyss har fått barn. Den delas 
 ## Så får du den
 
 1. Fråga på din barnmorskemottagning (MVC), på förlossningen, på BB eller på BVC om de delar ut BabyBag.
-2. Om din vårdenhet inte delar ut den kan du beställa hem den via babybag.se.
+2. Om din vårdenhet inte delar ut den skriver BabyBag att du kan beställa hem den i stället. När vi kontrollerade sidan den 17 december 2026 fanns ingen beställningslänk på babybag.se, så fråga BabyBag via info@babybag.se hur du gör.
+
+Arbetar du själv inom vården? Sjukhus, barnmorskemottagningar och barnavårdscentraler som vill dela ut BabyBag kan kontakta företaget på samma adress.
 
 ## Vad kostar det?
 
