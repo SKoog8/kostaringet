@@ -8,8 +8,11 @@ type: gratisprov
 url: https://www.attends.se/kostnadsfria-varuprover
 published: 2026-10-09
 checked: 2026-12-14
-updated: 2026-11-24
+updated: 2026-12-18
+status: avslutad
 ---
+
+**Uppdaterat 18 december 2026:** Attends sida för gratisprover gick inte att läsa när vi försökte kontrollera erbjudandet två morgnar i rad, så vi har markerat det som avslutat. Det kan fortfarande gå att beställa prover hos Attends. Ring i så fall Attends kundtjänst på 020-77 80 00 och fråga.
 
 Attends gör inkontinensskydd i flera modeller och absorptionsnivåer, från tunna skydd för lätt läckage till skydd för natten. Det kan vara svårt att veta vilken storlek och nivå som passar innan man har provat, och därför går det att beställa gratis produktprover direkt från Attends.
 

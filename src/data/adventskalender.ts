@@ -155,4 +155,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'studio-lisa-bengtsson-gratis-tapetprover',
   },
+  {
+    day: 18,
+    title: 'En trygghet för dig som väntar barn',
+    text: 'ICA Försäkrings gravidförsäkring finns i en gratisversion. Du kan aktivera den när du vill under graviditeten, och den gäller från vecka 22 tills barnet är sex månader. Kom ihåg att teckna en egen barnförsäkring efter BB.',
+    href: '/gratis/ica-forsakring-gratis-gravidforsakring/',
+    linkText: 'Läs villkoren',
+    offer: 'ica-forsakring-gratis-gravidforsakring',
+  },
 ];

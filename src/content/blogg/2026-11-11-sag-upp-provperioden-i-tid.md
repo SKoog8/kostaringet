@@ -9,7 +9,6 @@ updated: 2026-12-09
 kind: guide
 category: tjanster
 offers:
-  - amazon-prime-30-dagar-gratis
   - trippel-viaplay-storytel-podme-30-dagar
   - bookbeat-ljudbocker-30-dagar-gratis
   - bokus-play-30-dagar-gratis
@@ -23,7 +22,6 @@ En gratis provperiod är ett bra sätt att testa en tjänst. Men nästan alla fo
 
 ## Provperioder som går att starta just nu
 
-- **[Amazon Prime](/gratis/amazon-prime-30-dagar-gratis/), 30 dagar.** Prime Video, fri leverans på Prime-varor och medlemspriser. Därefter 69 kr i månaden eller 649 kr om året.
 - **[Spotify Premium](/gratis/spotify-premium-3-manader-gratis/), 3 månader.** Gäller Premium Individual om du inte har provat Premium tidigare, och erbjudandet gäller till 31 december 2026. Därefter 149 kr i månaden.
 - **[Readly](/gratis/readly-2-manader-gratis/), 2 månader.** Tusentals magasin och dagstidningar i en app. Därefter 149 kr i månaden utan bindningstid.
 - **[Expressen Premium](/gratis/expressen-premium-3-manader-gratis/), 3 månader.** För nya prenumeranter. Därefter 99 kr i månaden utan bindningstid.
@@ -31,6 +29,8 @@ En gratis provperiod är ett bra sätt att testa en tjänst. Men nästan alla fo
 - **[BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/), 30 dagar.** 20 timmar ljudböcker och e-böcker. Därefter från 99 kr i månaden.
 - **[Bokus Play](/gratis/bokus-play-30-dagar-gratis/), 30 dagar.** 30 timmar lyssning och läsning. Därefter från 79 kr i månaden.
 - **[Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/), 14 dagar.** 30 timmar läsning och lyssning. Därefter från 89 kr i månaden.
+
+*Amazon Prime är borttaget ur listan sedan 18 december 2026, eftersom vi inte kunde bekräfta provperioden på Amazons sida.*
 
 Alla gäller för nya kunder. Villkoren ändras ofta, så läs alltid på tjänstens egen sida innan du startar.
 
@@ -40,7 +40,6 @@ Det är lätt att tänka att en månad hit eller dit inte spelar någon roll. Me
 
 | Tjänst | Gratis i | Sedan per månad |
 | --- | --- | --- |
-| Amazon Prime | 30 dagar | 69 kr (eller 649 kr per år) |
 | BookBeat | 30 dagar | från 99 kr |
 | Expressen Premium | 3 månader | 99 kr |
 | Readly | 2 månader | 149 kr |

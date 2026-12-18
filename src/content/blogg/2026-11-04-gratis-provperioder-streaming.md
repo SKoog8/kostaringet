@@ -3,14 +3,13 @@ title: Gratis provperioder på streaming, ljudböcker och tidningar – så gör
 urlSlug: gratis-streaming
 seoTitle: "Gratis provperioder på streaming och ljudböcker"
 illustration: kalender
-description: Spotify, Amazon Prime, Viaplay, ljudböcker och tidningar. Alla gratis provperioder vi har kontrollerat i december, vad som ingår och hur du säger upp i tid.
+description: Spotify, Viaplay, ljudböcker och tidningar. Alla gratis provperioder vi har kontrollerat i december, vad som ingår och hur du säger upp i tid.
 published: 2026-11-04
-updated: 2026-12-08
+updated: 2026-12-18
 kind: guide
 category: tjanster
 offers:
   - spotify-premium-3-manader-gratis
-  - amazon-prime-30-dagar-gratis
   - trippel-viaplay-storytel-podme-30-dagar
   - bokus-play-30-dagar-gratis
   - bookbeat-ljudbocker-30-dagar-gratis
@@ -30,7 +29,6 @@ Julen är en bra tid att prova. Du har ledigt, det är mörkt ute och en provper
 | Tjänst | Gratis i | Därefter |
 | --- | --- | --- |
 | [Spotify Premium](/gratis/spotify-premium-3-manader-gratis/) | 3 månader | 149 kr/mån |
-| [Amazon Prime](/gratis/amazon-prime-30-dagar-gratis/) | 30 dagar | 69 kr/mån eller 649 kr/år |
 | [Trippel](/gratis/trippel-viaplay-storytel-podme-30-dagar/) (Viaplay, Storytel och Podme) | 30 dagar | Beror på paket |
 | [Bokus Play](/gratis/bokus-play-30-dagar-gratis/) | 30 dagar, 30 timmar | Från 79 kr/mån |
 | [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) | 30 dagar, 20 timmar | Från 99 kr/mån |
@@ -46,9 +44,9 @@ Alla provperioder gäller nya kunder. Har du haft tjänsten tidigare på samma k
 
 Spotify ger tre månader Premium Individual för 0 kr till dig som aldrig har haft Premium. Det är den längsta gratisperioden i listan, och den gäller till 31 december. Efter tre månader kostar Premium 149 kr i månaden. Startar du nu räcker provperioden in i mars, så skriv upp datumet direkt.
 
-## Film och serier: Amazon Prime och Trippel
+## Film och serier: Trippel
 
-**Amazon Prime** har 30 dagar gratis. I Prime ingår Prime Video med filmer och serier, men också fri och snabb leverans på varor märkta med Prime på Amazon.se. Det gör Prime extra användbart i december, när julklapparna ska beställas. Amazon kräver ett betalkort eller månadsfaktura även under provperioden. Säger du upp direkt får du enligt Amazon ändå använda Prime hela gratisperioden.
+*Uppdaterat 18 december 2026: Amazon Prime har tagits bort ur listan, eftersom vi inte kunde bekräfta provperioden på Amazons sida två morgnar i rad.*
 
 **Trippel** samlar Viaplay, Storytel och Podme i ett paket. Den första månaden kostar 0 kr, och sedan betalar du beroende på vilket paket du väljer. Du får alltså film och sport, ljudböcker och poddar på en gång. Har du redan något av abonnemangen behöver du säga upp det först. Välj fliken utan bindningstid om du vill kunna säga upp efter gratismånaden, eftersom det billigaste paketet annars har 12 månaders bindningstid.
 
@@ -86,7 +84,7 @@ Mer om hur du säger upp finns i guiden [säg upp provperioden i tid](/guide/sag
 
 Vill du få ut så mycket som möjligt utan att det kostar något? Lägg provperioderna efter varandra i stället för samtidigt:
 
-1. **Före jul:** starta Amazon Prime när du ska beställa julklappar. Fri frakt och Prime Video i 30 dagar.
+1. **Före jul:** starta Spotify, vars erbjudande gäller till 31 december.
 2. **Under ledigheten:** starta Trippel för film, ljudböcker och poddar, eller en ljudbokstjänst om du ska resa.
 3. **Efter nyår:** starta Readly eller Expressen när vardagen kommer tillbaka.
 

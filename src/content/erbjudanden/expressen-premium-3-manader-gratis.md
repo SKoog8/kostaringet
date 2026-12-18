@@ -12,7 +12,7 @@ requirements:
   - Säg upp innan 3 månader om du inte vill betala
 published: 2026-12-01
 updated: 2026-12-11
-checked: 2026-12-15
+checked: 2026-12-18
 ---
 
 Expressen låter nya prenumeranter läsa Expressen Premium gratis i tre månader. Det passar dig som läser Expressen ibland och vill komma åt allt innehåll under vintern, utan att betala direkt. Expressen ges ut av Bonnier News.

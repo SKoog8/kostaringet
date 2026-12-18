@@ -11,7 +11,7 @@ requirements:
   - Mobilnummer krävs i beställningen
   - En till fem kalendrar per beställning
 published: 2026-11-17
-checked: 2026-12-14
+checked: 2026-12-18
 updated: 2026-12-14
 ---
 

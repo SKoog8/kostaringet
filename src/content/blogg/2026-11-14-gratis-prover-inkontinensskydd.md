@@ -2,13 +2,12 @@
 title: Gratis prover på inkontinensskydd – så beställer du diskret hem
 urlSlug: gratis-prover-inkontinensskydd
 seoTitle: "Gratis prover på inkontinensskydd"
-description: "Attends skickar gratis prover på inkontinensskydd. Så förstår du absorptionsnivåerna, väljer rätt skydd, beställer diskret och får hjälp av vården."
+description: "Gratis prover på inkontinensskydd. Så förstår du absorptionsnivåerna, väljer rätt skydd, beställer diskret och får hjälp av vården."
 published: 2026-11-14
-updated: 2026-12-02
+updated: 2026-12-18
 kind: guide
 category: halsa
-offers:
-  - attends-gratis-produktprov
+offers: []
 ---
 
 Urinläckage är vanligt, både hos kvinnor och män och i alla åldrar. Det är också något många tycker är jobbigt att prata om, och det är svårt att veta vilket skydd som passar utan att prova. Därför är gratisprover ett bra sätt att börja. Du kan beställa dem hem, och ingen annan behöver veta.
@@ -25,6 +24,8 @@ Här går vi igenom var du kan få gratis prover, hur absorptionsnivåerna funge
 | Beställ | På Attends sida för kostnadsfria varuprover |
 | Vårdpersonal | Egen inloggning, godkänns manuellt |
 | Kundtjänst | 020-77 80 00, vardagar 9–16 |
+
+**Uppdaterat 18 december:** Attends sida för gratisprover gick inte att läsa när vi försökte kontrollera den två morgnar i rad, så vi har markerat erbjudandet som avslutat. Det kan fortfarande gå att beställa prover. Ring i så fall Attends kundtjänst och fråga. Beskrivningen av Attends nivåer nedan gäller oavsett.
 
 **Uppdaterat 21 november:** TENA har avslutat sitt erbjudande om gratisprover, och provbeställningen hos TENA är stängd. Därför finns det inte längre med i guiden.
 

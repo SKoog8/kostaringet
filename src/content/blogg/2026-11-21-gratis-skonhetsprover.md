@@ -4,24 +4,17 @@ urlSlug: gratis-skonhetsprover
 seoTitle: "Gratis skönhetsprover: parfym, hudvård och hygien"
 description: "Så får du gratis hudvårdsprover och doftprover utan att köpa något, vilka prover som skickas hem just nu, och hur du känner igen prov på köpet."
 published: 2026-11-21
-updated: 2026-12-16
+updated: 2026-12-18
 kind: guide
 category: skonhet
-offers:
-  - attends-gratis-produktprov
+offers: []
 ---
 
 Parfym och hudvård är dyrt att köpa på chans. Ett prov räcker ofta för att veta om en doft passar dig eller om en kräm fungerar på din hud. Men många "gratis prover" i skönhetsbutikerna följer bara med när du handlar. Här är prover som du får helt utan köp just nu, hur du känner igen prov på köpet och hur du får ut mest av proverna.
 
 ## Gratis skönhetsprover just nu
 
-Vi kontrollerar varje prov hos företaget självt innan vi tipsar om det. Det här går att beställa utan att köpa något:
-
-| Prov | Vad du får | Villkor |
-| --- | --- | --- |
-| [Attends](/gratis/attends-gratis-produktprov/) | Prover på skydd vid urinläckage | Skickas diskret hem |
-
-**Diskreta prover från Attends.** [Attends](/gratis/attends-gratis-produktprov/) skickar kostnadsfria prover på skydd vid urinläckage till privatpersoner. Läs mer i guiden om [gratis prover på inkontinensskydd](/guide/gratis-prover-inkontinensskydd/).
+Vi kontrollerar varje prov hos företaget självt innan vi tipsar om det. Den 18 december 2026 fanns inget gratis skönhetsprov som vi kunde bekräfta. Vill du ha något till rabatt i stället finns förmåner i skönhetsklubbar bland våra [klubbfynd](/fynd/), till exempel KICKS Club och My Rituals. De kräver köp.
 
 Alla aktuella skönhetsprover samlar vi i kategorin [skönhet och hygien](/kategori/skonhet/). Skönhetsprover kommer och går snabbt, ofta på några veckor, så titta in där eller prenumerera på vårt nyhetsbrev.
 
@@ -29,6 +22,7 @@ Alla aktuella skönhetsprover samlar vi i kategorin [skönhet och hygien](/kateg
 
 Vi låter avslutade erbjudanden ligga kvar, så att du ser vad som brukar dyka upp:
 
+- **Attends prover** på skydd vid urinläckage. Sidan gick inte att läsa den 17 och 18 december 2026, så vi har markerat erbjudandet som avslutat.
 - **Garniers fem prover** på Vitamin C Sorbet Cream tog slut, och formuläret var stängt den 16 december 2026.
 - **Doftprov från Lancôme** på La vie est belle L'Elixir gick inte längre att beställa den 24 november 2026.
 - **Always dagbindor** med sms-kupong i matbutiken gällde till och med 30 november 2026.
