@@ -14,7 +14,7 @@ requirements:
   - Gäller inte Chanel, Byredo, Charlotte Tilbury och KICKS-kalendern
   - Kan inte kombineras med andra erbjudanden eller Nice Price
 published: 2026-12-08
-checked: 2026-12-17
+checked: 2026-12-21
 ---
 
 KICKS Club är skönhetskedjan KICKS kundklubb. Enligt medlemsvillkoren är det kostnadsfritt att bli medlem, och medlemskapet gäller i butikerna, på kicks.se och i KICKS app. Som ny medlem får du 20 % rabatt på en valfri produkt.

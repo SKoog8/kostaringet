@@ -11,7 +11,7 @@ requirements:
   - Utbudet varierar mellan orterna
 shipping: 0
 published: 2026-11-12
-checked: 2026-12-15
+checked: 2026-12-21
 updated: 2026-12-15
 ---
 

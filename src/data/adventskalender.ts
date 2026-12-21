@@ -163,4 +163,28 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'ica-forsakring-gratis-gravidforsakring',
   },
+  {
+    day: 19,
+    title: 'Fira födelsedagen med gratis fika',
+    text: 'Är du OK-medlem får du en kupong i OKQ8-appen på födelsedagen, värd en kopp kaffe och ett fikabröd på stationen. Medlemskapet kräver en insats, som du får tillbaka om du går ur.',
+    href: '/gratis/okq8-gratis-fika-fodelsedag/',
+    linkText: 'Läs villkoren',
+    offer: 'okq8-gratis-fika-fodelsedag',
+  },
+  {
+    day: 20,
+    title: 'Ny klädsel till soffan efter jul',
+    text: 'Soferia skickar upp till fem tygprover gratis hem till dig, så att du kan känna på färg och struktur innan du väljer överdrag till dina IKEA-möbler. Gratisleveransen tar 6–9 arbetsdagar, så proverna hinner fram till mellandagarna eller nyår.',
+    href: '/gratis/soferia-gratis-tygprover/',
+    linkText: 'Läs villkoren',
+    offer: 'soferia-gratis-tygprover',
+  },
+  {
+    day: 21,
+    title: 'En gåva till dig som är gravid',
+    text: 'Gravidappen One Million Babies bygger på data från över en miljon svenska graviditeter och är gratis att ladda ner. Via appen kan du också få ett gratis välkomstpaket med produkter till dig och bebisen.',
+    href: '/gratis/one-million-babies-gratis-valkomstpaket/',
+    linkText: 'Läs villkoren',
+    offer: 'one-million-babies-gratis-valkomstpaket',
+  },
 ];
