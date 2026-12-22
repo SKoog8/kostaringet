@@ -187,4 +187,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'one-million-babies-gratis-valkomstpaket',
   },
+  {
+    day: 22,
+    title: 'Ljudböcker till julledigheten',
+    text: 'BookBeat har 30 dagars gratis provperiod med 20 timmars lyssning och läsning, lagom för julresan och mellandagarna. Därefter kostar det från 99 kr i månaden, utan bindningstid, så skriv upp när provperioden tar slut.',
+    href: '/gratis/bookbeat-ljudbocker-30-dagar-gratis/',
+    linkText: 'Läs villkoren',
+    offer: 'bookbeat-ljudbocker-30-dagar-gratis',
+  },
 ];

@@ -13,7 +13,7 @@ requirements:
   - Gäller nya kunder
   - Blir 79 kr/mån efter 5 månader
 published: 2026-11-02
-checked: 2026-12-17
+checked: 2026-12-22
 updated: 2026-12-14
 ---
 

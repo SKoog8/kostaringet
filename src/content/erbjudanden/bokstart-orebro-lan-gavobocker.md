@@ -10,7 +10,7 @@ requirements:
   - För barn som bor i Örebro län
   - Delas ut av BVC vid besök
 published: 2026-11-06
-checked: 2026-12-16
+checked: 2026-12-22
 updated: 2026-12-09
 ---
 
