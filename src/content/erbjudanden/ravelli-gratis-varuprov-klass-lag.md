@@ -50,4 +50,4 @@ Ravelli listar några villkor för grupper som säljer:
 
 - Du lämnar namn, e-post, telefonnummer och adress till Ravelli. Läs mer om hur du [skyddar dina uppgifter när du beställer gratisprover](/guide/skydda-dina-uppgifter/).
 - Prata med klassen eller laget innan ni bestämmer er, så att alla vet vad försäljningen innebär.
-- Fler gratis saker för barnfamiljer finns under [föräldrar](/kategori/foraldrar/).
+- Fler gratis saker för barnfamiljer finns under [föräldrar](/nyblivna-foraldrar/).

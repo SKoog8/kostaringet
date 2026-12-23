@@ -95,4 +95,4 @@ Nej, det skiljer sig mellan regioner och kommuner. Fråga på BVC eller bibliote
 **Vilka böcker passar en bebis?**
 Pekböcker med tydliga bilder och tjocka sidor, och böcker med rim och ramsor. Biblioteket hjälper gärna till att välja.
 
-Fler gratis saker till barnfamiljer hittar du på sidan [Nyblivna föräldrar](/nyblivna-foraldrar/) och i kategorin [föräldrar](/kategori/foraldrar/).
+Fler gratis saker till barnfamiljer hittar du på sidan [Nyblivna föräldrar](/nyblivna-foraldrar/) och i kategorin [föräldrar](/nyblivna-foraldrar/).

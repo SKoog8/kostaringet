@@ -46,4 +46,4 @@ Båda abonnemangen börjar med 30 dagar gratis. Säger du inte upp fortsätter d
 
 - Provperioden passar bra under jul- och sportlovet, när barnen är lediga och ni har tid att se om appen fungerar för just ert barn.
 - Testa appen tillsammans med barnet de första gångerna, så ser du vilket innehåll som passar åldern.
-- Läs hur du [säger upp en provperiod i tid](/guide/sag-upp-provperiod/), och se fler [gratis saker för familjer](/kategori/foraldrar/).
+- Läs hur du [säger upp en provperiod i tid](/guide/sag-upp-provperiod/), och se fler [gratis saker för familjer](/nyblivna-foraldrar/).

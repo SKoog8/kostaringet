@@ -42,4 +42,4 @@ Sitt gärna med de första gångerna. Då ser du vilka delar som passar ditt bar
 
 ## Fler tips för barnfamiljer
 
-Har du små barn hittar du fler gratis saker på sidan för [föräldrar och barn](/kategori/foraldrar/), till exempel startpaket och babyboxar. Vill du ha fler ljudböcker till julresan finns BookBeat bakom dagens [adventslucka](/adventskalender/), och i guiden om att [säga upp en provperiod i tid](/guide/sag-upp-provperiod/) går vi igenom hur du undviker oväntade dragningar.
+Har du små barn hittar du fler gratis saker på sidan för [föräldrar och barn](/nyblivna-foraldrar/), till exempel startpaket och babyboxar. Vill du ha fler ljudböcker till julresan finns BookBeat bakom dagens [adventslucka](/adventskalender/), och i guiden om att [säga upp en provperiod i tid](/guide/sag-upp-provperiod/) går vi igenom hur du undviker oväntade dragningar.

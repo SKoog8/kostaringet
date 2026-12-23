@@ -22,4 +22,4 @@ Provet är inte bindande, så ni lovar inte att börja sälja bara för att ni b
 
 Ravellis varuprov ligger också i lucka 11 i vår [gratis adventskalender](/adventskalender/). Där finns en ny lucka varje dag fram till julafton.
 
-Fler tips för barnfamiljer finns under [föräldrar](/kategori/foraldrar/), och alla [gratis saker](/gratis/) som gäller just nu samlas på en sida.
+Fler tips för barnfamiljer finns under [föräldrar](/nyblivna-foraldrar/), och alla [gratis saker](/gratis/) som gäller just nu samlas på en sida.
