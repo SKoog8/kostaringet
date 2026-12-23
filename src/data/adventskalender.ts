@@ -195,4 +195,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'bookbeat-ljudbocker-30-dagar-gratis',
   },
+  {
+    day: 23,
+    title: 'Ett babypaket att hämta i butik',
+    text: 'Väntar du barn eller har nyss fått barn kan du boka BabySams gratis babypaket med produkter och prover från kända märken. Du blir medlem i Klubb BabySam, som är gratis, och hämtar paketet i butik inom tre månader.',
+    href: '/gratis/babysam-gratis-babypaket/',
+    linkText: 'Läs villkoren',
+    offer: 'babysam-gratis-babypaket',
+  },
 ];
