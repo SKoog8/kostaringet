@@ -92,4 +92,4 @@ Provperioder är det enklaste sättet att få mycket gratis under ett lov, men o
 
 ## Fler gratistips
 
-Vi kontrollerar nya erbjudanden varje dag. I [adventskalendern](/adventskalender/) har vi lagt ut ett gratistips om dagen fram till julafton, och alla aktuella erbjudanden för familjer finns i kategorin [föräldrar och barn](/kategori/foraldrar/). Har du hittat något som är gratis på jullovet? [Tipsa oss](/tipsa/), så kontrollerar vi det.
+Vi kontrollerar nya erbjudanden varje dag. I [adventskalendern](/adventskalender/) har vi lagt ut ett gratistips om dagen fram till julafton, och fler erbjudanden för familjer samlar vi på sidan [gratis till nyblivna föräldrar](/nyblivna-foraldrar/). Har du hittat något som är gratis på jullovet? [Tipsa oss](/tipsa/), så kontrollerar vi det.
