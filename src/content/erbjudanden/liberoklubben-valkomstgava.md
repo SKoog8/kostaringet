@@ -11,7 +11,7 @@ requirements:
   - Under graviditeten eller tills barnet är 8 veckor
 published: 2026-10-09
 updated: 2026-12-10
-checked: 2026-12-18
+checked: 2026-12-24
 featured: true
 ---
 

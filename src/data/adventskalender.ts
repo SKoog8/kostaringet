@@ -203,4 +203,12 @@ export const luckor: Lucka[] = [
     linkText: 'Läs villkoren',
     offer: 'babysam-gratis-babypaket',
   },
+  {
+    day: 24,
+    title: 'Läsning till julhelgen',
+    text: 'God jul! Som ny prenumerant läser du Expressen Premium gratis i tre månader, med nyheter, reportage och poddar. Därefter kostar det 99 kr i månaden tills vidare, utan bindningstid, så skriv upp när de tre månaderna tar slut.',
+    href: '/gratis/expressen-premium-3-manader-gratis/',
+    linkText: 'Läs villkoren',
+    offer: 'expressen-premium-3-manader-gratis',
+  },
 ];
