@@ -9,7 +9,7 @@ url: https://axotan.se/bestall-prover/
 requirements:
   - Ange stomins storlek, annars ringer Axotan upp
 published: 2026-12-21
-checked: 2026-12-21
+checked: 2026-12-25
 ---
 
 Axotan säljer produkter för stomi- och sårvård från bland andra Welland Medical, Hansen Protection, Erland Care och Suportx. På Axotans sida kan du beställa varuprover på stomipåsar och stomitillbehör. Proverna är kostnadsfria och skickas hem till den adress du anger.

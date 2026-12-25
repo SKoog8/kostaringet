@@ -15,7 +15,7 @@ requirements:
   - Gäller köp i alla butiker
   - Gäller tills vidare
 published: 2026-12-09
-checked: 2026-12-24
+checked: 2026-12-25
 ---
 
 Blossa har ett cashback-erbjudande på sin alkoholfria glögg genom Rabble, en gratisapp där du får pengar tillbaka på vissa köp genom att ladda upp kvittot. Köper du en valfri Blossa alkoholfri glögg på 750 ml får du 15 kr tillbaka.
