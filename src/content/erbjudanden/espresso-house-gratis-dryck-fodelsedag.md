@@ -14,7 +14,7 @@ requirements:
   - Minst ett köp i appen som gett ett poäng
   - Födelsedagen registrerad senast kl. 8 samma dag
 published: 2026-11-16
-checked: 2026-12-22
+checked: 2026-12-26
 updated: 2026-12-16
 ---
 

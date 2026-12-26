@@ -16,7 +16,7 @@ requirements:
   - En present per medlem och år
   - Gäller inte outletbutiker, återförsäljare och flygplatsbutiker
 published: 2026-12-16
-checked: 2026-12-24
+checked: 2026-12-26
 ---
 
 My Rituals är Rituals kundklubb. Det är kostnadsfritt att bli medlem, och som medlem får du en födelsedagspresent varje år.

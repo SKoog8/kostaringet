@@ -16,6 +16,7 @@ requirements:
 published: 2026-12-10
 checked: 2026-12-10
 ends: 2026-12-24
+status: avslutad
 ---
 
 Lowcaly, som gör proteinrika frukostdrycker och mellanmål, har ett julhjul på sin webbplats. Varje dag fram till julafton kan du snurra hjulet och vara med i dragningen av kuponger. En kupong täcker en valfri Lowcaly-produkt och löses in i matbutiken.

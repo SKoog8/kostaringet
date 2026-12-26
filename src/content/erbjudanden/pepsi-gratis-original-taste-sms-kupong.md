@@ -13,7 +13,7 @@ requirements:
   - Pant betalas i butiken
 shipping: 0
 published: 2026-12-24
-checked: 2026-12-25
+checked: 2026-12-26
 expires: 2026-12-31
 ---
 

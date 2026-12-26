@@ -16,6 +16,7 @@ requirements:
 published: 2026-12-10
 checked: 2026-12-10
 ends: 2026-12-24
+status: avslutad
 ---
 
 ProPud, som gör proteinpuddingar, proteinmjölk och andra proteinrika produkter, har ett julhjul som heter Spin Your Cravings. Varje dag fram till julafton kan du snurra hjulet och vara med i dragningen av vinstkuponger. En kupong täcker en valfri ProPud-produkt och löses in i matbutiken.

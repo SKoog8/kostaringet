@@ -10,7 +10,7 @@ url: https://www.jaramba.se/products
 requirements:
   - Säg upp innan 30 dagar om du inte vill betala
 published: 2026-12-22
-checked: 2026-12-22
+checked: 2026-12-26
 ---
 
 Jaramba är en app för barn mellan 2 och 5 år där barnet på egen hand kan leka sig fram till att lära sig läsa och räkna. Just nu kan du prova appen gratis i 30 dagar, och du kan avsluta när du vill.
