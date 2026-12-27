@@ -1,5 +1,5 @@
 ---
-// Seasonal page: free things for Christmas. Update the year and the facts every autumn.
+// Seasonal page: free things for Christmas and the Christmas holidays. Update the year and the facts every autumn.
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import OfferGrid from '../components/OfferGrid.astro';
@@ -7,7 +7,7 @@ import Illustration from '../components/Illustration.astro';
 import { getOffers, isActive } from '../lib/offers';
 
 const year = 2026;
-const checked = '30 november 2026';
+const checked = '27 december 2026';
 
 const slugs = [
   'pressbyran-gratis-julmust-julmustens-dag',
@@ -17,6 +17,7 @@ const slugs = [
   'trippel-viaplay-storytel-podme-30-dagar',
   'bokus-play-30-dagar-gratis',
   'spotify-premium-3-manader-gratis',
+  'pepsi-gratis-original-taste-sms-kupong',
   'readly-2-manader-gratis',
   'vi-bilagare-premium-1-manad-gratis',
 ];
@@ -49,30 +50,37 @@ const faqLd = {
 ---
 
 <Base
-  title={`Gratis i jul ${year} – julkalendrar, provperioder och babypaket | Kostaringet`}
+  title="Gratis på jullovet och efter jul | Kostaringet"
   suffix={false}
-  description={`Det här kan du få gratis i jul ${year}: julkalendern på SVT och Sveriges Radio, svar från tomten, välkomstpaket till bebisen, en väggkalender och provperioder på film, musik och tidningar.`}
+  description="Se gratis filmer, lyssna på musik och hitta aktiviteter för jullovet. Här samlar vi aktuella gratiserbjudanden och provperioder."
   jsonLd={faqLd}
 >
   <div class="wrap"><div class="page-head">
     <Illustration name="jul" size="clamp(96px, 14vw, 130px)" />
-    <Breadcrumbs items={[{ label: `Gratis i jul ${year}`, href: '/jul/' }]} />
+    <Breadcrumbs items={[{ label: 'Gratis på jullovet', href: '/jul/' }]} />
     <p class="eyebrow">Säsong</p>
-    <h1>Gratis i jul {year}.</h1>
-    <p class="lead"> Julkalendrar, brev från tomten, ett välkomstpaket till bebisen och provperioder på film, musik och tidningar. Allt på sidan är kontrollerat hos den som erbjuder det. Senast kontrollerad {checked}. </p>
+    <h1>Gratis saker att göra på jullovet</h1>
+    <p class="lead"> Filmer, musik, tidningar och utrustning att låna för dagarna mellan jul och skolstart. Allt på sidan är kontrollerat hos den som erbjuder det. Senast kontrollerad {checked}. </p>
   </div></div>
 
   <div class="wrap jul">
     <div class="prose">
-      <p class="advent"><strong>Ny lucka varje dag:</strong> öppna dagens lucka i vår <a href="/adventskalender/">gratis adventskalender</a>, med ett kontrollerat gratistips varje dag fram till julafton.</p>
+      <p>Fler tips för lediga dagar med barnen, som bibliotek, Fritidsbanken och ljudböcker, finns i guiden <a href="/guide/gratis-pa-jullovet/">Gratis på jullovet – låna, lyssna och läs med barnen</a>.</p>
+
+      <h2>Gäller bara till och med nyårsafton</h2>
+      <p>
+        Två erbjudanden på sidan slutar den 31 december {year}. <a href="/gratis/spotify-premium-3-manader-gratis/">Spotify Premium i tre månader för 0 kr</a>
+        måste startas senast den dagen, och <a href="/gratis/pepsi-gratis-original-taste-sms-kupong/">kupongen för en gratis Pepsi Original Taste</a> gäller till
+        och med samma dag, så länge kupongerna räcker.
+      </p>
 
       <h2>Julkalendrar att se och lyssna på</h2>
-      <p> <strong>SVT:s julkalender {year} heter <em>Den ofrivillige tomten</em></strong> och har premiär den 1 december. Den handlar om advokaten Per som oväntat blir utvald till ny tomte. Den visas på SVT och är gratis att se på <a href="https://www.svtplay.se/kategori/julkalendrar" rel="noopener">SVT Play</a>. </p>
+      <p> <strong>SVT:s julkalender {year} heter <em>Den ofrivillige tomten</em></strong> och hade premiär den 1 december. Den handlar om advokaten Per som oväntat blir utvald till ny tomte. Den visas på SVT och är gratis att se på <a href="https://www.svtplay.se/kategori/julkalendrar" rel="noopener">SVT Play</a>. </p>
       <p> På SVT Play finns också många gamla julkalendrar. Från den 1 december läggs bland annat <em>Sunes jul</em>, <em>Kurt Olssons julkalender</em> och <em>Julstrul med Staffan och Bengt</em> ut i sin helhet. Klassiker som <em>Mysteriet på Greveholm</em>, <em>Pelle Svanslös</em> och <em>Julens hjältar</em> finns där året runt. För de minsta finns Bolibompa minis julkalender. </p>
-      <p> <strong>Sveriges Radios julkalender {year} heter <em>Djuphavsjul</em></strong> och har premiär den 1 december. Den utspelar sig i en undervattensstad och passar barn ungefär 7–13 år. Lyssna gratis i Sveriges Radios app, <a href="https://sverigesradio.se/julkalendern" rel="noopener">på sverigesradio.se</a> och i P4. </p>
+      <p> <strong>Sveriges Radios julkalender {year} heter <em>Djuphavsjul</em></strong> och hade premiär den 1 december. Den utspelar sig i en undervattensstad och passar barn ungefär 7–13 år. Lyssna gratis i Sveriges Radios app, <a href="https://sverigesradio.se/julkalendern" rel="noopener">på sverigesradio.se</a> och i P4. </p>
 
       <h2>Skriv brev till tomten och få svar</h2>
-      <p> Tomtens adress är <strong>Tomten, 173 00 Tomteboda</strong>. Det är PostNord som tar hand om breven, och <a href="https://www.postnord.se/privat/jul-och-nyar/brev-till-tomten/" rel="noopener">alla barn som skriver sin adress på brevet får en hälsning tillbaka</a>. Svaret är gratis, men brevet till tomten behöver ett frimärke. Skicka i god tid i december om svaret ska hinna fram före julafton. </p>
+      <p> Tomtens adress är <strong>Tomten, 173 00 Tomteboda</strong>. Det är PostNord som tar hand om breven, och <a href="https://www.postnord.se/privat/jul-och-nyar/brev-till-tomten/" rel="noopener">alla barn som skriver sin adress på brevet får en hälsning tillbaka</a>. Svaret är gratis, men brevet till tomten behöver ett frimärke. Tänk på det till nästa jul: skicka i god tid i december om svaret ska hinna fram före julafton. </p>
 
       {
         julmustActive && (

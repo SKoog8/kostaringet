@@ -1,0 +1,12 @@
+# kostaringet.se
+
+> Svensk sajt som samlar gratisprover, startpaket och gratis provperioder. Varje erbjudande är kontrollerat på företagets egen sida, med datum för senaste kontroll. Allt innehåll är på svenska.
+
+På kostaringet.se betyder gratis att man inte behöver köpa något. Kostar ett erbjudande frakt, kräver medlemskap eller blir en betald prenumeration står det i villkoren på erbjudandets sida. Rabatter som kräver köp ligger separat under klubbfynd, och tävlingar under tävlingar.
+
+## Viktiga sidor
+
+- [Gratisprover](https://kostaringet.se/gratisprover/): aktuella gratisprover och varuprover som skickas hem.
+- [Gratis på jullovet](https://kostaringet.se/guide/gratis-pa-jullovet/): guide till att låna, lyssna och läsa gratis med barnen på jullovet.
+- [Betalda undersökningar](https://kostaringet.se/betalda-undersokningar/): undersökningspaneler där man får betalt för att svara.
+- [Om kostaringet.se](https://kostaringet.se/om/): vilka vi är och hur vi kontrollerar erbjudandena.
