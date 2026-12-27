@@ -13,7 +13,7 @@ requirements:
   - Medlem i Pinchos app
   - Gåvan finns två veckor före och efter födelsedagen
 published: 2026-11-16
-checked: 2026-12-23
+checked: 2026-12-27
 updated: 2026-12-17
 ---
 
