@@ -14,7 +14,7 @@ requirements:
 themes:
   - student
 published: 2026-12-12
-checked: 2026-12-26
+checked: 2026-12-30
 source: tipsflöde (sökning), kontrollerat på prenumerera.expressen.se
 ---
 
