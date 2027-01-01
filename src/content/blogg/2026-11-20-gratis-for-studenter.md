@@ -4,13 +4,12 @@ urlSlug: gratis-for-studenter
 seoTitle: "Gratis för studenter: det här kan du få utan att betala"
 description: "Det här kan du som student få gratis: Aftonbladet Plus i fem månader, Spotify Premium Student, ljudböcker med provperiod och studentpris, och saker att låna."
 published: 2026-11-20
-updated: 2026-12-01
+updated: 2027-01-01
 kind: guide
 category: ovrigt
 illustration: bok
 offers:
   - aftonbladet-plus-student-5-manader-gratis
-  - spotify-premium-3-manader-gratis
   - bookbeat-ljudbocker-30-dagar-gratis
   - readly-2-manader-gratis
   - fritidsbanken-lana-sportutrustning-gratis
@@ -24,7 +23,7 @@ Som student finns det mer att få gratis än man tror. En del erbjudanden gälle
 | --- | --- | --- | --- |
 | [Aftonbladet Plus](/gratis/aftonbladet-plus-student-5-manader-gratis/) via Mecenat | 5 månader | 79 kr/mån | 149 kr/mån |
 | Spotify Premium Student | 1 månad | 70 kr/mån | 149 kr/mån för Individual |
-| [BookBeat Basic](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) | 30 dagar | 49 kr/mån | 99 kr/mån |
+| [BookBeat Basic](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) | 90 dagar | 49 kr/mån | 99 kr/mån |
 | [Readly](/gratis/readly-2-manader-gratis/) | 2 månader | – | 149 kr/mån |
 | [Fritidsbanken](/gratis/fritidsbanken-lana-sportutrustning-gratis/) | Alltid gratis | – | – |
 
@@ -40,11 +39,11 @@ Efter fem månader fortsätter prenumerationen för studentpriset 79 kr i månad
 
 Spotify har ett eget abonnemang för studenter. Premium Student är gratis i en månad och kostar därefter 70 kr i månaden, ungefär hälften av vad Premium Individual kostar. Du behöver vara verifierad student, och erbjudandet gäller inte om du redan har testat Premium.
 
-Har du aldrig haft Premium kan det löna sig mer att i stället ta [Spotify Premium gratis i tre månader](/gratis/spotify-premium-3-manader-gratis/), som gäller till 31 december 2026. Efter de tre månaderna kostar det 149 kr i månaden, så byt till studentabonnemanget innan dess om du vill fortsätta.
+Spotifys kampanj med tre månader Premium gratis slutade den 31 december 2026. Startade du den, byt till studentabonnemanget innan de tre månaderna är slut om du vill fortsätta, eftersom det annars kostar 149 kr i månaden.
 
 ## Ljudböcker: gratis först, sedan studentpris
 
-[BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) har en egen sida för studenter. Är du ny kund får du prova i 30 dagar helt gratis. Därefter får du som student BookBeat Basic, med 20 timmar i månaden, för 49 kr i månaden i stället för 99 kr. Du använder koden "student" när du skapar kontot och verifierar dig som student. Enligt BookBeat kan du använda rabatten i upp till tre år så länge du studerar.
+[BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) har en egen sida för studenter. Är du ny kund får du prova i 90 dagar helt gratis. Därefter får du som student BookBeat Basic, med 20 timmar i månaden, för 49 kr i månaden i stället för 99 kr. Du använder koden "student" när du skapar kontot och verifierar dig som student. Enligt BookBeat kan du använda rabatten i upp till tre år så länge du studerar.
 
 Vill du inte betala alls efter provperioden måste du säga upp innan de 30 dagarna har gått. Jämför fler tjänster i guiden om [gratis ljudböcker](/guide/gratis-ljudbocker/).
 
@@ -73,8 +72,8 @@ Vill du inte betala alls efter provperioden måste du säga upp innan de 30 daga
 Så här kan du sprida ut gratisperioderna över en termin, så att du aldrig har mer än en eller två igång samtidigt:
 
 1. **Terminsstart:** hämta Aftonbladet Plus via Mecenat. De fem månaderna räcker nästan hela terminen.
-2. **Andra månaden:** prova BookBeat i 30 dagar. Gillar du ljudböcker, behåll studentpriset på 49 kr. Annars säger du upp.
-3. **Inför tentaperioden:** starta Spotify Premium för att plugga till musik utan reklam. Säg upp eller byt till studentabonnemanget innan perioden tar slut.
+2. **Andra månaden:** starta BookBeats provperiod, som nu är 90 dagar. Gillar du ljudböcker, behåll studentpriset på 49 kr. Annars säger du upp.
+3. **Inför tentaperioden:** håll utkik efter en gratisperiod hos en musiktjänst, så kan du plugga till musik utan reklam. Säg upp eller byt till ett studentabonnemang innan perioden tar slut.
 4. **Lov och resor:** prova Readly i två månader, ladda ner tidningar och läs offline på tåget.
 5. **Hela tiden:** låna kurslitteratur på biblioteket och sportgrejer på Fritidsbanken.
 
@@ -89,7 +88,7 @@ Poängen är att du hinner utvärdera varje tjänst ordentligt, och att du har k
 ## Vanliga frågor
 
 **Måste jag vara student för att få gratisperioderna?**
-Aftonbladets fem månader och Spotify Premium Student kräver att du är student. BookBeats 30 dagar och Readlys två månader gäller nya kunder i allmänhet, men BookBeats studentpris efteråt kräver att du är student.
+Aftonbladets fem månader och Spotify Premium Student kräver att du är student. BookBeats 90 dagar och Readlys två månader gäller nya kunder i allmänhet, men BookBeats studentpris efteråt kräver att du är student.
 
 **Hur visar jag att jag är student?**
 Oftast via Mecenat eller en verifieringstjänst som tjänsten använder. Du loggar in och bekräftar att du är inskriven.

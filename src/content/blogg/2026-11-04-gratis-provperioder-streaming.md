@@ -5,11 +5,10 @@ seoTitle: "Gratis provperioder på streaming och ljudböcker"
 illustration: kalender
 description: Spotify, Viaplay, ljudböcker och tidningar. Alla gratis provperioder vi har kontrollerat i december, vad som ingår och hur du säger upp i tid.
 published: 2026-11-04
-updated: 2026-12-18
+updated: 2027-01-01
 kind: guide
 category: tjanster
 offers:
-  - spotify-premium-3-manader-gratis
   - trippel-viaplay-storytel-podme-30-dagar
   - bokus-play-30-dagar-gratis
   - bookbeat-ljudbocker-30-dagar-gratis
@@ -28,10 +27,9 @@ Julen är en bra tid att prova. Du har ledigt, det är mörkt ute och en provper
 
 | Tjänst | Gratis i | Därefter |
 | --- | --- | --- |
-| [Spotify Premium](/gratis/spotify-premium-3-manader-gratis/) | 3 månader | 149 kr/mån |
 | [Trippel](/gratis/trippel-viaplay-storytel-podme-30-dagar/) (Viaplay, Storytel och Podme) | 30 dagar | Beror på paket |
 | [Bokus Play](/gratis/bokus-play-30-dagar-gratis/) | 30 dagar, 30 timmar | Från 79 kr/mån |
-| [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) | 30 dagar, 20 timmar | Från 99 kr/mån |
+| [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) | 90 dagar, 30 timmar | Från 99 kr/mån |
 | [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) | 14 dagar, 30 timmar | Från 89 kr/mån |
 | [Readly](/gratis/readly-2-manader-gratis/) | 2 månader | 149 kr/mån |
 | [Expressen Premium](/gratis/expressen-premium-3-manader-gratis/) | 3 månader | 99 kr/mån |
@@ -40,9 +38,9 @@ Julen är en bra tid att prova. Du har ledigt, det är mörkt ute och en provper
 
 Alla provperioder gäller nya kunder. Har du haft tjänsten tidigare på samma konto får du oftast ingen ny gratisperiod.
 
-## Musik: Spotify i tre månader
+## Musik: Spotifys kampanj är slut
 
-Spotify ger tre månader Premium Individual för 0 kr till dig som aldrig har haft Premium. Det är den längsta gratisperioden i listan, och den gäller till 31 december. Efter tre månader kostar Premium 149 kr i månaden. Startar du nu räcker provperioden in i mars, så skriv upp datumet direkt.
+Spotify hade tre månader Premium Individual för 0 kr till dig som aldrig hade haft Premium. Kampanjen slutade den 31 december 2026. Startade du den i december löper provperioden in i mars, så skriv upp när den tar slut. Därefter kostar Premium 149 kr i månaden.
 
 ## Film och serier: Trippel
 
@@ -55,7 +53,7 @@ Spotify ger tre månader Premium Individual för 0 kr till dig som aldrig har ha
 Ljudbokstjänsterna har provperioder med ett tak för hur många timmar du får lyssna. Det taket kan ta slut före dagarna.
 
 - **[Bokus Play](/gratis/bokus-play-30-dagar-gratis/):** 30 dagar med 30 timmars lyssning. Därefter från 79 kr i månaden, utan bindningstid.
-- **[BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/):** 30 dagar med 20 timmars lyssning och läsning. Därefter från 99 kr i månaden.
+- **[BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/):** 90 dagar med 30 timmars lyssning och läsning. Därefter från 99 kr i månaden.
 - **[Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/):** 14 dagar med 30 timmars läsning och lyssning. Därefter från 89 kr i månaden. Nextory hade 30 dagar under en kampanj i november, men är nu tillbaka på 14.
 
 Lyssnar du mycket ger Bokus Play mest, med både 30 dagar och 30 timmar. Vill du mest prova appen räcker vilken som helst. Vår [guide till gratis ljudböcker](/guide/gratis-ljudbocker/) jämför tjänsterna mer i detalj.
@@ -84,11 +82,10 @@ Mer om hur du säger upp finns i guiden [säg upp provperioden i tid](/guide/sag
 
 Vill du få ut så mycket som möjligt utan att det kostar något? Lägg provperioderna efter varandra i stället för samtidigt:
 
-1. **Före jul:** starta Spotify, vars erbjudande gäller till 31 december.
-2. **Under ledigheten:** starta Trippel för film, ljudböcker och poddar, eller en ljudbokstjänst om du ska resa.
-3. **Efter nyår:** starta Readly eller Expressen när vardagen kommer tillbaka.
+1. **Under ledigheten:** starta Trippel för film, ljudböcker och poddar, eller en ljudbokstjänst om du ska resa.
+2. **Efter nyår:** starta Readly eller Expressen när vardagen kommer tillbaka.
 
-Spotify kan du starta när som helst före 31 december, eftersom de tre månaderna räcker länge.
+Ljudböcker passar bra att starta när du har tid att lyssna, eftersom BookBeats provperiod nu är 90 dagar.
 
 ## Vanliga frågor
 

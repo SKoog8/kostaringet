@@ -11,7 +11,7 @@ requirements:
   - Gäller tills barnet fyller sex månader
 shipping: 0
 published: 2026-11-10
-checked: 2026-12-28
+checked: 2027-01-01
 updated: 2026-12-10
 ---
 

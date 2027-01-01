@@ -5,12 +5,11 @@ seoTitle: "Gratis inför vintern – låna, syns och mys"
 illustration: vinter
 description: "Du behöver inte köpa ny utrustning för att testa en vintersport. Låna gratis på Fritidsbanken, hämta en reflex och fyll de mörka kvällarna med gratis provperioder."
 published: 2026-11-12
-updated: 2026-12-07
+updated: 2027-01-01
 kind: guide
 category: ovrigt
 offers:
   - fritidsbanken-lana-sportutrustning-gratis
-  - spotify-premium-3-manader-gratis
   - readly-2-manader-gratis
   - nextory-ljudbocker-30-dagar-gratis
 ---
@@ -23,7 +22,6 @@ När vintern kommer vill många ut på isen eller i skidspåret, men det blir sn
 | --- | --- | --- |
 | Låna skidor, skridskor, pulkor med mera | [Fritidsbanken](/gratis/fritidsbanken-lana-sportutrustning-gratis/) | Gratis i 14 dagar |
 | Reflex | Kommuner, bibliotek och trafikbolag | Ofta gratis under hösten |
-| Musik utan reklam | [Spotify Premium](/gratis/spotify-premium-3-manader-gratis/) | 3 månader gratis för nya |
 | Tidningar och magasin | [Readly](/gratis/readly-2-manader-gratis/) | 2 månader gratis |
 | Ljudböcker och e-böcker | [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) | 14 dagar gratis |
 
@@ -62,7 +60,7 @@ Bor du någon annanstans: fråga hos din kommun, på biblioteket eller hos ditt 
 
 Alla vinterkvällar går inte att tillbringa ute. Flera tjänster har gratis provperioder just nu, och de passar bra för långa kvällar under jul och nyår.
 
-- **Musik:** [Spotify Premium](/gratis/spotify-premium-3-manader-gratis/) är gratis i tre månader för dig som inte har provat Premium tidigare. Erbjudandet gäller till 31 december 2026, och därefter kostar det 149 kr i månaden.
+- **Musik:** Spotifys kampanj med tre månader Premium gratis slutade den 31 december 2026.
 - **Tidningar:** [Readly](/gratis/readly-2-manader-gratis/) har två månader gratis med tusentals magasin och dagstidningar. Därefter 149 kr i månaden.
 - **Ljudböcker:** [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) har 14 dagar gratis med 30 timmars läsning och lyssning. Fler alternativ finns i guiden om [gratis ljudböcker](/guide/gratis-ljudbocker/).
 

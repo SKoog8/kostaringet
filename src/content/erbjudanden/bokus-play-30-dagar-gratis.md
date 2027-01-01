@@ -10,13 +10,13 @@ requirements:
   - Gäller nya användare
   - Säg upp innan 30 dagar om du inte vill betala
 published: 2026-10-09
-checked: 2026-12-30
+checked: 2027-01-01
 updated: 2026-12-22
 ---
 
 Bokus Play är bokhandeln Bokus egen tjänst för ljudböcker och e-böcker. Nya användare kan prova gratis i 30 dagar, med 30 timmars lyssning och läsning. Det finns ingen bindningstid, så du kan avsluta när du vill.
 
-**Nyårskampanj i december 2026:** på Bokus Play-sidan finns just nu en nyårskampanj där du lyssnar gratis i 45 dagar. Kampanjen gäller abonnemanget Premium, och kampanjkoden NYSTART45 anger du när du registrerar dig. Bokus skriver inte på sidan när kampanjen slutar, så räkna själv ut när dina 45 dagar tar slut.
+**Nyårskampanj vid årsskiftet 2026/2027:** på Bokus Play-sidan finns just nu en nyårskampanj där du lyssnar gratis i 45 dagar. Kampanjen gäller abonnemanget Premium, och kampanjkoden NYSTART45 anger du när du registrerar dig. Bokus skriver inte på sidan när kampanjen slutar, så räkna själv ut när dina 45 dagar tar slut.
 
 ## Vad ingår
 

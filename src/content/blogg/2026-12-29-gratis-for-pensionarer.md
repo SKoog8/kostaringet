@@ -4,6 +4,7 @@ urlSlug: gratis-for-pensionarer
 seoTitle: "Gratis för pensionärer: det här kostar inget"
 description: "Det här kan du som pensionär få gratis: talböcker via biblioteket, koll på pensionen, utrustning att låna, ljudböcker med provperiod och fika när du fyller år."
 published: 2026-12-29
+updated: 2027-01-01
 kind: guide
 category: ovrigt
 illustration: bok
@@ -60,7 +61,7 @@ Vill du prova en ny friluftsaktivitet i vinter behöver du inte köpa utrustning
 
 Ljudbokstjänsterna har gratis provperioder för nya användare. Det är ett bra sätt att se om du gillar att lyssna, men tänk på att abonnemanget blir betalt om du inte säger upp i tid.
 
-- [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/): 30 dagar gratis med 20 timmars lyssning och läsning, sedan från 99 kr i månaden.
+- [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/): 90 dagar gratis med 30 timmars lyssning och läsning, sedan från 99 kr i månaden.
 - [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/): 14 dagar gratis med 30 timmar, sedan från 89 kr i månaden.
 - [Bokus Play](/gratis/bokus-play-30-dagar-gratis/): 30 dagar gratis, och just nu en nyårskampanj med 45 dagar för Premium.
 

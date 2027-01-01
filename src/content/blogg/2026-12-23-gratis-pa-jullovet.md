@@ -5,6 +5,7 @@ seoTitle: "Gratis på jullovet: låna, lyssna och läs med barnen"
 illustration: nalle
 description: "Jullovet behöver inte bli dyrt. Låna skridskor och pulkor gratis på Fritidsbanken, lyssna på barnböcker under en provperiod och prova en lärapp utan att betala."
 published: 2026-12-23
+updated: 2027-01-01
 kind: guide
 category: foraldrar
 offers:
@@ -15,7 +16,6 @@ offers:
   - nextory-ljudbocker-30-dagar-gratis
   - trippel-viaplay-storytel-podme-30-dagar
   - readly-2-manader-gratis
-  - spotify-premium-3-manader-gratis
   - bokstart-orebro-lan-gavobocker
 ---
 
@@ -43,7 +43,7 @@ Ljudböcker passar bra i bilen till släkten, under en lugn stund efter utomhusl
 
 | Tjänst | Gratis | Lyssning under provperioden | Pris efteråt |
 | --- | --- | --- | --- |
-| [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) | 30 dagar | 20 timmar | från 99 kr/mån |
+| [BookBeat](/gratis/bookbeat-ljudbocker-30-dagar-gratis/) | 90 dagar | 30 timmar | från 99 kr/mån |
 | [Bokus Play](/gratis/bokus-play-30-dagar-gratis/) | 30 dagar (45 dagar för Premium med nyårskampanjen) | 30 timmar | från 79 kr/mån |
 | [Nextory](/gratis/nextory-ljudbocker-30-dagar-gratis/) | 14 dagar | 30 timmar | från 89 kr/mån |
 | [Trippel](/gratis/trippel-viaplay-storytel-podme-30-dagar/) | 30 dagar | Storytel Flex, 20 timmar i månaden | beror på paket och bindningstid |
@@ -62,7 +62,7 @@ Välj en tjänst i stället för att starta alla. Då blir det lättare att hål
 
 **Readly** ger just nu två månader gratis med tusentals magasin och dagstidningar i en app. Det finns hushållsdelning med fem profiler, så flera i familjen kan läsa på samma konto, och tidningarna går att ladda ner för att läsa offline. Efter två månader kostar Readly 149 kr i månaden utan bindningstid. Läs mer om [Readly gratis i två månader](/gratis/readly-2-manader-gratis/).
 
-**Spotify** har tre månader Premium Individual för 0 kr till dig som inte har provat Premium tidigare. Erbjudandet gäller till och med 31 december 2026, så vill du ha det måste du starta före nyår. Det gäller bara Premium Individual, alltså ett konto för en person, och inte Duo eller Family. Efter tre månader kostar det 149 kr i månaden. Läs mer om [Spotify Premium gratis i 3 månader](/gratis/spotify-premium-3-manader-gratis/).
+**Spotify** hade tre månader Premium Individual för 0 kr till och med 31 december 2026. Kampanjen är slut nu, men startade du den före nyår gäller provperioden i tre månader. Därefter kostar det 149 kr i månaden.
 
 ## 4. Prova en lärapp med de yngsta
 
@@ -85,7 +85,7 @@ Glöm inte heller vanliga biblioteket. Där lånar du böcker gratis, och biblio
 Provperioder är det enklaste sättet att få mycket gratis under ett lov, men också det lättaste sättet att betala för något du inte använder. Några råd:
 
 - **Starta inte allt på en gång.** Välj det ni faktiskt kommer att använda under lovet, till exempel en ljudbokstjänst och en app.
-- **Skriv upp slutdatumet direkt.** Lägg en påminnelse i mobilen några dagar innan provperioden tar slut. Startar du Spotify i dag tar provperioden slut i slutet av mars, medan Nextorys 14 dagar tar slut redan i början av januari.
+- **Skriv upp slutdatumet direkt.** Lägg en påminnelse i mobilen några dagar innan provperioden tar slut. Startar du BookBeat i dag tar provperioden slut först efter 90 dagar, medan Nextorys 14 dagar tar slut redan efter två veckor.
 - **Säg upp i tid.** Säg upp några dagar före slutdatumet, så hinner uppsägningen gå igenom. Kontrollera hos varje tjänst om du kan fortsätta använda resten av provperioden efter att du har sagt upp. Steg för steg finns i guiden [så säger du upp en gratis provperiod i tid](/guide/sag-upp-provperiod/).
 - **Se upp med årsabonnemang och bindningstid.** Ett årsabonnemang kan vara billigare per månad, men glömmer du att säga upp dras hela beloppet på en gång.
 - **Använd ett betalkort du har koll på.** De flesta tjänster kräver ett betalsätt redan när provperioden startar, även om inget dras.

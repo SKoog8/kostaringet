@@ -4,7 +4,7 @@ urlSlug: gratis-eller-rabatt
 seoTitle: "Gratis eller rabatt? Så genomskådar du erbjudanden"
 description: "På köpet, cashback, utlottning och provperiod kallas ofta gratis men kostar pengar. Så ser du skillnaden i julhandeln och mellandagsrean."
 published: 2026-11-19
-updated: 2026-12-27
+updated: 2027-01-01
 kind: guide
 category: ovrigt
 illustration: kalender
@@ -12,8 +12,6 @@ offers:
   - srf-valpkalendern-gratis
   - cushion-creator-gratis-tygprover
   - fritidsbanken-lana-sportutrustning-gratis
-  - pepsi-gratis-original-taste-sms-kupong
-  - spotify-premium-3-manader-gratis
 ---
 
 I julhandeln och mellandagsrean är inkorgen full av ordet gratis. Men mycket av det som kallas gratis kräver att du betalar något först. Här är de vanligaste formerna, hur du känner igen dem och vad som faktiskt kostar noll kronor.
@@ -40,11 +38,11 @@ I julhandeln och mellandagsrean är inkorgen full av ordet gratis. Men mycket av
 
 ## Tre exempel att räkna på
 
-Det blir lättare att se skillnaden med riktiga erbjudanden. Här är tre som finns just nu, ett av varje sort.
+Det blir lättare att se skillnaden med riktiga erbjudanden. Här är tre exempel, ett av varje sort.
 
-**En gratis vara med sms-kupong.** Pepsi delar ut kuponger som du byter mot en [gratis Pepsi Original Taste](/gratis/pepsi-gratis-original-taste-sms-kupong/) i butik. Du fyller i ett formulär och får kupongen i mobilen. Du behöver inte köpa något, men kupongerna är begränsade och det är först till kvarn. Det här är gratis på riktigt, så länge det finns kuponger kvar.
+**En gratis vara med sms-kupong.** Ett exempel var Pepsis kampanj, som slutade den 31 december 2026, där man fick en kupong för en gratis Pepsi Original Taste i butik. Man fyllde i ett formulär och fick kupongen i mobilen. Man behövde inte köpa något, men kupongerna var begränsade och det var först till kvarn. Sådana kampanjer är gratis på riktigt, så länge det finns kuponger kvar.
 
-**En provperiod.** [Spotify Premium](/gratis/spotify-premium-3-manader-gratis/) kostar 0 kr i tre månader för nya användare som startar före den 31 december. Sedan kostar det 149 kr i månaden. Säger du upp innan de tre månaderna är slut har du inte betalat något. Glömmer du det betalar du för varje månad som går. Skriv upp datumet direkt när du startar.
+**En provperiod.** Spotify hade till och med 31 december 2026 en kampanj med Premium för 0 kr i tre månader för nya användare. Sedan kostar det 149 kr i månaden. Säger du upp innan de tre månaderna är slut har du inte betalat något. Glömmer du det betalar du för varje månad som går. Skriv upp datumet direkt när du startar.
 
 **Pengar tillbaka.** Hos klubbfyndet [Blossa alkoholfri glögg](/fynd/blossa-alkoholfri-glogg-15-kr-tillbaka/) får du 15 kr tillbaka via appen Rabble när du har köpt en flaska och laddat upp kvittot. Det är en rabatt på 15 kr, inte en gratis glögg. Kostar flaskan mer än 15 kr betalar du mellanskillnaden.
 
