@@ -12,7 +12,7 @@ requirements:
   - För dig som är gravid
 shipping: 0
 published: 2026-11-10
-checked: 2026-12-29
+checked: 2027-01-02
 updated: 2026-12-15
 ---
 
